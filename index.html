@@ -305,6 +305,32 @@
   .auto-note { margin: 0; font-size: 11.5px; color: var(--muted); }
   .auto-note code { color: var(--sage-deep); }
 
+  /* ---------- Featured All-in-One bundle card ---------- */
+  .product-bundle {
+    grid-column: 1 / -1;
+    display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+    background: linear-gradient(135deg, #1d3027 0%, #121a16 100%);
+    border-color: #2f4438; color: var(--cream);
+  }
+  .product-bundle:hover { border-color: #56735f; }
+  .product-bundle .product-media { background: #0e1613; }
+  .product-bundle .sale-flag { background: var(--gold); color: #241c0f; letter-spacing: .07em; }
+  .product-bundle .product-body { padding: 26px 30px 24px; gap: 11px; }
+  .product-bundle .chip { background: rgba(243, 236, 221, .1); color: #dccfae; }
+  .product-bundle h3 { color: var(--cream); font-size: 35px; margin-top: 0; }
+  .product-bundle .sub { color: #d3c5a2; font-size: 14px; }
+  .product-bundle .desc { color: #dcd6c4; font-size: 14.5px; }
+  .product-bundle ul { color: #c7c2b0; font-size: 13.5px; }
+  .product-bundle li::before { background: var(--gold); }
+  .product-bundle .product-cta { border-top-color: rgba(243, 236, 221, .18); }
+  .product-bundle .price s { color: #a8a491; font-size: 16px; }
+  .product-bundle .price .now { color: var(--cream); font-size: 42px; }
+  .product-bundle .off { background: var(--gold); color: #241c0f; }
+  .product-bundle .btn-buy { background: var(--gold); color: #241c0f; box-shadow: 0 12px 24px -14px rgba(0, 0, 0, .8); }
+  .product-bundle .btn-buy:hover { background: #e2c37e; }
+  .product-bundle .auto-note { color: #b6b2a0; }
+  .product-bundle .auto-note code { color: var(--gold); }
+
   .store-band {
     margin-top: 24px; padding: 22px 26px; border-radius: var(--radius);
     background: var(--dark); color: var(--cream);
@@ -370,6 +396,7 @@
     .grid-free { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .grid-products { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .grid-books { grid-template-columns: 1fr; }
+    .product-bundle { grid-template-columns: 1fr; }
   }
   @media (max-width: 760px) {
     .wrap { padding: 0 20px; }
@@ -390,6 +417,8 @@
     .launch-inner { padding: 10px 18px; font-size: 13px; gap: 4px 10px; }
     .grid-free, .grid-products { grid-template-columns: 1fr; }
     .product h3 { font-size: 24px; }
+    .product-bundle h3 { font-size: 28px; }
+    .product-bundle .product-body { padding: 22px 20px 20px; }
     .store-band { padding: 20px; }
     .book-col { padding: 20px; }
   }
@@ -457,7 +486,7 @@
       </div>
       <dl class="hero-stats">
         <div><dt>8</dt><dd>free templates, tools &amp; channels</dd></div>
-        <div><dt>6</dt><dd>paid guides — 50% off with <code>LAUNCH50</code></dd></div>
+        <div><dt>7</dt><dd>paid guides &amp; the all-in-one bundle — 50% off with <code>LAUNCH50</code></dd></div>
         <div><dt>$3.50</dt><dd>lowest launch price</dd></div>
         <div><dt>Instant</dt><dd>download · PDF, Notion &amp; CSV</dd></div>
       </dl>
@@ -574,12 +603,37 @@
           <span class="pill">🏷️ 50% Off with <code>LAUNCH50</code></span>
         </div>
         <p class="section-sub" style="margin-top: 12px;">
-          Six calm, practical guides — instant download, yours to keep. Every button below opens Gumroad with
-          <code>?code=LAUNCH50</code> already attached, so the 50% launch discount is applied at checkout automatically.
+          Six calm, practical guides — or all six together in the <strong>All-in-One 2027 Master Bundle</strong> for
+          <strong>$19.50</strong> with <code>LAUNCH50</code>. Instant download, yours to keep. Every button below opens
+          Gumroad with <code>?code=LAUNCH50</code> already attached, so the 50% launch discount is applied at checkout automatically.
         </p>
       </div>
 
       <div class="grid grid-products">
+        <!-- 0 · ALL-IN-ONE BUNDLE (featured, full width) -->
+        <article class="product product-bundle">
+          <div class="product-media">
+            <img src="assets/cover-7-all-in-one-bundle.jpg" alt="The All-in-One 2027 Master Bundle — six Naengsu Studio products: planner, AI prompts, Second Brain Life OS, Executive AI Prompt Bible and two kawaii planner and sticker packs" width="800" height="450">
+            <span class="sale-flag">BEST VALUE · ALL 6 PRODUCTS</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta"><span class="chip">Bundle</span><span class="chip">6 PDFs + templates + 20 stickers</span><span class="chip">ZIP · 19 MB</span></div>
+            <h3>2027 All-in-One Productivity &amp; AI Master Bundle</h3>
+            <p class="sub">All six products · $63 value · $39 bundle — $19.50 with LAUNCH50</p>
+            <p class="desc">Everything Naengsu Studio made for 2027 in one download: the Minimalist Planner, 30 High-Impact AI Prompts, Second Brain &amp; Life OS, the Executive AI Prompt Bible, and both kawaii planner &amp; sticker packs.</p>
+            <ul>
+              <li>6 PDFs + 12 CSV databases + 12 Markdown templates + 20 die-cut PNG stickers</li>
+              <li>Organised in six numbered folders with a 00-START-HERE guide</li>
+              <li>Buy separately for $63 — $19.50 at the LAUNCH50 launch price (−69%)</li>
+            </ul>
+            <div class="product-cta">
+              <div class="price"><s>$63 value</s><s>$39</s><span class="now">$19.50</span><span class="off">−69% vs $63</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/all-in-one-2027-bundle?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Get the bundle <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> applied automatically at checkout · 50% off the $39 bundle price</p>
+          </div>
+        </article>
+
         <!-- 1 -->
         <article class="product">
           <div class="product-media">
@@ -728,7 +782,7 @@
       <div class="store-band">
         <div>
           <p class="store-title">Want to see everything in one place?</p>
-          <p class="store-sub">Browse all seven products — including the free Starter Kit — in the Naengsu Studio Gumroad store.</p>
+          <p class="store-sub">Browse all eight listings — the six guides, the All-in-One bundle and the free Starter Kit — in the Naengsu Studio Gumroad store.</p>
         </div>
         <a class="btn btn-outline" href="https://aniag7.gumroad.com/?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Visit the Gumroad store <span aria-hidden="true">→</span></a>
       </div>
