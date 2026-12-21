@@ -8,7 +8,7 @@ The single landing hub for **Naengsu Studio (냉수 스튜디오)** — *Calm 20
 
 - **Launch banner** — 🎉 Launch Special: 50% Off Gumroad Digital Products · Code `LAUNCH50` auto-applied
 - **Free Starters & Open Resources** — Free Starter Kit ($0+), Notion template (English), Notion template (한국어 **Lite** 무료 맛보기 — 1페이지 주간 OS + AI 프롬프트 3종), GitHub `2027-ai-prompt-os-starter`, Substack *The Calm Start*, itch.io store, YouTube `@naengsu-ai` (냉수의 AI실험실), Pinterest — plus Medium, DEV Community and Hashnode
-- **Digital Products (50% Off with `LAUNCH50`)** — six Gumroad guides with regular price, launch price ($3.50–$7.50) and direct links that carry `?code=LAUNCH50&utm_source=hub&utm_medium=organic`
+- **Digital Products (50% Off with `LAUNCH50`)** — a full-width dark featured card for the **2027 All-in-One Productivity & AI Master Bundle** ($63 value → $39 → **$19.50** with `LAUNCH50`, ZIP of all 6 products — `/l/all-in-one-2027-bundle`), followed by six Gumroad guides with regular price, launch price ($3.50–$7.50) and direct links that carry `?code=LAUNCH50&utm_source=hub&utm_medium=organic`
 - **Books & Domestic Stores (In Review / Coming Soon)** — Amazon KDP (3 Kindle eBooks + 3 Paperbacks), Kmong (크몽, 3 Korean digital goods — the full Korean Notion OS is #961628) and Jakkawa (작가와 ebook)
 - **AI disclosure** in the footer
 
@@ -35,6 +35,7 @@ assets/fonts/               EB Garamond, Inter, JetBrains Mono (SIL Open Font Li
 | --- | --- |
 | Hub | https://aniag8043-debug.github.io/ |
 | Gumroad store | https://aniag7.gumroad.com/?code=LAUNCH50 |
+| All-in-One 2027 Master Bundle | https://aniag7.gumroad.com/l/all-in-one-2027-bundle?code=LAUNCH50 |
 | Free Starter Kit | https://aniag7.gumroad.com/l/free-starter-kit |
 | Notion template (EN) | https://instinctive-cosmonaut-d07.notion.site/2027-Minimalist-Weekly-OS-and-AI-Prompt-Starter-Free-aed4392b4ec8832f95158187fd357faf |
 | Notion template (KR Lite, free) | https://instinctive-cosmonaut-d07.notion.site/2027-1-OS-AI-3-Lite-d404392b4ec883e991dd81c84e8ee46b |
