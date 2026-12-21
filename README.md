@@ -40,13 +40,13 @@ assets/fonts/               EB Garamond, Inter, JetBrains Mono (SIL Open Font Li
 | Free Starter Kit | https://aniag7.gumroad.com/l/free-starter-kit |
 | Notion template (EN) | https://instinctive-cosmonaut-d07.notion.site/2027-Minimalist-Weekly-OS-and-AI-Prompt-Starter-Free-aed4392b4ec8832f95158187fd357faf |
 | Notion template (KR Lite, free) | https://instinctive-cosmonaut-d07.notion.site/2027-1-OS-AI-3-Lite-d404392b4ec883e991dd81c84e8ee46b |
-
-> The full Korean Notion OS is a paid Kmong product (#961628). Its duplicate link is for buyers only and is intentionally not listed on the hub page, this README, YouTube or any other public page — the public Korean link is the free Lite template above.
 | GitHub repo | https://github.com/aniag8043-debug/2027-ai-prompt-os-starter |
 | Substack | https://naengsustudio.substack.com/ |
 | itch.io | https://naengsustudio.itch.io/ |
 | YouTube | https://www.youtube.com/@naengsu-ai |
 | Pinterest | https://www.pinterest.com/aniag8043/ |
+
+> The full Korean Notion OS is a paid Kmong product (#961628). Its duplicate link is for buyers only and is intentionally not listed on the hub page, this README, YouTube or any other public page — the public Korean link is the free Lite template above.
 
 ## AI disclosure
 
