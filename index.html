@@ -41,7 +41,8 @@
     "https://www.pinterest.com/aniag8043/",
     "https://medium.com/@naengsustudio",
     "https://dev.to/naengsustudio",
-    "https://naengsustudio.hashnode.dev/"
+    "https://naengsustudio.hashnode.dev/",
+    "https://velog.io/@naengsustudio"
   ]
 }
 </script>
@@ -358,6 +359,8 @@
   }
   .status.review { color: #7a5a20; background: var(--gold-soft); border-color: #e6d3ad; }
   .status.soon { color: var(--sage-deep); background: var(--sage-soft); border-color: #cfdac5; }
+  .status.live { color: #2f5a36; background: #e3f0e2; border-color: #bfd8bd; }
+  .status-row { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 5px; }
 
   .book-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
   .book-list li { padding: 13px 0; border-top: 1px solid var(--line); }
@@ -374,6 +377,12 @@
   .fmt.kindle { background: var(--sage-soft); color: var(--sage-deep); }
   .fmt.paper { background: var(--gold-soft); color: #6f511d; }
   .fmt.ko { background: var(--blush); color: var(--blush-ink); }
+  .fmt.live { background: #e3f0e2; color: #2f5a36; }
+  .fmt.pub { background: #e6eef7; color: #2f4d6b; }
+  .book-link { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
+  .book-link:hover { color: var(--sage-deep); text-decoration-color: var(--sage); }
+  .book-buy { display: inline-flex; align-items: center; gap: 5px; margin-top: 8px; padding: 5px 12px; border-radius: 999px; background: var(--dark); color: var(--cream); font-size: 12px; font-weight: 600; letter-spacing: .01em; text-decoration: none; }
+  .book-buy:hover { background: #2b3327; }
   .books-note { margin: 18px 0 0; font-size: 13.5px; color: var(--muted); }
 
   /* ---------- Footer ---------- */
@@ -485,8 +494,8 @@
         <a class="btn btn-outline" href="#products">See the 50% launch sale <span aria-hidden="true">→</span></a>
       </div>
       <dl class="hero-stats">
-        <div><dt>8</dt><dd>free templates, tools &amp; channels</dd></div>
-        <div><dt>8</dt><dd>paid guides, packs &amp; the all-in-one bundle — 50% off with <code>LAUNCH50</code></dd></div>
+        <div><dt>10</dt><dd>free templates, tools &amp; channels</dd></div>
+        <div><dt>9</dt><dd>paid guides, packs &amp; the all-in-one bundle — 50% off with <code>LAUNCH50</code></dd></div>
         <div><dt>$3.50</dt><dd>lowest launch price</dd></div>
         <div><dt>Instant</dt><dd>download · PDF, Notion &amp; CSV</dd></div>
       </dl>
@@ -525,6 +534,16 @@
 
         <article class="card">
           <div class="card-top">
+            <span class="tag">Notion · English</span>
+            <span class="card-icon" aria-hidden="true">📋</span>
+          </div>
+          <h3>2027 Meeting, Report &amp; AI Prompt OS</h3>
+          <p>A calm meeting and reporting system: a meeting and action tracker, the three-line executive report, a decision log and ten copy-paste AI prompts for meetings, reports and updates.</p>
+          <a class="card-cta" href="https://instinctive-cosmonaut-d07.notion.site/2027-Meeting-Report-AI-Prompt-OS-Free-70b4392b4ec88231aa4d01ca29e6370b?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Duplicate on Notion <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
             <span class="tag">Notion · <span lang="ko">한국어 Lite</span></span>
             <span class="card-icon" aria-hidden="true">🎁</span>
           </div>
@@ -551,6 +570,16 @@
           <h3>The Calm Start</h3>
           <p>Short essays on minimalist planning and practical AI workflows — new templates, launch notes and behind-the-scenes experiments. Free to subscribe.</p>
           <a class="card-cta" href="https://naengsustudio.substack.com/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Subscribe free <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Velog · <span lang="ko">한국어 블로그</span></span>
+            <span class="card-icon" aria-hidden="true">✍️</span>
+          </div>
+          <h3>Naengsu Studio on Velog</h3>
+          <p>Korean walkthroughs of the free 2027 Notion templates and copy-paste office AI prompts — practical guides, prompt examples and launch notes, published in Korean.</p>
+          <a class="card-cta" href="https://velog.io/@naengsustudio?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Read on Velog <span class="arr" aria-hidden="true">→</span></a>
         </article>
 
         <article class="card">
@@ -603,7 +632,7 @@
           <span class="pill">🏷️ 50% Off with <code>LAUNCH50</code></span>
         </div>
         <p class="section-sub" style="margin-top: 12px;">
-          Seven calm, practical products — six core guides plus the new <strong>2027 New Year &amp; Spring Sticker + Planner Pack</strong> — or
+          Eight calm, practical products — six core guides plus the <strong>2027 New Year &amp; Spring Sticker + Planner Pack</strong> and the new <strong>2027 4K Wallpaper + Presentation Backdrop Pack</strong> — or
           all six core guides together in the <strong>All-in-One 2027 Master Bundle</strong> for
           <strong>$19.50</strong> with <code>LAUNCH50</code>. Instant download, yours to keep. Every button below opens
           Gumroad with <code>?code=LAUNCH50</code> already attached, so the 50% launch discount is applied at checkout automatically.
@@ -802,12 +831,36 @@
             <p class="auto-note"><code>LAUNCH50</code> applied automatically at checkout</p>
           </div>
         </article>
+
+        <!-- 8 -->
+        <article class="product">
+          <div class="product-media">
+            <img src="assets/cover-9-wallpaper-backdrop-pack.jpg" alt="2027 4K Minimalist &amp; Tech Wallpaper + Presentation Backdrop Pack cover with 50 backgrounds across Tech, Office, Business, Textures and Eco themes" width="800" height="450" loading="lazy">
+            <span class="sale-flag">50% OFF · LAUNCH50</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta"><span class="chip">Backgrounds</span><span class="chip">JPG · 50 images</span></div>
+            <h3>2027 4K Minimalist &amp; Tech Wallpaper + Presentation Backdrop Pack (50 Images)</h3>
+            <p class="sub">50 JPG backgrounds · 30 ultrawide 16:9 + 20 square · 5 theme ZIPs</p>
+            <p class="desc">Fifty clean backgrounds for slides, Notion covers and screens — Tech, Office, Business, Textures and Eco, ten images each, with no text, watermark or people so your titles stay readable.</p>
+            <ul>
+              <li>30 ultrawide 3360×1890 (16:9) + 20 square 3072×3072 (1:1) JPG · sRGB · 300 dpi</li>
+              <li>PowerPoint, Keynote, Google Slides, Notion covers, wallpapers &amp; video-call backdrops</li>
+              <li>5 theme ZIPs + README_LICENSE with commercial-use licence · 51.9 MB</li>
+            </ul>
+            <div class="product-cta">
+              <div class="price"><s>$7</s><span class="now">$3.50</span><span class="off">−50%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/4k-wallpaper-backdrop-pack?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Get it <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> applied automatically at checkout</p>
+          </div>
+        </article>
       </div>
 
       <div class="store-band">
         <div>
           <p class="store-title">Want to see everything in one place?</p>
-          <p class="store-sub">Browse all nine listings — the seven guides and packs, the All-in-One bundle and the free Starter Kit — in the Naengsu Studio Gumroad store.</p>
+          <p class="store-sub">Browse all ten listings — the eight guides and packs, the All-in-One bundle and the free Starter Kit — in the Naengsu Studio Gumroad store.</p>
         </div>
         <a class="btn btn-outline" href="https://aniag7.gumroad.com/?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Visit the Gumroad store <span aria-hidden="true">→</span></a>
       </div>
@@ -820,7 +873,7 @@
       <div class="section-head">
         <p class="kicker">03 — Books &amp; domestic stores</p>
         <h2 id="books-title">Books &amp; Domestic Stores</h2>
-        <p class="section-sub">Amazon KDP, Kmong (<span lang="ko">크몽</span>) and Jakkawa (<span lang="ko">작가와</span>) titles currently in review or coming soon. Prices below are the submitted list prices — each title will get a direct link here as soon as its store approves the listing.</p>
+        <p class="section-sub">Amazon KDP, Kmong (<span lang="ko">크몽</span>) and Jakkawa (<span lang="ko">작가와</span>) titles — including the first title now live on Amazon: <strong>Executive AI Prompt Bible</strong> (Kindle, $7.99). The rest are publishing, in review or coming soon, and each will get a direct link here as soon as its store approves it.</p>
       </div>
 
       <div class="grid grid-books">
@@ -828,51 +881,52 @@
         <div class="book-col">
           <div class="book-col-head">
             <h3>Amazon KDP</h3>
-            <span class="status review">In review · 6</span>
+            <span class="status-row"><span class="status live">Live · 1</span><span class="status soon">Publishing · 1</span><span class="status review">In review · 4</span></span>
           </div>
           <p class="book-sub">Kindle eBooks (3) &amp; Paperbacks (3) · English</p>
           <ul class="book-list">
             <li>
               <div class="book-row">
-                <p class="book-title">Executive AI Prompt Bible</p>
+                <p class="book-title"><a class="book-link" href="https://www.amazon.com/dp/B0HX4DQXVJ?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Executive AI Prompt Bible</a></p>
                 <span class="book-price">$7.99</span>
               </div>
-              <div class="book-meta"><span class="fmt kindle">Kindle eBook</span><span>50 prompts for reports, proposals, strategy &amp; meetings</span></div>
+              <div class="book-meta"><span class="fmt kindle">Kindle eBook</span><span class="fmt live">Live on Amazon</span><span>50 prompts for reports, proposals, strategy &amp; meetings</span></div>
+              <a class="book-buy" href="https://www.amazon.com/dp/B0HX4DQXVJ?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">View on Amazon <span aria-hidden="true">→</span></a>
             </li>
             <li>
               <div class="book-row">
                 <p class="book-title">30 High-Impact AI Prompts for Busy Professionals</p>
                 <span class="book-price">$6.99</span>
               </div>
-              <div class="book-meta"><span class="fmt kindle">Kindle eBook</span><span>Copy-paste prompts for email, meetings, reports &amp; more</span></div>
+              <div class="book-meta"><span class="fmt kindle">Kindle eBook</span><span class="fmt">In review</span><span>Copy-paste prompts for email, meetings, reports &amp; more</span></div>
             </li>
             <li>
               <div class="book-row">
                 <p class="book-title">2027 Second Brain &amp; Life OS</p>
                 <span class="book-price">$8.99</span>
               </div>
-              <div class="book-meta"><span class="fmt kindle">Kindle eBook</span><span>Goals, projects, reviews, habits &amp; trackers</span></div>
+              <div class="book-meta"><span class="fmt kindle">Kindle eBook</span><span class="fmt">In review</span><span>Goals, projects, reviews, habits &amp; trackers</span></div>
             </li>
             <li>
               <div class="book-row">
                 <p class="book-title">2027 Minimalist Daily &amp; Weekly Planner</p>
                 <span class="book-price">$14.99</span>
               </div>
-              <div class="book-meta"><span class="fmt paper">Paperback</span><span>134 pages · US Letter 8.5 × 11</span></div>
+              <div class="book-meta"><span class="fmt paper">Paperback</span><span class="fmt pub">Publishing</span><span>134 pages · US Letter 8.5 × 11 · ASIN B0HX4LBDPH</span></div>
             </li>
             <li>
               <div class="book-row">
                 <p class="book-title">Executive AI Prompt Bible — Paperback Workbook Edition</p>
                 <span class="book-price">$15.99</span>
               </div>
-              <div class="book-meta"><span class="fmt paper">Paperback</span><span>134 pages · 6 × 9 in · ISBN 9798155042488</span></div>
+              <div class="book-meta"><span class="fmt paper">Paperback</span><span class="fmt">In review</span><span>134 pages · 6 × 9 in · ISBN 9798155042488</span></div>
             </li>
             <li>
               <div class="book-row">
                 <p class="book-title">2027 Second Brain &amp; Life OS — Paperback Workbook Edition</p>
                 <span class="book-price">$15.99</span>
               </div>
-              <div class="book-meta"><span class="fmt paper">Paperback</span><span>130 pages · 6 × 9 in · ISBN 9798155070344</span></div>
+              <div class="book-meta"><span class="fmt paper">Paperback</span><span class="fmt">In review</span><span>130 pages · 6 × 9 in · ISBN 9798155070344</span></div>
             </li>
           </ul>
         </div>
@@ -929,7 +983,7 @@
         </div>
       </div>
 
-      <p class="books-note"><strong>In review</strong> means the store is still checking the listing. Anything approved will be linked here, and final prices may change from the submitted list price at that point.</p>
+      <p class="books-note"><strong>Live on Amazon</strong> links go straight to the Amazon page. <strong>Publishing</strong> means the title passed review and is being pushed to the store. <strong>In review</strong> means the store is still checking the listing — anything approved will be linked here, and final prices may change from the submitted list price at that point.</p>
     </div>
   </section>
 </main>
@@ -958,6 +1012,7 @@
         <a href="https://naengsustudio.substack.com/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Substack</a>
         <a href="https://www.youtube.com/@naengsu-ai" target="_blank" rel="noopener">YouTube</a>
         <a href="https://www.pinterest.com/aniag8043/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Pinterest</a>
+        <a href="https://velog.io/@naengsustudio?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Velog</a>
       </nav>
     </div>
 
