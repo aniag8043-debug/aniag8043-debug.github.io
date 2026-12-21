@@ -150,11 +150,12 @@
   .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 18px; min-height: 66px; }
   .brand { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; color: var(--ink); }
   .brand-mark { width: 30px; height: 30px; flex: none; border-radius: 9px; }
-  .brand-name { font-family: var(--serif); font-weight: 500; font-size: 22px; letter-spacing: .01em; line-height: 1; }
+  .brand-name { font-family: var(--serif); font-weight: 500; font-size: 22px; letter-spacing: .01em; line-height: 1; white-space: nowrap; }
   .brand-ko { font-size: 12px; color: var(--muted); letter-spacing: .06em; margin-left: 2px; white-space: nowrap; }
   .nav { display: flex; align-items: center; gap: 24px; font-size: 14px; font-weight: 500; }
   .nav a { text-decoration: none; color: var(--ink-soft); padding: 6px 0; border-bottom: 1.5px solid transparent; transition: color .18s ease, border-color .18s ease; white-space: nowrap; }
   .nav a:hover { color: var(--sage-deep); border-color: var(--sage); }
+  .nav .sm { display: none; }
 
   /* ---------- Hero ---------- */
   .hero { padding: 76px 28px 56px; }
@@ -373,9 +374,13 @@
   @media (max-width: 760px) {
     .wrap { padding: 0 20px; }
     .hero { padding: 44px 20px 40px; }
-    .header-inner { min-height: 58px; }
-    .nav { gap: 16px; font-size: 13px; overflow-x: auto; scrollbar-width: none; }
+    .header-inner { min-height: 58px; gap: 12px; }
+    .brand { gap: 9px; flex: none; }
+    .brand-mark { width: 28px; height: 28px; }
+    .nav { gap: 16px; font-size: 13.5px; min-width: 0; overflow-x: auto; scrollbar-width: none; }
     .nav::-webkit-scrollbar { display: none; }
+    .nav .lg { display: none; }
+    .nav .sm { display: inline; }
     .brand-ko { display: none; }
     .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .hero-stats > div { padding: 14px 12px 12px; border-bottom: 1px solid var(--line); }
@@ -428,9 +433,9 @@
       <span class="brand-ko" lang="ko">냉수 스튜디오</span>
     </a>
     <nav class="nav" aria-label="Sections">
-      <a href="#free">Free starters</a>
-      <a href="#products">Digital products</a>
-      <a href="#books">Books &amp; stores</a>
+      <a href="#free"><span class="lg">Free starters</span><span class="sm">Free</span></a>
+      <a href="#products"><span class="lg">Digital products</span><span class="sm">Products</span></a>
+      <a href="#books"><span class="lg">Books &amp; stores</span><span class="sm">Books</span></a>
     </nav>
   </div>
 </header>
