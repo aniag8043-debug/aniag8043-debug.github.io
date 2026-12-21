@@ -69,11 +69,15 @@ GITHUB_NAENGSUSTUDIO_PAT=... python3 publish_hub.py   # 실제 실행 시 셸 �
 - 가격·할인·신규 승인 상품이 바뀌면 `index.html` 의 해당 카드만 고치고 `publish_hub.py` 를 다시 실행하면 된다 (blobs → tree → commit → ref fast-forward, 히스토리 보존).
 - 커버 이미지를 바꾸려면 `../gumroad/product-*/cover-1280x720.jpg` 를 교체한 뒤 `build_assets.py` → `publish_hub.py` 순서로 재실행.
 
-## 검증 기록
+## 검증 기록 (2026-12-21)
 
-- `screenshots/` — 데스크톱(1440px) · 모바일(390px) 렌더링 스크린샷 (2026-12-21)
-- HTTP 200 · `index.html` 콘텐츠 확인 · GitHub Pages `status: built` (게시 후 `publish_hub.py` 출력 참고)
-- 링크 점검: 2026-12-21 curl 로 전 외부 링크 응답 확인 (200 — itch.io 는 간헐 503, Medium 은 봇 차단 403으로 페이지 자체는 확인됨)
+- 공개 URL `https://aniag8043-debug.github.io/` **HTTP 200** · `Content-Type: text/html; charset=utf-8` · `Strict-Transport-Security` · `http://` → `https://` **301**
+- GitHub Pages API: `status: built` · `build_type: legacy` · `source: {branch: main, path: /}` · `https_enforced: true`
+- 콘텐츠: `Calm 2027 systems` · `LAUNCH50` 29회 · `utm_source=hub` 22곳 · `AI disclosure` 1곳
+- 자산: `index.html` · `README.md` · `.nojekyll` · `assets/` 16개 = 총 19파일, 외부 링크 23개 모두 응답 200 (itch.io 간헐 503 · Medium 봇 403은 페이지 자체는 정상)
+- 렌더링 검증: 데스크톱 1920×945 · 모바일 390px(iframe 래퍼로 실제 390px 렌더링 확인 후 래퍼 삭제) — 폰트 로드 `loaded`, 커버 6장 800×450 `complete`
+- 커밋: `e46c4dce`(허브 전체 업로드) → `307afc08`(모바일 헤더 한 줄) → `cb4697e`(히어로 스탯) → `864c0f1d`(QA 래퍼 삭제) → README 갱신
+- 스크린샷 `screenshots/` 13장: 데스크톱 7(`hub-desktop-top` · `free` · `products-top` · `products-mid` · `products-bottom` · `books` · `footer`) · 모바일 6(`hub-mobile-top` · `free` · `free-cards` · `products` · `books` · `footer`)
 
 ## AI 활용 표기
 
