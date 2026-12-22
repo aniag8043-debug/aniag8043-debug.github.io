@@ -69,6 +69,11 @@ screenshots/                  desktop + mobile + print QA captures (local only)
 - Print: `window.print()` produced a **single A4 page** (595 × 842 pt) in both EN and KO; placeholders are hidden on print, habit header aligns with the seven day columns.
 - Links audit (DOM): 40 links, all `https://`, all Gumroad links carry `code=LAUNCH50` (except the free starter kit), every outbound link carries `utm_source=prompt_builder&utm_medium=tool&utm_campaign=webtool_01` (YouTube channel link excluded).
 
+## Distribution (2026-12-22)
+
+- Hub root card added in Free Starters (commit `6fcef3018a`) → `https://aniag8043-debug.github.io/prompt-builder/?utm_source=hub&utm_medium=organic`; hero free count 11.
+- Pinterest pins 70–72 (`utm_campaign=webtool_prompt_builder`, board *AI Prompts & Work Tools*): https://www.pinterest.com/pin/1015983997213338296/ · https://www.pinterest.com/pin/1015983997213338319/ · https://www.pinterest.com/pin/1015983997213338347/ — images built by `pinterest/src/build_pins7.py` from the screenshots here (pins 67–69 are Etsy planner pins).
+
 ## Deploy
 
 The site is served by GitHub Pages from the `main` branch (root) of `aniag8043-debug/aniag8043-debug.github.io`. This folder is published under the `prompt-builder/` prefix; the hub's root `index.html` is never modified by the script.
