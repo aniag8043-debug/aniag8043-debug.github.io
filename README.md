@@ -9,7 +9,7 @@ The single landing hub for **Naengsu Studio (냉수 스튜디오)** — *Calm 20
 - **Launch banner** — 🎉 Launch Special: 50% Off Gumroad Digital Products · Code `LAUNCH50` auto-applied
 - **Free Starters & Open Resources** — Free Starter Kit ($0+), Notion template (English), Notion template **2027 Meeting, Report & AI Prompt OS** (English), Notion template (한국어 **Lite** 무료 맛보기 — 1페이지 주간 OS + AI 프롬프트 3종), GitHub `2027-ai-prompt-os-starter`, Substack *The Calm Start*, Velog `@naengsustudio`, itch.io store, YouTube `@naengsu-ai` (냉수의 AI실험실), Pinterest — plus Medium, DEV Community and Hashnode
 - **Digital Products (50% Off with `LAUNCH50`)** — a full-width dark featured card for the **2027 All-in-One Productivity & AI Master Bundle** ($63 value → $39 → **$19.50** with `LAUNCH50`, ZIP of the 6 core products — `/l/all-in-one-2027-bundle`), followed by eight Gumroad products (the six guides plus the **2027 New Year & Spring GoodNotes Sticker + Planner Pack**, $9 → $4.50 — `/l/new-year-spring-2027-planner`, and the **2027 4K Minimalist & Tech Wallpaper + Presentation Backdrop Pack (50 Images)**, $7 → $3.50 — `/l/4k-wallpaper-backdrop-pack`) with regular price, launch price ($3.50–$7.50) and direct links that carry `?code=LAUNCH50&utm_source=hub&utm_medium=organic`
-- **Books & Domestic Stores (Live / In Review)** — Amazon KDP (3 Kindle eBooks + 3 Paperbacks — **Executive AI Prompt Bible** (Kindle, $7.99) is **Live on Amazon** at https://www.amazon.com/dp/B0HX4DQXVJ and **2027 Minimalist Daily & Weekly Planner** (Paperback, $14.99) is **Live on Amazon** at https://www.amazon.com/dp/B0HX4LBDPH; 4 titles in review), Kmong (크몽, 3 Korean digital goods — the full Korean Notion OS is #961628) and Jakkawa (작가와 ebook)
+- **Books & Domestic Stores (Live / In Review)** — Amazon KDP (3 Kindle eBooks + 3 Paperbacks — **Executive AI Prompt Bible** (Kindle, $7.99) is **Live on Amazon** at https://www.amazon.com/dp/B0HX4DQXVJ and **2027 Minimalist Daily & Weekly Planner** (Paperback, $14.99) is **Live on Amazon** at https://www.amazon.com/dp/B0HX4LBDPH; 4 titles in review), Kmong (크몽, **Live · 4** services with direct links — 엑셀 VBA 매크로 자동화 30,000원~ https://kmong.com/gig/952702 · 구글시트 재고·매출·고객 관리 30,000원~ https://kmong.com/gig/952711 · 엑셀·구글시트 수식 오류 해결 10,000원~ https://kmong.com/gig/952692 · AI 라인아트 5,000원~ https://kmong.com/gig/952715 — plus 4 Korean digital goods in review, including the full Korean Notion OS #961628) and Jakkawa (작가와 ebook)
 - **AI disclosure** in the footer
 
 ## Files
@@ -40,6 +40,10 @@ assets/fonts/               EB Garamond, Inter, JetBrains Mono (SIL Open Font Li
 | 2027 4K Wallpaper + Presentation Backdrop Pack | https://aniag7.gumroad.com/l/4k-wallpaper-backdrop-pack?code=LAUNCH50 |
 | Amazon KDP — Executive AI Prompt Bible (Kindle, live) | https://www.amazon.com/dp/B0HX4DQXVJ |
 | Amazon KDP — 2027 Minimalist Daily & Weekly Planner (Paperback, live) | https://www.amazon.com/dp/B0HX4LBDPH |
+| Kmong — 엑셀 VBA 매크로 자동화 (live) | https://kmong.com/gig/952702 |
+| Kmong — 구글시트 재고·매출·고객 관리 (live) | https://kmong.com/gig/952711 |
+| Kmong — 엑셀·구글시트 수식 오류 해결 (live) | https://kmong.com/gig/952692 |
+| Kmong — AI 라인아트 (live) | https://kmong.com/gig/952715 |
 | Free Starter Kit | https://aniag7.gumroad.com/l/free-starter-kit |
 | Notion template (EN) | https://instinctive-cosmonaut-d07.notion.site/2027-Minimalist-Weekly-OS-and-AI-Prompt-Starter-Free-aed4392b4ec8832f95158187fd357faf |
 | Notion template — Meeting, Report & AI Prompt OS (EN) | https://instinctive-cosmonaut-d07.notion.site/2027-Meeting-Report-AI-Prompt-OS-Free-70b4392b4ec88231aa4d01ca29e6370b |
