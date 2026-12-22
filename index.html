@@ -262,6 +262,7 @@
   .card.featured { border-color: #d9c9a6; background: linear-gradient(180deg, #fffdf6 0%, #fffaf0 100%); }
   .card.featured .card-cta { color: #7a5a20; }
   .card.featured .card-cta:hover { border-color: #b48a3e; }
+  .card-cover { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; border: 1px solid var(--line); background: var(--paper-deep); }
 
   .writing-strip {
     margin-top: 20px; padding: 14px 20px; border: 1px dashed var(--line-strong); border-radius: var(--radius-sm);
@@ -270,6 +271,8 @@
   .writing-strip strong { color: var(--ink-soft); font-weight: 600; }
   .writing-strip a { color: var(--sage-deep); font-weight: 600; text-decoration: none; border-bottom: 1.5px solid transparent; }
   .writing-strip a:hover { border-color: var(--sage); }
+  .writing-strip .writing-new { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+  .writing-strip .writing-new a { font-weight: 600; }
 
   /* ---------- Digital products ---------- */
   .grid-products { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; align-items: stretch; }
@@ -512,7 +515,7 @@
         <a class="btn btn-outline" href="#products">See the 50% launch sale <span aria-hidden="true">→</span></a>
       </div>
       <dl class="hero-stats">
-        <div><dt>14</dt><dd>free templates, tools &amp; channels</dd></div>
+        <div><dt>15</dt><dd>free templates, tools &amp; channels</dd></div>
         <div><dt>9</dt><dd>paid guides, packs &amp; the all-in-one bundle — 50% off with <code>LAUNCH50</code></dd></div>
         <div><dt>$3.50</dt><dd>lowest launch price</dd></div>
         <div><dt>Instant</dt><dd>download · PDF, Notion &amp; CSV</dd></div>
@@ -538,6 +541,17 @@
           <h3>Free Starter Kit — 5 AI prompts + 2027 mini planner</h3>
           <p>A 10-page A4 sample with five essential copy-paste prompts and a 2027 mini weekly planner. Free download on Gumroad (pay what you want, $0 is fine).</p>
           <a class="card-cta" href="https://aniag7.gumroad.com/l/free-starter-kit?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Download free <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <img class="card-cover" src="assets/cover-free-monday-reset-pack.jpg" alt="2027 Monday Reset &amp; 3-Line Meeting Summary Pack — free A4 printable cover" width="800" height="450" loading="lazy">
+          <div class="card-top">
+            <span class="tag gold">Free PDF · $0+</span>
+            <span class="card-icon" aria-hidden="true">🗓️</span>
+          </div>
+          <h3>2027 Monday Reset &amp; 3-Line Meeting Summary Pack</h3>
+          <p>A 12-page A4 printable for calmer work weeks: a 20-minute Monday reset worksheet, Mon–Fri &amp; Mon–Sun 08:00–20:00 weekly timeblocks, a 3-line meeting summary with cut-out slips, and five copy-paste AI prompts. Free download on Gumroad (pay what you want, $0 is fine).</p>
+          <a class="card-cta" href="https://aniag7.gumroad.com/l/monday-reset-meeting-pack?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Download free <span class="arr" aria-hidden="true">→</span></a>
         </article>
 
         <article class="card">
@@ -676,7 +690,7 @@
         <a href="https://medium.com/@naengsustudio?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Medium</a>
         <a href="https://dev.to/naengsustudio?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">DEV Community</a>
         <a href="https://naengsustudio.hashnode.dev/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Hashnode</a>
-      </div>
+        <span class="writing-new"><strong>Latest guide:</strong> <a href="https://naengsustudio.hashnode.dev/4-free-browser-tools-for-2027?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">4 Free Browser Tools for 2027 — Hashnode</a> · <a href="https://naengsustudio.substack.com/p/4-free-browser-tools-for-2027-no?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Substack</a></div>
     </div>
   </section>
 
