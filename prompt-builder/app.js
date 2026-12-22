@@ -61,6 +61,7 @@
         'builder.copy': 'Copy prompt',
         'builder.copied': 'Copied ✓',
         'builder.previewKicker': 'Ready to paste',
+        'builder.previewAria': 'Generated prompt',
         'builder.chars': 'chars',
         'builder.previewFoot': 'Works with ChatGPT, Claude, Gemini and Copilot. Nothing you type leaves this page.',
         'builder.tipsTitle': 'Why these prompts work',
@@ -406,6 +407,7 @@
         'builder.copy': '프롬프트 복사',
         'builder.copied': '복사됨 ✓',
         'builder.previewKicker': '복사해서 바로 붙여넣기',
+        'builder.previewAria': '생성된 프롬프트',
         'builder.chars': '자',
         'builder.previewFoot': 'ChatGPT·Claude·Gemini·Copilot에서 그대로 사용. 입력한 내용은 이 페이지를 떠나지 않습니다.',
         'builder.tipsTitle': '왜 결과가 달라질까요',
@@ -1173,7 +1175,7 @@
     var head = document.createElement('div');
     head.className = 'hrow hhead';
     var h0 = document.createElement('span');
-    h0.className = 'sr-only'; h0.textContent = D.ui['sheet.habitColumn'];
+    h0.className = 'hhead-spacer'; h0.setAttribute('aria-hidden', 'true');
     head.appendChild(h0);
     for (var d0 = 0; d0 < 7; d0++) {
       var cell = document.createElement('div');
