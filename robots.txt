@@ -1,0 +1,12 @@
+# robots.txt — Naengsu Studio (aniag8043-debug.github.io)
+# Host-level robots file for the hub and the three free browser tools.
+User-agent: *
+Allow: /
+
+Allow: /prompt-builder/
+Allow: /habit-tracker/
+Allow: /weekly-timeblock/
+
+Sitemap: https://aniag8043-debug.github.io/sitemap.xml
+Sitemap: https://aniag8043-debug.github.io/habit-tracker/sitemap.xml
+Sitemap: https://aniag8043-debug.github.io/weekly-timeblock/sitemap.xml
