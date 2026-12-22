@@ -385,6 +385,17 @@
   .book-buy:hover { background: #2b3327; }
   .books-note { margin: 18px 0 0; font-size: 13.5px; color: var(--muted); }
   .book-group { margin: 18px 0 4px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 11.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .etsy-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .etsy-item { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--paper); overflow: hidden; }
+  .etsy-thumb { display: block; aspect-ratio: 1 / 1; background: var(--paper-deep); overflow: hidden; }
+  .etsy-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease; }
+  .etsy-thumb:hover img { transform: scale(1.03); }
+  .etsy-info { display: flex; flex-direction: column; gap: 6px; flex: 1; padding: 12px 13px 14px; }
+  .etsy-info .book-title { font-size: 13.5px; line-height: 1.35; }
+  .etsy-info .book-price { font-size: 18px; }
+  .etsy-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+  .etsy-desc { margin: 0; font-size: 11.5px; line-height: 1.5; color: var(--muted); }
+  .etsy-info .book-buy { margin-top: auto; align-self: flex-start; padding: 5px 11px; }
 
   /* ---------- Footer ---------- */
   .site-footer { margin-top: 56px; background: var(--paper-deep); border-top: 1px solid var(--line); padding: 48px 0 30px; }
@@ -431,6 +442,11 @@
     .product-bundle .product-body { padding: 22px 20px 20px; }
     .store-band { padding: 20px; }
     .book-col { padding: 20px; }
+    .etsy-grid { gap: 12px; }
+    .etsy-info { padding: 10px 11px 12px; }
+    .etsy-info .book-title { font-size: 12.5px; }
+    .etsy-desc { font-size: 11px; }
+    .etsy-info .book-buy { padding: 5px 9px; font-size: 11px; }
   }
   @media (max-width: 420px) {
     .brand-name { font-size: 20px; }
@@ -884,7 +900,7 @@
       <div class="section-head">
         <p class="kicker">03 — Books, stores &amp; marketplaces</p>
         <h2 id="books-title">Books, Stores &amp; Marketplaces</h2>
-        <p class="section-sub">Amazon KDP, Kmong (<span lang="ko">크몽</span>), Jakkawa (<span lang="ko">작가와</span>) and now Etsy — two books are live on Amazon: <strong>Executive AI Prompt Bible</strong> (Kindle, $7.99) and <strong>2027 Minimalist Daily &amp; Weekly Planner</strong> (Paperback, $14.99); four Kmong services are live from 5,000원; and the <strong>NaengsuStudio</strong> Etsy shop is open with its first listing, the <strong>2027 Minimalist Daily and Weekly Planner</strong> ($8.90). The rest are in review, and each will get a direct link here as soon as its store approves it.</p>
+        <p class="section-sub">Amazon KDP, Kmong (<span lang="ko">크몽</span>), Jakkawa (<span lang="ko">작가와</span>) and Etsy — two books are live on Amazon: <strong>Executive AI Prompt Bible</strong> (Kindle, $7.99) and <strong>2027 Minimalist Daily &amp; Weekly Planner</strong> (Paperback, $14.99); four Kmong services are live from 5,000원; and the <strong>NaengsuStudio</strong> Etsy shop now has four 2027 digital planners live ($8.90–$10.90), each linked below. The rest are in review, and each will get a direct link here as soon as its store approves it.</p>
       </div>
 
       <div class="grid grid-books">
@@ -1021,20 +1037,56 @@
         <div class="book-col">
           <div class="book-col-head">
             <h3>Etsy <span lang="ko" style="font-family: var(--sans); font-size: 15px; color: var(--muted); font-weight: 500;">NaengsuStudio</span></h3>
-            <span class="status live">Live · 1</span>
+            <span class="status live">Live · 4</span>
           </div>
-          <p class="book-sub">English digital printables · 1 live — <a class="book-link" href="https://www.etsy.com/shop/NaengsuStudio?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">etsy.com/shop/NaengsuStudio</a></p>
-          <ul class="book-list">
-            <li>
-              <div class="book-row">
+          <p class="book-sub">English digital printables · 4 live — <a class="book-link" href="https://www.etsy.com/shop/NaengsuStudio?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">etsy.com/shop/NaengsuStudio</a></p>
+          <ul class="etsy-grid">
+            <li class="etsy-item">
+              <a class="etsy-thumb" href="https://www.etsy.com/listing/4645923815/2027-minimalist-daily-and-weekly-planner?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">
+                <img src="assets/etsy-cover-minimalist.jpg" alt="2027 Minimalist Daily and Weekly Planner — cover, January 2027 calendar and year-at-a-glance pages" width="600" height="600" loading="lazy">
+              </a>
+              <div class="etsy-info">
                 <p class="book-title"><a class="book-link" href="https://www.etsy.com/listing/4645923815/2027-minimalist-daily-and-weekly-planner?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">2027 Minimalist Daily and Weekly Planner</a></p>
-                <span class="book-price">$8.90</span>
+                <div class="etsy-meta"><span class="book-price">$8.90</span><span class="fmt live">Live on Etsy</span></div>
+                <p class="etsy-desc">Printable PDF · 30 pages · A4 · month, week &amp; day layouts, habit tracker</p>
+                <a class="book-buy" href="https://www.etsy.com/listing/4645923815/2027-minimalist-daily-and-weekly-planner?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">View on Etsy <span aria-hidden="true">→</span></a>
               </div>
-              <div class="book-meta"><span class="fmt paper">Printable PDF</span><span class="fmt live">Live on Etsy</span><span>30 pages · A4 · print at home or on an iPad</span></div>
-              <a class="book-buy" href="https://www.etsy.com/listing/4645923815/2027-minimalist-daily-and-weekly-planner?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">View on Etsy <span aria-hidden="true">→</span></a>
+            </li>
+            <li class="etsy-item">
+              <a class="etsy-thumb" href="https://www.etsy.com/listing/4645931278/2027-simple-kawaii-digital-planner-10?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">
+                <img src="assets/etsy-cover-kawaii.jpg" alt="2027 Simple Kawaii Digital Planner &amp; 10 PNG Stickers — pastel cover with a bear, bunny and chick, plus a January 2027 calendar" width="600" height="600" loading="lazy">
+              </a>
+              <div class="etsy-info">
+                <p class="book-title"><a class="book-link" href="https://www.etsy.com/listing/4645931278/2027-simple-kawaii-digital-planner-10?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">2027 Simple Kawaii Digital Planner &amp; 10 PNG Stickers</a></p>
+                <div class="etsy-meta"><span class="book-price">$8.90</span><span class="fmt live">Live on Etsy</span></div>
+                <p class="etsy-desc">Printable PDF + 10 PNG stickers · 30 pages · A4 · GoodNotes or print</p>
+                <a class="book-buy" href="https://www.etsy.com/listing/4645931278/2027-simple-kawaii-digital-planner-10?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">View on Etsy <span aria-hidden="true">→</span></a>
+              </div>
+            </li>
+            <li class="etsy-item">
+              <a class="etsy-thumb" href="https://www.etsy.com/listing/4645942689/pink-coquette-glam-kawaii-2027-digital?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">
+                <img src="assets/etsy-cover-glam.jpg" alt="Pink Coquette Glam Kawaii 2027 Digital Planner &amp; 10 PNG Stickers — blush pink cover with a bow, kitty and bunny, plus a January 2027 calendar" width="600" height="600" loading="lazy">
+              </a>
+              <div class="etsy-info">
+                <p class="book-title"><a class="book-link" href="https://www.etsy.com/listing/4645942689/pink-coquette-glam-kawaii-2027-digital?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Pink Coquette Glam Kawaii 2027 Digital Planner &amp; 10 PNG Stickers</a></p>
+                <div class="etsy-meta"><span class="book-price">$10.90</span><span class="fmt live">Live on Etsy</span></div>
+                <p class="etsy-desc">Printable PDF + 10 PNG stickers · 30 pages · A4 · bow, kitty, weekly &amp; daily</p>
+                <a class="book-buy" href="https://www.etsy.com/listing/4645942689/pink-coquette-glam-kawaii-2027-digital?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">View on Etsy <span aria-hidden="true">→</span></a>
+              </div>
+            </li>
+            <li class="etsy-item">
+              <a class="etsy-thumb" href="https://www.etsy.com/listing/4645945361/2027-new-year-and-spring-goodnotes?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">
+                <img src="assets/etsy-cover-season.jpg" alt="2027 New Year and Spring GoodNotes Planner + 18 PNG Stickers — deep green and gold cover with sakura blossoms and a January 2027 calendar" width="600" height="600" loading="lazy">
+              </a>
+              <div class="etsy-info">
+                <p class="book-title"><a class="book-link" href="https://www.etsy.com/listing/4645945361/2027-new-year-and-spring-goodnotes?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">2027 New Year and Spring GoodNotes Planner + 18 PNG Stickers</a></p>
+                <div class="etsy-meta"><span class="book-price">$8.90</span><span class="fmt live">Live on Etsy</span></div>
+                <p class="etsy-desc">Printable PDF + 18 PNG stickers · 30 pages · A4 · Sakura, Seollal, Valentine</p>
+                <a class="book-buy" href="https://www.etsy.com/listing/4645945361/2027-new-year-and-spring-goodnotes?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">View on Etsy <span aria-hidden="true">→</span></a>
+              </div>
             </li>
           </ul>
-          <p class="books-note">Instant digital download — month, week and day layouts, habit trackers and monthly reviews. Browse the whole shop for new printable planners and sticker packs.</p>
+          <p class="books-note">Instant digital downloads — 2027 planners for print or an iPad, with monthly, weekly and daily layouts, habit trackers and transparent PNG sticker packs. Browse the whole shop for new printable planners and sticker packs.</p>
           <a class="book-buy" href="https://www.etsy.com/shop/NaengsuStudio?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Visit the Etsy shop <span aria-hidden="true">→</span></a>
         </div>
 
@@ -1058,7 +1110,7 @@
         </div>
       </div>
 
-      <p class="books-note"><strong>Live on Amazon</strong> and <strong>Live on Kmong</strong> links go straight to the store page. <strong>Publishing</strong> means the title passed review and is being pushed to the store. <strong>In review</strong> means the store is still checking the listing — anything approved will be linked here, and final prices may change from the submitted list price at that point. Kmong prices are starting prices; Kmong adds a 4.5% fee (VAT included) at checkout.</p>
+      <p class="books-note"><strong>Live on Amazon</strong>, <strong>Live on Kmong</strong> and <strong>Live on Etsy</strong> links go straight to the store page. <strong>Publishing</strong> means the title passed review and is being pushed to the store. <strong>In review</strong> means the store is still checking the listing — anything approved will be linked here, and final prices may change from the submitted list price at that point. Kmong prices are starting prices; Kmong adds a 4.5% fee (VAT included) at checkout.</p>
     </div>
   </section>
 </main>
