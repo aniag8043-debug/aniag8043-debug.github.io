@@ -1,7 +1,8 @@
 # Naengsu Studio · Micro Web Tool 01 — 2027 AI Prompt Builder & Weekly Focus Checklist
 
-**Live:** https://aniag8043-debug.github.io/prompt-builder/
+**Live:** https://aniag8043-debug.github.io/prompt-builder/ (HTTP 200, GitHub Pages `built`, verified 2026-12-22)
 **Hub:** https://aniag8043-debug.github.io/ (untouched — this tool lives in the `prompt-builder/` sub-folder of the same repository)
+**Repo:** `aniag8043-debug/aniag8043-debug.github.io` · commits `365a340903` (first publish) → `48ef3ecd09` (KO wrapping, print polish, habit header) → `2f292f206d` (`app.js?v=2` cache-bust, aria fix); QA wrapper removed in `81b664ee33`. The hub's root `index.html` blob SHA was confirmed unchanged after every commit.
 
 A zero-cost, zero-server micro web tool: everything is client-side JavaScript (no API keys, no accounts, no cookies, no analytics, no network calls after the page loads). English + Korean toggle (EN · 한) with automatic browser-language detection and `?lang=ko` / `?lang=en` override.
 
@@ -43,7 +44,7 @@ Each generated prompt has the same six-part skeleton: **Role → Context → Tas
 ## Files
 
 ```
-index.html                    single page (inline CSS, local fonts, semantic landmarks)
+index.html                    single page (inline CSS, local fonts, semantic landmarks; loads app.js?v=2)
 app.js                        all logic + EN/KO dictionary + prompt data (no dependencies)
 assets/favicon.svg            brand mark (same as the hub)
 assets/og-image-1200x630.jpg  social preview (built by build_og.py)
@@ -60,6 +61,13 @@ screenshots/                  desktop + mobile + print QA captures (local only)
 - `naengsu-pt-01-builder-v1` — language, selected type/tone, per-type field values
 - `naengsu-pt-01-week-v1` — week start, goal, top 3, habits (5×7), memo
 - Nothing is sent to a server. Clearing site data removes everything.
+
+## QA record (2026-12-22)
+
+- Desktop (1920 viewport) and 390px mobile (temporary same-origin iframe wrapper, deleted after capture) screenshots in `screenshots/` — KO + EN.
+- Tested live: example fill → type switch (report → excel) → tone → EN/한 toggle → copy prompt (clipboard OK, button shows “Copied ✓”) → weekly goal/Top 3/habit checks → stats (1/1, 1/3, 2) → localStorage reload persistence → Jump to this week / Reset (confirm).
+- Print: `window.print()` produced a **single A4 page** (595 × 842 pt) in both EN and KO; placeholders are hidden on print, habit header aligns with the seven day columns.
+- Links audit (DOM): 40 links, all `https://`, all Gumroad links carry `code=LAUNCH50` (except the free starter kit), every outbound link carries `utm_source=prompt_builder&utm_medium=tool&utm_campaign=webtool_01` (YouTube channel link excluded).
 
 ## Deploy
 
