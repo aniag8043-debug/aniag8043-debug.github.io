@@ -10,12 +10,17 @@ iframe{width:390px;height:844px;border:1px solid #9a9488;background:#fff;border-
 var p = new URLSearchParams(location.search);
 var to = p.get('to') || 'top';
 var lang = p.get('lang') || 'ko';
-var src = '/prompt-builder/?lang=' + lang + '&v=' + Date.now();
-if (to !== 'top') src += '#' + to;
 var f = document.getElementById('f');
 f.addEventListener('load', function(){
   var y = parseInt(p.get('y') || '0', 10);
-  if (y) setTimeout(function(){ try { f.contentWindow.scrollBy(0, y); } catch(e){} }, 300);
+  setTimeout(function(){
+    try {
+      var doc = f.contentDocument, win = f.contentWindow;
+      var base = 0;
+      if (to !== 'top') { var el = doc.getElementById(to); if (el) base = el.getBoundingClientRect().top + win.pageYOffset - 70; }
+      win.scrollTo({ top: Math.max(0, base + y), behavior: 'instant' });
+    } catch (e) {}
+  }, 600);
 });
-f.src = src;
+f.src = '/prompt-builder/?lang=' + lang + '&v=' + Date.now();
 </script></body></html>
