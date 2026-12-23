@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Naengsu Studio — Calm 2027 Systems &amp; Practical AI Workflows</title>
-<meta name="description" content="Free 2027 Notion templates, AI prompt libraries and calm planners from Naengsu Studio (냉수 스튜디오). 50% off every Gumroad digital product with code LAUNCH50 — applied automatically.">
+<meta name="description" content="Free 2027 Notion templates, AI prompt libraries and calm planners from Naengsu Studio (냉수 스튜디오). 50% off Gumroad digital packs with code LAUNCH50 — applied automatically.">
 <meta name="theme-color" content="#1c1a17">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://aniag8043-debug.github.io/">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Naengsu Studio">
 <meta property="og:title" content="Naengsu Studio — Calm 2027 Systems &amp; Practical AI Workflows">
-<meta property="og:description" content="Free Notion templates, AI prompt libraries and calm planners. Launch special: 50% off every Gumroad digital product with code LAUNCH50.">
+<meta property="og:description" content="Free Notion templates, AI prompt libraries and calm planners. Launch special: 50% off Gumroad digital packs with code LAUNCH50.">
 <meta property="og:url" content="https://aniag8043-debug.github.io/">
 <meta property="og:image" content="https://aniag8043-debug.github.io/assets/og-image-1200x630.jpg">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <meta property="og:locale:alternate" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Naengsu Studio — Calm 2027 Systems &amp; Practical AI Workflows">
-<meta name="twitter:description" content="Free Notion templates, AI prompt libraries and calm planners. 50% off Gumroad digital products with code LAUNCH50.">
+<meta name="twitter:description" content="Free Notion templates, AI prompt libraries and calm planners. 50% off Gumroad digital packs with code LAUNCH50.">
 <meta name="twitter:image" content="https://aniag8043-debug.github.io/assets/og-image-1200x630.jpg">
 <script type="application/ld+json">
 {
@@ -337,6 +337,31 @@
   .product-bundle .auto-note { color: #b6b2a0; }
   .product-bundle .auto-note code { color: var(--gold); }
 
+  /* ---------- Featured B2B workshop kit card ---------- */
+  .product-feature {
+    grid-column: 1 / -1;
+    display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+    background: linear-gradient(135deg, #fffaf0 0%, #f3e8d2 100%);
+    border-color: #d9c9a6;
+  }
+  .product-feature:hover { border-color: #b48a3e; }
+  .product-feature .product-media { background: #e7dcc4; align-self: center; }
+  .product-feature .sale-flag { background: var(--gold); color: #241c0f; letter-spacing: .07em; }
+  .product-feature .product-body { padding: 26px 30px 24px; gap: 11px; }
+  .product-feature .chip { background: rgba(154, 116, 52, .13); color: #6f511d; }
+  .product-feature h3 { font-size: 35px; margin-top: 0; }
+  .product-feature .sub { color: #7a5a20; font-size: 14px; }
+  .product-feature .desc { color: var(--ink-soft); font-size: 14.5px; }
+  .product-feature ul { color: var(--ink-soft); font-size: 13.5px; }
+  .product-feature li::before { background: var(--gold); }
+  .product-feature .product-cta { border-top-color: #d9c9a6; }
+  .product-feature .price .now { font-size: 42px; }
+  .product-feature .off { background: rgba(154, 116, 52, .16); color: #6f511d; }
+  .product-feature .btn-buy { background: var(--gold); color: #241c0f; box-shadow: 0 12px 24px -14px rgba(122, 90, 32, .65); white-space: nowrap; flex: none; }
+  .product-feature .btn-buy:hover { background: #b48a3e; }
+  .product-feature .auto-note { color: #7a6a4d; }
+  .product-feature .auto-note code { color: #6f511d; }
+
   .store-band {
     margin-top: 24px; padding: 22px 26px; border-radius: var(--radius);
     background: var(--dark); color: var(--cream);
@@ -421,7 +446,7 @@
     .grid-free { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .grid-products { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .grid-books { grid-template-columns: 1fr; }
-    .product-bundle { grid-template-columns: 1fr; }
+    .product-bundle, .product-feature { grid-template-columns: 1fr; }
   }
   @media (max-width: 760px) {
     .wrap { padding: 0 20px; }
@@ -442,8 +467,8 @@
     .launch-inner { padding: 10px 18px; font-size: 13px; gap: 4px 10px; }
     .grid-free, .grid-products { grid-template-columns: 1fr; }
     .product h3 { font-size: 24px; }
-    .product-bundle h3 { font-size: 28px; }
-    .product-bundle .product-body { padding: 22px 20px 20px; }
+    .product-bundle h3, .product-feature h3 { font-size: 28px; }
+    .product-bundle .product-body, .product-feature .product-body { padding: 22px 20px 20px; }
     .store-band { padding: 20px; }
     .book-col { padding: 20px; }
     .etsy-grid { gap: 12px; }
@@ -508,7 +533,7 @@
       <p class="lede">
         Notion templates, copy-paste prompt libraries and quiet planners that help you think, plan and get the
         busywork done — without rebuilding your whole life every January. Start with the free resources, or take
-        <strong>50% off every paid download</strong> with code <code>LAUNCH50</code> (applied automatically through the links below).
+        <strong>50% off every paid digital pack</strong> with code <code>LAUNCH50</code> (applied automatically through the links below — the new B2B workshop kit is regular price).
       </p>
       <div class="hero-cta">
         <a class="btn btn-dark" href="#free">Explore free starters</a>
@@ -516,7 +541,7 @@
       </div>
       <dl class="hero-stats">
         <div><dt>24</dt><dd>free templates, tools &amp; channels</dd></div>
-        <div><dt>11</dt><dd>paid guides, packs &amp; the all-in-one bundle — 50% off with <code>LAUNCH50</code></dd></div>
+        <div><dt>12</dt><dd>paid guides, packs, the B2B workshop kit &amp; the all-in-one bundle — <code>LAUNCH50</code> 50% off on digital packs</dd></div>
         <div><dt>$3.50</dt><dd>lowest launch price</dd></div>
         <div><dt>Instant</dt><dd>download · PDF, Notion &amp; CSV</dd></div>
       </dl>
@@ -787,14 +812,38 @@
         <span class="writing-new"><strong>Latest guides:</strong> <a href="https://dev.to/naengsustudio/43-sales-at-350-vs-6-at-2552-the-good-better-best-bundle-math-for-a-150-month-free-1fo6?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">43 Sales at $3.50 vs 6 at $25.52: The Good / Better / Best Bundle Math — DEV</a> · <a href="https://medium.com/@naengsustudio/seven-free-browser-tools-zero-sign-ups-the-2027-toolkit-i-built-on-static-html-60529143d685?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Seven Free Browser Tools, Zero Sign-Ups — Medium</a> · <a href="https://naengsustudio.hashnode.dev/bundle-pricing-lab-vanilla-javascript-3-tier?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Building a 3-Tier Pricing &amp; Bundle Discount Calculator — Hashnode</a> · <a href="https://velog.io/@naengsustudio/%EB%94%94%EC%A7%80%ED%84%B8-%EC%83%81%ED%92%88-3%EB%8B%A8-%EA%B0%80%EA%B2%A9%ED%91%9C-%EB%B2%88%EB%93%A4-6%EA%B1%B4-%EC%9B%94-20%EB%A7%8C%EC%9B%90?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">디지털 상품 3단 가격표와 20% 번들 할인 — Velog</a> · <a href="https://naengsustudio.substack.com/p/the-3-tier-pricing-ladder-6-bundle?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">The 3-Tier Pricing Ladder: 6 Bundle Sales or 43 Singles — Substack</a></div>
         </div>
         <p class="section-sub" style="margin-top: 12px;">
-          Ten calm, practical products — six core guides plus the <strong>2027 New Year &amp; Spring Sticker + Planner Pack</strong>, the <strong>2027 4K Wallpaper + Presentation Backdrop Pack</strong>, the <strong>2027 Monthly Budget &amp; Subscription Audit System</strong> and the new <strong>2027 Meeting &amp; Decision Operating System</strong> — or
+          Eleven calm, practical products — six core guides plus the <strong>2027 New Year &amp; Spring Sticker + Planner Pack</strong>, the <strong>2027 4K Wallpaper + Presentation Backdrop Pack</strong>, the <strong>2027 Monthly Budget &amp; Subscription Audit System</strong>, the <strong>2027 Meeting &amp; Decision Operating System</strong> and the new <strong>AI Training Kit for Small Teams</strong> (B2B workshop kit, regular price from $49) — or
           all six core guides together in the <strong>All-in-One 2027 Master Bundle</strong> for
-          <strong>$19.50</strong> with <code>LAUNCH50</code>. Instant download, yours to keep. Every button below opens
+          <strong>$19.50</strong> with <code>LAUNCH50</code>. Instant download, yours to keep. Every button below except the regular-price B2B kit opens
           Gumroad with <code>?code=LAUNCH50</code> already attached, so the 50% launch discount is applied at checkout automatically.
         </p>
       </div>
 
       <div class="grid grid-products">
+        <!-- 00 · FLAGSHIP B2B WORKSHOP KIT (featured, full width) -->
+        <article class="product product-feature">
+          <div class="product-media">
+            <img src="assets/cover-12-team-ai-training-kit.jpg" alt="AI Training Kit for Small Teams — 60-Minute Manager-Run Workshop (2027 Edition): 16-page Facilitator Guide, the 60-minute run of show, a green/yellow/red Team AI Policy Checklist and a 12-question post-session survey" width="800" height="450">
+            <span class="sale-flag">NEW · B2B WORKSHOP KIT</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta"><span class="chip">B2B Workshop</span><span class="chip">3 PDFs + 2 CSVs + survey</span><span class="chip">ZIP · 9 files</span></div>
+            <h3>AI Training Kit for Small Teams — 60-Minute Manager-Run Workshop (2027 Edition)</h3>
+            <p class="sub">From $49 · Starter $49 · Team $79 · Team+ $129</p>
+            <p class="desc">A 60-minute AI workshop any manager can run for a small team — no trainer, no slide deck. 16p Facilitator Guide · 10p Participant Workbook · 1p Policy Checklist · 2 CSVs · 12-question survey. Human-reviewed, AI-assisted.</p>
+            <ul>
+              <li>16-page Facilitator Guide, 10-page Participant Workbook and 1-page Team AI Policy Checklist (A4 PDF)</li>
+              <li>2 sample-data CSVs (customer feedback log, weekly team ops snapshot) + 12-question post-session survey (MD + 2 CSV) + README_LICENSE</li>
+              <li>Starter $49 (up to 5 people, one 60-min session) · Team $79 (up to 10, unlimited sessions within one team) · Team+ $129 (up to 30, unlimited team-to-team sessions + 12-month updates)</li>
+            </ul>
+            <div class="product-cta">
+              <div class="price"><span class="now">From $49</span><span class="off">Regular price</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/ai-training-kit-small-teams?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Get the kit <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note">Regular price — <code>LAUNCH50</code> does not apply · three licence tiers at checkout: <code>Starter $49</code> · <code>Team $79</code> · <code>Team+ $129</code></p>
+          </div>
+        </article>
+
         <!-- 0 · ALL-IN-ONE BUNDLE (featured, full width) -->
         <article class="product product-bundle">
           <div class="product-media">
@@ -1063,7 +1112,7 @@
       <div class="store-band">
         <div>
           <p class="store-title">Want to see everything in one place?</p>
-          <p class="store-sub">Browse all sixteen listings — the ten guides and packs, the All-in-One bundle and the five free starters — in the Naengsu Studio Gumroad store.</p>
+          <p class="store-sub">Browse all seventeen listings — the ten guides and packs, the new B2B AI training kit, the All-in-One bundle and the five free starters — in the Naengsu Studio Gumroad store.</p>
         </div>
         <a class="btn btn-outline" href="https://aniag7.gumroad.com/?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Visit the Gumroad store <span aria-hidden="true">→</span></a>
       </div>
