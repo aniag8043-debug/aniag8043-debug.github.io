@@ -363,6 +363,12 @@
   .product-feature .btn-buy:hover { background: #b48a3e; }
   .product-feature .auto-note { color: #7a6a4d; }
   .product-feature .auto-note code { color: #6f511d; }
+  .product .ladder {
+    margin: 0; display: inline-flex; flex-wrap: wrap; align-items: center; gap: 2px 5px; width: fit-content;
+    font-size: 12.5px; font-weight: 600; line-height: 1.45; color: #6f511d;
+    background: rgba(154, 116, 52, .10); border: 1px solid #e2d1ad; border-radius: 12px; padding: 6px 13px;
+  }
+  .product .ladder strong { font-weight: 700; color: #4f3a12; }
 
   .store-band {
     margin-top: 24px; padding: 22px 26px; border-radius: var(--radius);
@@ -535,7 +541,7 @@
       <p class="lede">
         Notion templates, copy-paste prompt libraries and quiet planners that help you think, plan and get the
         busywork done — without rebuilding your whole life every January. Start with the free resources, or take
-        <strong>50% off every paid digital pack</strong> with code <code>LAUNCH50</code> (applied automatically through the links below — the new B2B workshop kit is regular price).
+        <strong>50% off every paid digital pack</strong> with code <code>LAUNCH50</code> (applied automatically through the links below — the $2.99 Quickstart and the new B2B workshop kit are regular price).
       </p>
       <div class="hero-cta">
         <a class="btn btn-dark" href="#free">Explore free starters</a>
@@ -543,7 +549,7 @@
       </div>
       <dl class="hero-stats">
         <div><dt>24</dt><dd>free templates, tools &amp; channels</dd></div>
-        <div><dt>15</dt><dd>paid guides, packs, the B2B workshop kit, the Japanese edition &amp; the all-in-one bundle — <code>LAUNCH50</code> 50% off on digital packs</dd></div>
+        <div><dt>16</dt><dd>paid guides, packs, the $2.99 Quickstart, the B2B workshop kit, the Japanese edition &amp; the all-in-one bundle — <code>LAUNCH50</code> 50% off on digital packs</dd></div>
         <div><dt>$3.50</dt><dd>lowest launch price</dd></div>
         <div><dt>Instant</dt><dd>download · PDF, Notion &amp; CSV</dd></div>
       </dl>
@@ -790,7 +796,7 @@
             <span class="card-icon" aria-hidden="true">🎬</span>
           </div>
           <h3><span lang="ko">냉수의 AI실험실</span></h3>
-          <p>Daily Shorts with copy-paste AI workflows and prompts for office life — in Korean. Practical, fast, and tested on real work.</p>
+          <p>Daily Shorts with copy-paste AI workflows and prompts for office life — in Korean. 4,500+ views and counting. Practical, fast, and tested on real work.</p>
           <a class="card-cta" href="https://www.youtube.com/@naengsu-ai" target="_blank" rel="noopener">Watch on YouTube <span class="arr" aria-hidden="true">→</span></a>
         </article>
 
@@ -800,7 +806,7 @@
             <span class="card-icon" aria-hidden="true">📌</span>
           </div>
           <h3>Naengsu Studio boards</h3>
-          <p>Planner aesthetics, Notion layouts and AI prompt cards, pinned daily — six boards of calm ideas for your 2027 setup.</p>
+          <p>241 pins across six boards — planner aesthetics, Notion layouts and AI prompt cards, pinned daily for your 2027 setup.</p>
           <a class="card-cta" href="https://www.pinterest.com/aniag8043/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Follow on Pinterest <span class="arr" aria-hidden="true">→</span></a>
         </article>
       </div>
@@ -811,17 +817,54 @@
         <a href="https://dev.to/naengsustudio?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">DEV Community</a>
         <a href="https://naengsustudio.hashnode.dev/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Hashnode</a>
         <a href="https://velog.io/@naengsustudio?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Velog</a>
-        <span class="writing-new"><strong>Latest guides:</strong> <a href="https://dev.to/naengsustudio/how-to-run-a-60-minute-ai-workshop-for-your-small-team-no-trainer-no-slide-deck-eof?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">How to Run a 60-Minute AI Workshop for Your Small Team — DEV</a> · <a href="https://medium.com/@naengsustudio/the-spreadsheet-that-didnt-add-up-a-60-minute-ai-workshop-for-small-teams-c61cd721e63a?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">The Spreadsheet That Didn't Add Up — Medium</a> · <a href="https://naengsustudio.hashnode.dev/ai-data-guardrails-10-step-masking-rule?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Your Team Is Pasting Customer Data Into a Chat Box — Hashnode</a> · <a href="https://velog.io/@naengsustudio/%EB%94%94%EC%A7%80%ED%84%B8-%EC%83%81%ED%92%88-3%EB%8B%A8-%EA%B0%80%EA%B2%A9%ED%91%9C-%EB%B2%88%EB%93%A4-6%EA%B1%B4-%EC%9B%94-20%EB%A7%8C%EC%9B%90?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">디지털 상품 3단 가격표와 20% 번들 할인 — Velog</a> · <a href="https://naengsustudio.substack.com/p/the-hour-that-teaches-your-team-to?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">The Hour That Teaches Your Team to Use AI Without Leaking Data — Substack</a></div>
+        <span class="writing-new"><strong>Latest guides:</strong> <a href="https://dev.to/naengsustudio/how-to-run-a-60-minute-ai-workshop-for-your-small-team-no-trainer-no-slide-deck-eof?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">How to Run a 60-Minute AI Workshop for Your Small Team — DEV</a> · <a href="https://medium.com/@naengsustudio/the-spreadsheet-that-didnt-add-up-a-60-minute-ai-workshop-for-small-teams-c61cd721e63a?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">The Spreadsheet That Didn't Add Up — Medium</a> · <a href="https://naengsustudio.hashnode.dev/ai-data-guardrails-10-step-masking-rule?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Your Team Is Pasting Customer Data Into a Chat Box — Hashnode</a> · <a href="https://velog.io/@naengsustudio/%EB%94%94%EC%A7%80%ED%84%B8-%EC%83%81%ED%92%88-3%EB%8B%A8-%EA%B0%80%EA%B2%A9%ED%91%9C-%EB%B2%88%EB%93%A4-6%EA%B1%B4-%EC%9B%94-20%EB%A7%8C%EC%9B%90?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">디지털 상품 3단 가격표와 20% 번들 할인 — Velog</a> · <a href="https://naengsustudio.substack.com/p/the-hour-that-teaches-your-team-to?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">The Hour That Teaches Your Team to Use AI Without Leaking Data — Substack</a></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DIGITAL PRODUCTS ================= -->
+  <section class="block" id="products" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">02 — Digital products · start here</p>
+        <div class="h2-row">
+          <h2 id="products-title">Digital Products</h2>
+          <span class="pill">🏷️ 50% Off with <code>LAUNCH50</code></span>
         </div>
         <p class="section-sub" style="margin-top: 12px;">
-          Fourteen calm, practical products — six core guides plus the <strong>2027 New Year &amp; Spring Sticker + Planner Pack</strong>, the <strong>2027 4K Wallpaper + Presentation Backdrop Pack</strong>, the <strong>2027 Monthly Budget &amp; Subscription Audit System</strong>, the <strong>2027 Meeting &amp; Decision Operating System</strong>, the <strong>AI Training Kit for Small Teams</strong> (B2B workshop kit, regular price from $49), two new field guides, <strong>The Solo Operator's AI Team Playbook (2027)</strong> and <strong>My AI Employee Lives in a Mac Mini</strong>, and the Japanese Edition, <strong>AI Delkko（AIデルコ）実践ガイド（2027 · Japanese Edition）</strong> — or
+          Fifteen calm, practical products — six core guides plus the <strong>2027 New Year &amp; Spring Sticker + Planner Pack</strong>, the <strong>2027 4K Wallpaper + Presentation Backdrop Pack</strong>, the <strong>2027 Monthly Budget &amp; Subscription Audit System</strong>, the <strong>2027 Meeting &amp; Decision Operating System</strong>, the <strong>AI Training Kit for Small Teams</strong> (B2B workshop kit, regular price from $49), two new field guides, <strong>The Solo Operator's AI Team Playbook (2027)</strong> and <strong>My AI Employee Lives in a Mac Mini</strong>, the Japanese Edition, <strong>AI Delkko（AIデルコ）実践ガイド（2027 · Japanese Edition）</strong>, and the new $2.99 Starter Edition, <strong>The 15-Minute AI Team Quickstart</strong> — or
           all six core guides together in the <strong>All-in-One 2027 Master Bundle</strong> for
-          <strong>$19.50</strong> with <code>LAUNCH50</code>. Instant download, yours to keep. Every button below except the regular-price B2B kit opens
+          <strong>$19.50</strong> with <code>LAUNCH50</code>. Instant download, yours to keep. Every button below except the regular-price $2.99 Quickstart and B2B kit opens
           Gumroad with <code>?code=LAUNCH50</code> already attached, so the 50% launch discount is applied at checkout automatically.
         </p>
       </div>
 
       <div class="grid grid-products">
+        <!-- 15 · START HERE — THE 15-MINUTE AI TEAM QUICKSTART (featured, full width) -->
+        <article class="product product-feature">
+          <div class="product-media">
+            <img src="assets/cover-16-ai-team-quickstart-299.jpg" alt="The 15-Minute AI Team Quickstart — 2027 Starter Edition: four seats (Lead, Maker, QA Gate), seven room rules, one QA gate, an 8-page A4 PDF plus TXT for $2.99" width="800" height="450">
+            <span class="sale-flag">START HERE · $2.99</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta"><span class="chip">Start here</span><span class="chip">PDF + TXT</span><span class="chip">8 pages A4</span></div>
+            <h3>The 15-Minute AI Team Quickstart</h3>
+            <p class="sub">2027 Starter Edition · four seats, seven lines, one QA gate — in 15 minutes</p>
+            <p class="ladder"><strong>Start here:</strong> Free Starter Kit ($0) → $2.99 Quickstart → $7.50 Playbook / $9.50 Mac Mini</p>
+            <p class="desc">Finished the Free Starter Kit? Here is the next step: an 8-page A4 starter PDF + copy-paste TXT — four AI seats (Lead, Researcher, Maker, QA Gate), the 7-line room rules, the QA gate's four checks and a 15-minute build. The day-one core of The Solo Operator's AI Team Playbook — test the method before the $15 Playbook. Human-reviewed, AI-assisted.</p>
+            <ul>
+              <li>8-page A4 PDF + room-rules TXT — the four seats and their contracts, the 15-minute build (0–3 · 3–8 · 8–12 · 12–15), the 7-line room rules and your first ask</li>
+              <li>QA gate's four checks · 10-point pre-flight checklist · 7-day starter loop (D+0 to D+6) · room memo — works with any chat AI you already use: no code, no API key, no paid add-on</li>
+              <li>Independent field guide · 7-day money-back guarantee · regular price $2.99 (LAUNCH50 does not apply)</li>
+            </ul>
+            <div class="product-cta">
+              <div class="price"><span class="now">$2.99</span><span class="off">Regular price</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/ai-team-quickstart-299?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Get the Quickstart <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note">Regular price — <code>LAUNCH50</code> does not apply · instant download: 1 PDF (8 pages, A4) + 1 TXT (room rules + checklist)</p>
+          </div>
+        </article>
+
         <!-- 00 · FLAGSHIP B2B WORKSHOP KIT (featured, full width) -->
         <article class="product product-feature">
           <div class="product-media">
@@ -1186,7 +1229,7 @@
       <div class="store-band">
         <div>
           <p class="store-title">Want to see everything in one place?</p>
-          <p class="store-sub">Browse all twenty listings — the thirteen guides and packs, the B2B AI training kit, the All-in-One bundle and the five free starters — in the Naengsu Studio Gumroad store.</p>
+          <p class="store-sub">Browse all twenty-one listings — the fourteen guides and packs (including the $2.99 Quickstart), the B2B AI training kit, the All-in-One bundle and the five free starters — in the Naengsu Studio Gumroad store.</p>
         </div>
         <a class="btn btn-outline" href="https://aniag7.gumroad.com/?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Visit the Gumroad store <span aria-hidden="true">→</span></a>
       </div>
