@@ -1,1075 +1,1551 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>2027 Subscription Leak &amp; Cancel Calculator — Free No-Sign-Up Tool — Naengsu Studio</title>
-<meta name="description" content="Free in-browser subscription leak calculator. Tick the subscriptions you pay for, mark each one KEEP, DOWNGRADE or CUT, and see monthly spend, annual spend, your 3-year leak and your yearly savings update live. USD $ / KRW ₩ toggle, one-click copy, autosave in your browser. No sign-up, no ads.">
-<meta name="theme-color" content="#3f5a41">
-<meta name="color-scheme" content="light dark">
-<link rel="canonical" href="https://aniag8043-debug.github.io/subscription-audit/">
+<title>Naengsu Studio — Calm 2027 Systems &amp; Practical AI Workflows</title>
+<meta name="description" content="Free 2027 Notion templates, AI prompt libraries and calm planners from Naengsu Studio (냉수 스튜디오). 50% off Gumroad digital packs with code LAUNCH50 — applied automatically.">
+<meta name="theme-color" content="#1c1a17">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://aniag8043-debug.github.io/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Naengsu Studio">
-<meta property="og:title" content="2027 Subscription Leak &amp; Cancel Calculator — Free Tool — Naengsu Studio">
-<meta property="og:description" content="Mark each subscription KEEP, DOWNGRADE or CUT and see your monthly spend, annual spend, 3-year leak and yearly savings live. Free, in your browser, USD $ / KRW ₩.">
-<meta property="og:url" content="https://aniag8043-debug.github.io/subscription-audit/">
-<meta property="og:image" content="https://aniag8043-debug.github.io/subscription-audit/assets/og-image-leak-1200x630.jpg">
+<meta property="og:title" content="Naengsu Studio — Calm 2027 Systems &amp; Practical AI Workflows">
+<meta property="og:description" content="Free Notion templates, AI prompt libraries and calm planners. Launch special: 50% off Gumroad digital packs with code LAUNCH50.">
+<meta property="og:url" content="https://aniag8043-debug.github.io/">
+<meta property="og:image" content="https://aniag8043-debug.github.io/assets/og-image-1200x630.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="2027 Subscription Leak &amp; Cancel Calculator — Free Tool — Naengsu Studio">
-<meta name="twitter:description" content="Monthly spend · annual spend · 3-year leak · KEEP / DOWNGRADE / CUT · USD $ / KRW ₩ · one-click copy · autosave. Free, no sign-up.">
-<meta name="twitter:image" content="https://aniag8043-debug.github.io/subscription-audit/assets/og-image-leak-1200x630.jpg">
+<meta name="twitter:title" content="Naengsu Studio — Calm 2027 Systems &amp; Practical AI Workflows">
+<meta name="twitter:description" content="Free Notion templates, AI prompt libraries and calm planners. 50% off Gumroad digital packs with code LAUNCH50.">
+<meta name="twitter:image" content="https://aniag8043-debug.github.io/assets/og-image-1200x630.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "2027 Subscription Leak & Cancel Calculator",
-  "url": "https://aniag8043-debug.github.io/subscription-audit/",
-  "applicationCategory": "FinanceApplication",
-  "operatingSystem": "Any (modern browser)",
-  "browserRequirements": "Requires JavaScript",
-  "inLanguage": "en",
-  "isAccessibleForFree": true,
-  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-  "featureList": [
-    "One-tap subscription presets plus a custom add form",
-    "Monthly or yearly billing per subscription",
-    "KEEP, DOWNGRADE and CUT verdicts with live yearly savings",
-    "Live monthly spend, annual spend (x12) and 3-year leak",
-    "USD $ / KRW ₩ display currency toggle (fixed reference rate ₩1,400 = $1)",
-    "One-click summary copy and local autosave in the browser"
-  ],
-  "publisher": {"@type": "Organization", "name": "Naengsu Studio", "url": "https://aniag8043-debug.github.io/"}
+  "@type": "Organization",
+  "name": "Naengsu Studio",
+  "alternateName": "냉수 스튜디오",
+  "url": "https://aniag8043-debug.github.io/",
+  "logo": "https://aniag8043-debug.github.io/assets/favicon.svg",
+  "slogan": "Calm 2027 Systems & Practical AI Workflows",
+  "sameAs": [
+    "https://aniag7.gumroad.com/",
+    "https://github.com/aniag8043-debug/2027-ai-prompt-os-starter",
+    "https://naengsustudio.substack.com/",
+    "https://naengsustudio.itch.io/",
+    "https://www.youtube.com/@naengsu-ai",
+    "https://www.pinterest.com/aniag8043/",
+    "https://medium.com/@naengsustudio",
+    "https://dev.to/naengsustudio",
+    "https://naengsustudio.hashnode.dev/",
+    "https://velog.io/@naengsustudio",
+    "https://naengsustudio.etsy.com/"
+  ]
 }
 </script>
-<script>
-(function () {
-  try {
-    var t = localStorage.getItem('naengsu-sub-leak-2027-theme');
-    if (t !== 'dark' && t !== 'light') {
-      t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
-    }
-    document.documentElement.setAttribute('data-theme', t);
-  } catch (e) {}
-})();
-</script>
 <style>
+  @font-face { font-family: "EB Garamond"; src: url("assets/fonts/EBGaramond-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+  @font-face { font-family: "EB Garamond"; src: url("assets/fonts/EBGaramond-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+  @font-face { font-family: "EB Garamond"; src: url("assets/fonts/EBGaramond-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; font-display: swap; }
+  @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
+  @font-face { font-family: "JetBrains Mono"; src: url("assets/fonts/JetBrainsMono-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+
   :root {
-    color-scheme: light;
-    --cream: #f6f1e5;
-    --paper: #fffdf7;
-    --paper-2: #f1ead9;
-    --ink: #22282a;
-    --ink-2: #3e4844;
-    --muted: #636c65;
-    --line: #ddd3bf;
-    --line-strong: #c8bca4;
-    --sage: #5d7f63;
-    --sage-deep: #3f5a41;
-    --sage-soft: #e3ecdf;
-    --sage-line: #bfd0b8;
-    --on-sage: #fffdf7;
-    --amber: #8a6527;
-    --amber-soft: #f5ecd7;
-    --amber-line: #d9bd85;
-    --red: #96453f;
-    --red-soft: #f7e4e1;
-    --shadow: 0 12px 34px rgba(34, 40, 42, .08);
+    --paper: #f8f5ee;
+    --paper-deep: #f0ebe0;
+    --card: #fffdf8;
+    --ink: #1d1b18;
+    --ink-soft: #3b372f;
+    --muted: #6d665a;
+    --line: #e4dccd;
+    --line-strong: #d3c8b3;
+    --sage: #4f6248;
+    --sage-deep: #3c4c37;
+    --sage-soft: #e8ede3;
+    --gold: #9a7434;
+    --gold-soft: #f5ecd9;
+    --blush: #f7e7e5;
+    --blush-ink: #984a53;
+    --dark: #1c1a17;
+    --cream: #f3ecdd;
     --radius: 18px;
-    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Apple SD Gothic Neo", "Nanum Myeongjo", serif;
-    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", Arial, sans-serif;
-    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
-  }
-  :root[data-theme="dark"] {
-    color-scheme: dark;
-    --cream: #151918;
-    --paper: #1d2422;
-    --paper-2: #252e2b;
-    --ink: #f1ecdf;
-    --ink-2: #d5d0c3;
-    --muted: #a7b0a7;
-    --line: #34403a;
-    --line-strong: #4a584f;
-    --sage: #93b697;
-    --sage-deep: #bfdcba;
-    --sage-soft: #26352b;
-    --sage-line: #3c5543;
-    --on-sage: #16201a;
-    --amber: #e0b467;
-    --amber-soft: #3a3220;
-    --amber-line: #6f5c36;
-    --red: #e89088;
-    --red-soft: #3b2523;
-    --shadow: 0 12px 34px rgba(0, 0, 0, .35);
+    --radius-sm: 12px;
+    --shadow: 0 1px 2px rgba(29, 27, 24, .04), 0 14px 34px -22px rgba(29, 27, 24, .35);
+    --shadow-lift: 0 2px 4px rgba(29, 27, 24, .05), 0 24px 44px -24px rgba(29, 27, 24, .42);
+    --serif: "EB Garamond", "Iowan Old Style", "Apple Garamond", Georgia, "Nanum Myeongjo", serif;
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --wrap: 1120px;
   }
 
   *, *::before, *::after { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
   body {
     margin: 0;
-    background: var(--cream);
+    background: var(--paper);
     color: var(--ink);
     font-family: var(--sans);
     font-size: 16px;
-    line-height: 1.55;
+    line-height: 1.62;
     -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
   }
-  a { color: var(--sage-deep); }
-  button, input, select { font: inherit; color: inherit; }
-  button { -webkit-tap-highlight-color: transparent; }
-  :focus-visible { outline: 3px solid var(--sage); outline-offset: 2px; border-radius: 6px; }
-  .wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 18px; }
-  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-
-  /* ---------- header ---------- */
-  .site-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 0; }
-  .brand { display: inline-flex; align-items: center; gap: 9px; font-family: var(--serif); font-size: 19px; font-weight: 600; color: var(--ink); text-decoration: none; }
-  .brand-mark { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 9px; background: var(--ink); color: var(--cream); font-size: 16px; line-height: 1; }
-  .head-right { display: flex; align-items: center; gap: 8px; }
-  .head-link { font-size: 13px; font-weight: 600; color: var(--muted); text-decoration: none; padding: 6px 4px; }
-  .head-link:hover { color: var(--ink); }
-  .icon-toggle { border: 1px solid var(--line); background: var(--paper); border-radius: 999px; padding: 6px 11px; font-size: 12.5px; font-weight: 600; cursor: pointer; color: var(--ink-2); }
-  .icon-toggle:hover { border-color: var(--line-strong); }
-
-  /* ---------- hero ---------- */
-  .hero { padding: 26px 0 6px; }
-  .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; font-weight: 800; color: var(--sage-deep); background: var(--sage-soft); border: 1px solid var(--sage-line); padding: 5px 12px; border-radius: 999px; }
-  h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(34px, 6vw, 56px); line-height: 1.06; letter-spacing: -.01em; margin: 14px 0 12px; max-width: 17ch; }
-  .lede { max-width: 64ch; color: var(--ink-2); font-size: clamp(15px, 2vw, 17.5px); margin: 0; }
-  .hero-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 18px; }
-  .cur-toggle { display: inline-flex; background: var(--paper-2); border: 1px solid var(--line); border-radius: 999px; padding: 4px; gap: 2px; }
-  .cur-toggle button { border: 0; background: transparent; padding: 7px 15px; border-radius: 999px; font-weight: 800; font-size: 13.5px; color: var(--muted); cursor: pointer; }
-  .cur-toggle button[aria-pressed="true"] { background: var(--paper); color: var(--ink); box-shadow: 0 2px 8px rgba(0, 0, 0, .08); }
-  .rate-note { font-size: 12.5px; color: var(--muted); margin: 0; max-width: 60ch; }
-
-  /* ---------- calculator grid ---------- */
-  .calc { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 18px; align-items: start; margin: 22px 0 8px; }
-  .panel { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
-  .list-panel { padding: 18px; }
-  .results-panel { padding: 18px; position: sticky; top: 14px; }
-  @media (max-width: 900px) {
-    .calc { grid-template-columns: 1fr; }
-    .results-panel { position: static; order: -1; }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: inherit; }
+  code {
+    font-family: var(--mono);
+    font-size: .92em;
+    letter-spacing: .01em;
   }
-  .panel-head { display: flex; align-items: center; justify-content: space-between; gap: 8px 10px; flex-wrap: wrap; margin-bottom: 2px; }
-  .panel-head h2, .results-panel h2 { font-family: var(--serif); font-size: 24px; font-weight: 600; margin: 0; line-height: 1.2; }
-  .panel-head .count { font-size: 12.5px; color: var(--muted); font-weight: 600; margin-left: 6px; }
-  .list-actions { display: flex; gap: 6px; }
-  .text-btn { border: 1px solid var(--line); background: transparent; border-radius: 999px; padding: 4px 11px; font-size: 12px; font-weight: 700; color: var(--muted); cursor: pointer; }
-  .text-btn:hover { color: var(--ink); border-color: var(--line-strong); }
+  :focus-visible { outline: 2px solid var(--sage); outline-offset: 3px; border-radius: 6px; }
 
-  /* ---------- presets ---------- */
-  .presets-label { font-size: 11.5px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin: 14px 0 7px; }
-  .chips { display: flex; flex-wrap: wrap; gap: 7px; }
-  .chip { border: 1px solid var(--line); background: var(--paper); border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 600; color: var(--ink-2); cursor: pointer; display: inline-flex; align-items: center; gap: 5px; }
-  .chip:hover { border-color: var(--sage-line); background: var(--sage-soft); color: var(--sage-deep); }
-  .chip.in-list { background: var(--sage-soft); border-color: var(--sage-line); color: var(--sage-deep); }
-  .chip.in-list::before { content: "✓"; font-size: 11px; font-weight: 800; }
-
-  /* ---------- list ---------- */
-  .sub-list { display: flex; flex-direction: column; gap: 9px; margin-top: 14px; }
-  .sub-row { border: 1px solid var(--line); border-radius: 14px; padding: 11px 12px; background: var(--paper); transition: border-color .15s, opacity .15s, box-shadow .15s; }
-  .sub-row.is-off { opacity: .55; }
-  .sub-row.flash { border-color: var(--sage); box-shadow: 0 0 0 3px var(--sage-soft); }
-  .sub-main { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; grid-template-areas: "tick name money rm"; align-items: center; gap: 8px; }
-  .tick { grid-area: tick; position: relative; display: grid; place-items: center; cursor: pointer; }
-  .tick input { position: absolute; opacity: 0; width: 1px; height: 1px; }
-  .tick-box { width: 22px; height: 22px; border-radius: 7px; border: 2px solid var(--line-strong); display: grid; place-items: center; font-size: 13px; font-weight: 800; color: transparent; background: var(--paper); }
-  .tick input:checked + .tick-box { background: var(--sage-deep); border-color: var(--sage-deep); color: var(--on-sage); }
-  .tick input:checked + .tick-box::after { content: "✓"; }
-  .tick input:focus-visible + .tick-box { outline: 3px solid var(--sage); outline-offset: 2px; }
-  .sub-name { grid-area: name; border: 1px solid transparent; background: transparent; font-weight: 700; font-size: 15.5px; padding: 6px 8px; border-radius: 8px; width: 100%; min-width: 0; }
-  .sub-name:hover, .sub-name:focus { border-color: var(--line); background: var(--paper); }
-  .sub-money { grid-area: money; display: flex; align-items: center; gap: 5px; }
-  .sub-money .amt, .down-row .amt { display: inline-flex; align-items: center; gap: 2px; border: 1px solid var(--line); border-radius: 9px; padding: 0 7px; background: var(--paper); }
-  .sub-money input { border: 0; background: transparent; padding: 7px 0; width: 70px; text-align: right; font-variant-numeric: tabular-nums; font-weight: 700; }
-  .sub-money select { border: 1px solid var(--line); border-radius: 9px; padding: 7px 5px; background: var(--paper); font-size: 13px; font-weight: 700; cursor: pointer; }
-  .cur-sym { color: var(--muted); font-weight: 700; font-size: 13.5px; }
-  .icon-btn { grid-area: rm; border: 1px solid transparent; background: transparent; color: var(--muted); width: 30px; height: 30px; border-radius: 8px; font-size: 19px; line-height: 1; cursor: pointer; }
-  .icon-btn:hover { color: var(--red); border-color: var(--line); background: var(--red-soft); }
-  .sub-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-top: 8px; padding-left: 30px; }
-  @media (max-width: 560px) {
-    .sub-foot { padding-left: 0; }
-    .sub-money input { width: 62px; }
+  .skip-link {
+    position: absolute; left: -9999px; top: 0; z-index: 100;
+    background: var(--dark); color: var(--cream); padding: 10px 16px; border-radius: 0 0 10px 0;
   }
-  .verdict { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; padding: 2px; gap: 2px; background: var(--paper-2); }
-  .verdict button { border: 0; background: transparent; border-radius: 8px; padding: 5px 11px; font-size: 11.5px; font-weight: 800; letter-spacing: .05em; color: var(--muted); cursor: pointer; }
-  .verdict button:hover { color: var(--ink); }
-  .verdict button[aria-pressed="true"][data-verdict="KEEP"] { background: var(--sage-soft); color: var(--sage-deep); box-shadow: inset 0 0 0 1px var(--sage-line); }
-  .verdict button[aria-pressed="true"][data-verdict="DOWNGRADE"] { background: var(--amber-soft); color: var(--amber); box-shadow: inset 0 0 0 1px var(--amber-line); }
-  .verdict button[aria-pressed="true"][data-verdict="CUT"] { background: var(--red-soft); color: var(--red); box-shadow: inset 0 0 0 1px var(--red); }
-  .row-save { font-size: 13px; font-weight: 800; color: var(--sage-deep); font-variant-numeric: tabular-nums; }
-  .row-save.zero { color: var(--muted); font-weight: 500; }
-  .down-row { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; background: var(--amber-soft); border: 1px solid var(--amber-line); border-radius: 10px; padding: 7px 10px; font-size: 13px; }
-  .down-row[hidden] { display: none; }
-  .down-row label { font-weight: 800; color: var(--amber); }
-  .down-row input { width: 76px; text-align: right; padding: 4px 7px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); font-weight: 700; font-variant-numeric: tabular-nums; }
-  .down-row .per { font-weight: 700; color: var(--ink-2); }
-  .down-row .hint { color: var(--muted); font-size: 12px; }
+  .skip-link:focus { left: 0; }
 
-  .empty { border: 1px dashed var(--line-strong); border-radius: 14px; padding: 22px 14px; text-align: center; color: var(--muted); font-size: 14px; margin-top: 14px; }
-  .empty[hidden] { display: none; }
+  .wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 28px; }
 
-  /* ---------- add form ---------- */
-  .add-form { display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto; gap: 8px; margin: 14px 0 2px; }
-  .add-form input[type="text"], .add-form input[type="number"], .add-form select { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 9px 10px; font-size: 15px; min-width: 0; }
-  .add-form input[type="text"] { width: 100%; }
-  .add-form input::placeholder { color: var(--muted); opacity: .8; }
-  .add-money { display: flex; align-items: center; gap: 4px; border: 1px solid var(--line); border-radius: 10px; padding: 0 8px; background: var(--paper); }
-  .add-money input { border: 0 !important; padding: 9px 0 !important; width: 78px; background: transparent; }
-  .btn-add { border: 0; background: var(--sage-deep); color: var(--on-sage); border-radius: 10px; padding: 9px 16px; font-weight: 800; cursor: pointer; }
-  .btn-add:hover { filter: brightness(1.05); }
-  .add-form input.warn { border-color: var(--red); box-shadow: 0 0 0 3px var(--red-soft); }
-  @media (max-width: 620px) {
-    .add-form { grid-template-columns: 1fr 1fr; }
-    .add-form input[type="text"] { grid-column: 1 / -1; }
-    .add-money input { width: 100%; flex: 1; }
-    .btn-add { grid-column: 1 / -1; padding: 10px 16px; }
+  /* ---------- Launch banner ---------- */
+  .launch {
+    display: block;
+    background: linear-gradient(90deg, #1c1a17 0%, #262d23 55%, #1c1a17 100%);
+    color: var(--cream);
+    text-decoration: none;
+    border-bottom: 1px solid #2f3a2c;
   }
+  .launch-inner {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+    gap: 6px 14px; padding: 11px 28px; text-align: center;
+    font-size: 14.5px; font-weight: 500; letter-spacing: .01em;
+  }
+  .launch-inner .spark { font-size: 15px; }
+  .launch-code {
+    display: inline-flex; align-items: center; gap: 7px;
+    color: #d8c496;
+  }
+  .launch-code code {
+    background: rgba(216, 196, 150, .14);
+    border: 1px solid rgba(216, 196, 150, .5);
+    color: #f1e3c2;
+    padding: 2px 9px; border-radius: 999px; font-size: 13px; letter-spacing: .06em;
+  }
+  .launch-arrow { color: #d8c496; transition: transform .2s ease; }
+  .launch:hover .launch-arrow { transform: translateX(3px); }
+  .launch:hover { background: linear-gradient(90deg, #1f1d1a 0%, #2c3528 55%, #1f1d1a 100%); }
 
-  /* ---------- results ---------- */
-  .results-sub { margin: 2px 0 12px; font-size: 13px; color: var(--muted); }
-  .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
-  .stat { border: 1px solid var(--line); border-radius: 13px; padding: 10px 12px; background: var(--paper-2); min-width: 0; }
-  .stat.wide { grid-column: 1 / -1; }
-  .stat-label { display: block; font-size: 10.5px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
-  .stat strong { display: block; font-family: var(--serif); font-weight: 600; font-size: clamp(22px, 4.4vw, 30px); line-height: 1.15; letter-spacing: -.01em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
-  .stat small { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
-  .stat.leak { background: var(--red-soft); border-color: var(--red); }
-  .stat.leak .stat-label, .stat.leak strong { color: var(--red); }
-  .stat.save { background: var(--sage-soft); border-color: var(--sage-line); }
-  .stat.save .stat-label, .stat.save strong { color: var(--sage-deep); }
-  .stat .unit { font-size: .58em; font-weight: 600; margin-left: 1px; }
-  .after-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 7px; margin: 11px 2px 0; font-size: 13.5px; color: var(--ink-2); }
-  .after-row strong { font-family: var(--serif); font-size: 22px; color: var(--ink); font-variant-numeric: tabular-nums; }
-  .breakdown { margin: 9px 2px 0; font-size: 12.5px; color: var(--muted); font-weight: 600; }
-  .meter { height: 9px; border-radius: 999px; background: var(--paper-2); border: 1px solid var(--line); overflow: hidden; margin-top: 11px; }
-  .meter > span { display: block; height: 100%; background: var(--sage); width: 0%; transition: width .25s ease; }
-  .meter-note { font-size: 12px; color: var(--muted); margin: 5px 0 0; }
-  .btn-primary { width: 100%; margin-top: 14px; border: 0; border-radius: 12px; padding: 13px 16px; background: var(--sage-deep); color: var(--on-sage); font-weight: 800; font-size: 15px; cursor: pointer; display: inline-flex; justify-content: center; align-items: center; gap: 8px; }
-  .btn-primary:hover { filter: brightness(1.05); }
-  .btn-primary.copied { background: var(--sage); }
-  .copy-note { min-height: 18px; margin: 6px 0 0; font-size: 12.5px; color: var(--sage-deep); text-align: center; font-weight: 600; }
-  .autosave { margin: 10px 0 0; font-size: 12px; color: var(--muted); text-align: center; }
+  /* ---------- Header ---------- */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(248, 245, 238, .86);
+    -webkit-backdrop-filter: saturate(140%) blur(12px);
+    backdrop-filter: saturate(140%) blur(12px);
+    border-bottom: 1px solid var(--line);
+  }
+  .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 18px; min-height: 66px; }
+  .brand { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; color: var(--ink); }
+  .brand-mark { width: 30px; height: 30px; flex: none; border-radius: 9px; }
+  .brand-name { font-family: var(--serif); font-weight: 500; font-size: 22px; letter-spacing: .01em; line-height: 1; white-space: nowrap; }
+  .brand-ko { font-size: 12px; color: var(--muted); letter-spacing: .06em; margin-left: 2px; white-space: nowrap; }
+  .nav { display: flex; align-items: center; gap: 24px; font-size: 14px; font-weight: 500; }
+  .nav a { text-decoration: none; color: var(--ink-soft); padding: 6px 0; border-bottom: 1.5px solid transparent; transition: color .18s ease, border-color .18s ease; white-space: nowrap; }
+  .nav a:hover { color: var(--sage-deep); border-color: var(--sage); }
+  .nav .sm { display: none; }
 
-  /* ---------- next step CTAs ---------- */
-  .next { margin: 36px 0 10px; }
-  .next-eyebrow { font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; font-weight: 800; color: var(--sage-deep); }
-  .next h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(26px, 4.2vw, 38px); line-height: 1.12; margin: 6px 0 6px; }
-  .next-lede { color: var(--muted); margin: 0 0 16px; max-width: 66ch; font-size: 15px; }
-  .cta-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-  @media (max-width: 820px) { .cta-grid { grid-template-columns: 1fr; } }
-  .cta-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 8px; }
-  .cta-card.featured { border-color: var(--sage-line); background: linear-gradient(180deg, var(--sage-soft) 0%, var(--paper) 72%); }
-  .cta-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-  .cta-tag { font-size: 11px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
-  .price { font-family: var(--serif); font-size: 28px; font-weight: 600; line-height: 1; }
-  .cta-card h3 { font-family: var(--serif); font-weight: 600; font-size: 21px; line-height: 1.2; margin: 2px 0 0; }
-  .cta-card p { margin: 0; font-size: 14px; color: var(--ink-2); }
-  .cta-card p.small { font-size: 12.5px; color: var(--muted); }
-  .facts { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0; }
-  .fact { font-size: 11.5px; font-weight: 700; border: 1px solid var(--line); border-radius: 999px; padding: 3px 9px; color: var(--ink-2); background: var(--paper); }
-  .fact.warn { color: var(--amber); border-color: var(--amber-line); background: var(--amber-soft); }
-  .cta-btn { margin-top: auto; display: inline-flex; justify-content: center; align-items: center; gap: 6px; text-decoration: none; border-radius: 11px; padding: 11px 14px; font-weight: 800; font-size: 14.5px; background: var(--sage-deep); color: var(--on-sage); }
-  .cta-btn.ghost { background: transparent; color: var(--ink); border: 1px solid var(--line-strong); }
-  .cta-btn:hover { filter: brightness(1.05); }
-  .hub-back { margin: 18px 0 0; font-size: 14px; }
-  .hub-back a { font-weight: 700; }
+  /* ---------- Hero ---------- */
+  .hero { padding: 76px 28px 56px; }
+  .eyebrow, .kicker {
+    margin: 0 0 14px;
+    font-size: 12.5px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase;
+    color: var(--sage-deep);
+  }
+  .hero .eyebrow { display: inline-flex; align-items: center; gap: 10px; }
+  .hero .eyebrow::before { content: ""; width: 26px; height: 1.5px; background: var(--gold); display: inline-block; }
+  h1 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(2.6rem, 6.4vw, 4.5rem);
+    line-height: 1.04; letter-spacing: -.012em;
+    margin: 0 0 22px; max-width: 15ch;
+    text-wrap: balance;
+  }
+  h1 em { font-style: italic; color: var(--sage-deep); }
+  .lede { font-size: clamp(1.02rem, 1.5vw, 1.18rem); color: var(--ink-soft); max-width: 62ch; margin: 0 0 30px; }
+  .lede code { background: var(--gold-soft); border: 1px solid #e6d3ad; padding: 1px 7px; border-radius: 6px; color: #6f511d; }
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 44px; }
 
-  /* ---------- footer ---------- */
-  .site-foot { margin: 34px 0 0; border-top: 1px solid var(--line); padding: 20px 0 34px; font-size: 12.5px; color: var(--muted); }
-  .site-foot p { margin: 0 0 8px; max-width: 82ch; }
-  .site-foot a { color: var(--muted); }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 13px 22px; border-radius: 999px;
+    font-family: var(--sans); font-size: 15px; font-weight: 600; letter-spacing: .005em;
+    text-decoration: none; border: 1.5px solid transparent; cursor: pointer;
+    transition: transform .16s ease, box-shadow .16s ease, background-color .16s ease, color .16s ease, border-color .16s ease;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn:active { transform: translateY(0); }
+  .btn-dark { background: var(--dark); color: var(--cream); box-shadow: 0 10px 22px -14px rgba(28, 26, 23, .8); }
+  .btn-dark:hover { background: #2b3327; }
+  .btn-outline { background: transparent; border-color: var(--line-strong); color: var(--ink); }
+  .btn-outline:hover { border-color: var(--sage); color: var(--sage-deep); background: rgba(79, 98, 72, .05); }
+  .btn-buy { background: var(--sage-deep); color: #f5f2e9; padding: 11px 18px; font-size: 14px; box-shadow: 0 10px 20px -14px rgba(60, 76, 55, .9); }
+  .btn-buy:hover { background: #334230; }
 
+  .hero-stats {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+  }
+  .hero-stats > div { padding: 18px 18px 16px; border-right: 1px solid var(--line); }
+  .hero-stats > div:first-child { padding-left: 0; }
+  .hero-stats > div:last-child { border-right: 0; }
+  .hero-stats dt { font-family: var(--serif); font-weight: 500; font-size: 30px; line-height: 1.1; margin: 0 0 4px; color: var(--ink); }
+  .hero-stats dd { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.4; }
+
+  /* ---------- Sections ---------- */
+  section.block { padding: 30px 0 26px; }
+  .section-head { max-width: 760px; margin-bottom: 28px; }
+  h2 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(2rem, 4vw, 2.9rem); line-height: 1.08; letter-spacing: -.01em;
+    margin: 0 0 12px; text-wrap: balance;
+  }
+  .section-sub { margin: 0; color: var(--muted); font-size: 16px; max-width: 64ch; }
+  .section-sub code { background: var(--gold-soft); border: 1px solid #e6d3ad; padding: 1px 7px; border-radius: 6px; color: #6f511d; }
+
+  .pill {
+    display: inline-flex; align-items: center; gap: 6px; vertical-align: middle;
+    font-family: var(--sans); font-size: 13px; font-weight: 600; letter-spacing: .01em;
+    background: var(--gold-soft); color: #6f511d; border: 1px solid #e6d3ad;
+    padding: 5px 12px; border-radius: 999px; white-space: nowrap;
+  }
+  .pill code { font-size: 12px; letter-spacing: .06em; }
+  .h2-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+  .h2-row h2 { margin: 0; }
+
+  /* ---------- Free resources grid ---------- */
+  .grid { display: grid; gap: 18px; }
+  .grid-free { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 22px 22px 20px; display: flex; flex-direction: column; gap: 10px;
+    box-shadow: var(--shadow); transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  }
+  .card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); border-color: var(--line-strong); }
+  .card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .tag {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;
+    color: var(--sage-deep); background: var(--sage-soft); border-radius: 999px; padding: 4px 10px;
+    white-space: nowrap;
+  }
+  .tag.gold { color: #6f511d; background: var(--gold-soft); }
+  .tag.blush { color: var(--blush-ink); background: var(--blush); }
+  .tag.neutral { color: var(--ink-soft); background: var(--paper-deep); }
+  .card-icon { font-size: 22px; line-height: 1; }
+  .card h3 { font-family: var(--serif); font-weight: 500; font-size: 23px; line-height: 1.15; margin: 2px 0 0; letter-spacing: -.005em; }
+  .card p { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.55; flex: 1; }
+  .card p a { color: var(--sage-deep); font-weight: 600; text-decoration: none; border-bottom: 1.5px solid transparent; }
+  .card p a:hover { border-color: var(--sage); }
+  .card-cta {
+    display: inline-flex; align-items: center; gap: 6px; margin-top: 6px;
+    font-size: 14px; font-weight: 600; color: var(--sage-deep); text-decoration: none;
+    border-bottom: 1.5px solid transparent; padding-bottom: 2px; width: fit-content;
+    transition: border-color .18s ease, color .18s ease;
+  }
+  .card-cta:hover { border-color: var(--sage); }
+  .card-cta .arr { transition: transform .18s ease; }
+  .card-cta:hover .arr { transform: translateX(3px); }
+  .card.featured { border-color: #d9c9a6; background: linear-gradient(180deg, #fffdf6 0%, #fffaf0 100%); }
+  .card.featured .card-cta { color: #7a5a20; }
+  .card.featured .card-cta:hover { border-color: #b48a3e; }
+  .card-cover { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; border: 1px solid var(--line); background: var(--paper-deep); }
+
+  .writing-strip {
+    margin-top: 20px; padding: 14px 20px; border: 1px dashed var(--line-strong); border-radius: var(--radius-sm);
+    display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; font-size: 14px; color: var(--muted);
+  }
+  .writing-strip strong { color: var(--ink-soft); font-weight: 600; }
+  .writing-strip a { color: var(--sage-deep); font-weight: 600; text-decoration: none; border-bottom: 1.5px solid transparent; }
+  .writing-strip a:hover { border-color: var(--sage); }
+  .writing-strip .writing-new { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+  .writing-strip .writing-new a { font-weight: 600; }
+
+  /* ---------- Digital products ---------- */
+  .grid-products { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; align-items: stretch; }
+  .product {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    overflow: hidden; display: flex; flex-direction: column;
+    box-shadow: var(--shadow); transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  }
+  .product:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); border-color: var(--line-strong); }
+  .product-media { position: relative; aspect-ratio: 16 / 9; background: var(--paper-deep); overflow: hidden; }
+  .product-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+  .product:hover .product-media img { transform: scale(1.025); }
+  .sale-flag {
+    position: absolute; top: 12px; left: 12px;
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--dark); color: #f1e3c2; font-size: 11.5px; font-weight: 600; letter-spacing: .06em;
+    padding: 5px 10px; border-radius: 999px;
+  }
+  .product-body { padding: 20px 22px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .product-meta { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--muted); background: var(--paper-deep); border-radius: 999px; padding: 4px 10px;
+  }
+  .product h3 { font-family: var(--serif); font-weight: 500; font-size: 25px; line-height: 1.12; margin: 2px 0 0; letter-spacing: -.005em; }
+  .product .sub { margin: 0; font-size: 13px; color: var(--muted); }
+  .product .desc { margin: 0; font-size: 14px; color: var(--ink-soft); line-height: 1.55; }
+  .product ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 5px; font-size: 13.5px; color: var(--muted); }
+  .product li { position: relative; padding-left: 18px; line-height: 1.45; }
+  .product li::before { content: ""; position: absolute; left: 2px; top: .55em; width: 6px; height: 6px; border-radius: 50%; background: var(--sage); opacity: .8; }
+  .product-cta { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px; }
+  .price s { color: var(--muted); font-size: 15px; }
+  .price .now { font-family: var(--serif); font-weight: 500; font-size: 32px; line-height: 1; color: var(--ink); }
+  .off { font-size: 11px; font-weight: 600; letter-spacing: .06em; color: #8a3f48; background: var(--blush); padding: 3px 8px; border-radius: 999px; }
+  .auto-note { margin: 0; font-size: 11.5px; color: var(--muted); }
+  .auto-note code { color: var(--sage-deep); }
+
+  /* ---------- Featured All-in-One bundle card ---------- */
+  .product-bundle {
+    grid-column: 1 / -1;
+    display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+    background: linear-gradient(135deg, #1d3027 0%, #121a16 100%);
+    border-color: #2f4438; color: var(--cream);
+  }
+  .product-bundle:hover { border-color: #56735f; }
+  .product-bundle .product-media { background: #0e1613; align-self: center; }
+  .product-bundle .sale-flag { background: var(--gold); color: #241c0f; letter-spacing: .07em; }
+  .product-bundle .product-body { padding: 26px 30px 24px; gap: 11px; }
+  .product-bundle .chip { background: rgba(243, 236, 221, .1); color: #dccfae; }
+  .product-bundle h3 { color: var(--cream); font-size: 35px; margin-top: 0; }
+  .product-bundle .sub { color: #d3c5a2; font-size: 14px; }
+  .product-bundle .desc { color: #dcd6c4; font-size: 14.5px; }
+  .product-bundle ul { color: #c7c2b0; font-size: 13.5px; }
+  .product-bundle li::before { background: var(--gold); }
+  .product-bundle .product-cta { border-top-color: rgba(243, 236, 221, .18); }
+  .product-bundle .price s { color: #a8a491; font-size: 16px; }
+  .product-bundle .price .now { color: var(--cream); font-size: 42px; }
+  .product-bundle .off { background: var(--gold); color: #241c0f; }
+  .product-bundle .btn-buy { background: var(--gold); color: #241c0f; box-shadow: 0 12px 24px -14px rgba(0, 0, 0, .8); white-space: nowrap; flex: none; }
+  .product-bundle .btn-buy:hover { background: #e2c37e; }
+  .product-bundle .auto-note { color: #b6b2a0; }
+  .product-bundle .auto-note code { color: var(--gold); }
+
+  /* ---------- Featured B2B workshop kit card ---------- */
+  .product-feature {
+    grid-column: 1 / -1;
+    display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+    background: linear-gradient(135deg, #fffaf0 0%, #f3e8d2 100%);
+    border-color: #d9c9a6;
+  }
+  .product-feature:hover { border-color: #b48a3e; }
+  .product-feature .product-media { background: #e7dcc4; align-self: center; }
+  .product-feature .sale-flag { background: var(--gold); color: #241c0f; letter-spacing: .07em; }
+  .product-feature .product-body { padding: 26px 30px 24px; gap: 11px; }
+  .product-feature .chip { background: rgba(154, 116, 52, .13); color: #6f511d; }
+  .product-feature h3 { font-size: 35px; margin-top: 0; }
+  .product-feature .sub { color: #7a5a20; font-size: 14px; }
+  .product-feature .desc { color: var(--ink-soft); font-size: 14.5px; }
+  .product-feature ul { color: var(--ink-soft); font-size: 13.5px; }
+  .product-feature li::before { background: var(--gold); }
+  .product-feature .product-cta { border-top-color: #d9c9a6; }
+  .product-feature .price .now { font-size: 42px; }
+  .product-feature .off { background: rgba(154, 116, 52, .16); color: #6f511d; }
+  .product-feature .btn-buy { background: var(--gold); color: #241c0f; box-shadow: 0 12px 24px -14px rgba(122, 90, 32, .65); white-space: nowrap; flex: none; }
+  .product-feature .btn-buy:hover { background: #b48a3e; }
+  .product-feature .auto-note { color: #7a6a4d; }
+  .product-feature .auto-note code { color: #6f511d; }
+  .product .ladder {
+    margin: 0; display: inline-flex; flex-wrap: wrap; align-items: center; gap: 2px 5px; width: fit-content;
+    font-size: 12.5px; font-weight: 600; line-height: 1.45; color: #6f511d;
+    background: rgba(154, 116, 52, .10); border: 1px solid #e2d1ad; border-radius: 12px; padding: 6px 13px;
+  }
+  .product .ladder strong { font-weight: 700; color: #4f3a12; }
+
+  .store-band {
+    margin-top: 24px; padding: 22px 26px; border-radius: var(--radius);
+    background: var(--dark); color: var(--cream);
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+  }
+  .store-band p { margin: 0; }
+  .store-band .store-title { font-family: var(--serif); font-size: 24px; font-weight: 500; line-height: 1.2; margin-bottom: 4px; }
+  .store-band .store-sub { font-size: 14px; color: #c9c1b0; }
+  .store-band .btn-outline { border-color: rgba(243, 236, 221, .35); color: var(--cream); }
+  .store-band .btn-outline:hover { border-color: #d8c496; color: #f1e3c2; background: rgba(216, 196, 150, .08); }
+
+  /* ---------- Books & domestic stores ---------- */
+  .grid-books { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; align-items: start; }
+  .book-col {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 24px 24px 22px; box-shadow: var(--shadow);
+  }
+  .book-col-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
+  .book-col h3 { font-family: var(--serif); font-weight: 500; font-size: 26px; line-height: 1.1; margin: 0; }
+  .book-col .book-sub { margin: 0 0 16px; font-size: 13px; color: var(--muted); }
+  .status {
+    display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;
+    font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+    padding: 4px 10px; border-radius: 999px; border: 1px solid;
+  }
+  .status.review { color: #7a5a20; background: var(--gold-soft); border-color: #e6d3ad; }
+  .status.soon { color: var(--sage-deep); background: var(--sage-soft); border-color: #cfdac5; }
+  .status.live { color: #2f5a36; background: #e3f0e2; border-color: #bfd8bd; }
+
+  .book-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+  .book-list li { padding: 13px 0; border-top: 1px solid var(--line); }
+  .book-list li:first-child { border-top: 0; padding-top: 2px; }
+  .book-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .book-title { margin: 0; font-size: 14.5px; font-weight: 600; color: var(--ink); line-height: 1.4; }
+  .book-title .ko { font-weight: 600; }
+  .book-price { font-family: var(--serif); font-weight: 500; font-size: 20px; white-space: nowrap; color: var(--ink); }
+  .book-meta { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; margin-top: 5px; font-size: 12px; color: var(--muted); }
+  .fmt {
+    font-size: 10.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+    padding: 2px 8px; border-radius: 999px; background: var(--paper-deep); color: var(--ink-soft);
+  }
+  .fmt.kindle { background: var(--sage-soft); color: var(--sage-deep); }
+  .fmt.paper { background: var(--gold-soft); color: #6f511d; }
+  .fmt.ko { background: var(--blush); color: var(--blush-ink); }
+  .fmt.live { background: #e3f0e2; color: #2f5a36; }
+  .fmt.pub { background: #e6eef7; color: #2f4d6b; }
+  .book-link { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
+  .book-link:hover { color: var(--sage-deep); text-decoration-color: var(--sage); }
+  .book-buy { display: inline-flex; align-items: center; gap: 5px; margin-top: 8px; padding: 5px 12px; border-radius: 999px; background: var(--dark); color: var(--cream); font-size: 12px; font-weight: 600; letter-spacing: .01em; text-decoration: none; }
+  .book-buy:hover { background: #2b3327; }
+  .books-note { margin: 18px 0 0; font-size: 13.5px; color: var(--muted); }
+  .book-group { margin: 18px 0 4px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 11.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .etsy-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .etsy-item { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--paper); overflow: hidden; }
+  .etsy-thumb { display: block; aspect-ratio: 1 / 1; background: var(--paper-deep); overflow: hidden; }
+  .etsy-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease; }
+  .etsy-thumb:hover img { transform: scale(1.03); }
+  .etsy-info { display: flex; flex-direction: column; gap: 6px; flex: 1; padding: 12px 13px 14px; }
+  .etsy-info .book-title { font-size: 13.5px; line-height: 1.35; }
+  .etsy-info .book-price { font-size: 18px; }
+  .etsy-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+  .etsy-desc { margin: 0; font-size: 11.5px; line-height: 1.5; color: var(--muted); }
+  .etsy-info .book-buy { margin-top: auto; align-self: flex-start; padding: 5px 11px; }
+
+  /* ---------- Footer ---------- */
+  .site-footer { margin-top: 56px; background: var(--paper-deep); border-top: 1px solid var(--line); padding: 48px 0 30px; }
+  .footer-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 26px; padding-bottom: 28px; border-bottom: 1px solid var(--line); }
+  .footer-brand p { margin: 12px 0 0; max-width: 46ch; font-size: 14px; color: var(--muted); }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 8px 22px; align-content: start; font-size: 14px; font-weight: 500; }
+  .footer-links a { text-decoration: none; color: var(--ink-soft); border-bottom: 1.5px solid transparent; padding-bottom: 2px; }
+  .footer-links a:hover { color: var(--sage-deep); border-color: var(--sage); }
+  .ai-note {
+    margin: 26px 0; padding: 16px 20px; border-radius: var(--radius-sm);
+    background: var(--card); border: 1px solid var(--line);
+    font-size: 13px; color: var(--muted); line-height: 1.6;
+  }
+  .ai-note strong { color: var(--ink-soft); font-weight: 600; }
+  .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 18px; font-size: 12.5px; color: var(--muted); }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 1020px) {
+    .grid-free { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-products { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-books { grid-template-columns: 1fr; }
+    .product-bundle, .product-feature { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 760px) {
+    .wrap { padding: 0 20px; }
+    .hero { padding: 44px 20px 40px; }
+    .header-inner { min-height: 58px; gap: 12px; }
+    .brand { gap: 9px; flex: none; }
+    .brand-mark { width: 28px; height: 28px; }
+    .nav { gap: 16px; font-size: 13.5px; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+    .nav::-webkit-scrollbar { display: none; }
+    .nav .lg { display: none; }
+    .nav .sm { display: inline; }
+    .brand-ko { display: none; }
+    .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .hero-stats > div { padding: 14px 12px 12px; border-bottom: 1px solid var(--line); }
+    .hero-stats > div:nth-child(odd) { padding-left: 0; }
+    .hero-stats > div:nth-child(even) { border-right: 0; }
+    .hero-stats > div:nth-last-child(-n+2) { border-bottom: 0; }
+    .launch-inner { padding: 10px 18px; font-size: 13px; gap: 4px 10px; }
+    .grid-free, .grid-products { grid-template-columns: 1fr; }
+    .product h3 { font-size: 24px; }
+    .product-bundle h3, .product-feature h3 { font-size: 28px; }
+    .product-bundle .product-body, .product-feature .product-body { padding: 22px 20px 20px; }
+    .store-band { padding: 20px; }
+    .book-col { padding: 20px; }
+    .etsy-grid { gap: 12px; }
+    .etsy-info { padding: 10px 11px 12px; }
+    .etsy-info .book-title { font-size: 12.5px; }
+    .etsy-desc { font-size: 11px; }
+    .etsy-info .book-buy { padding: 5px 9px; font-size: 11px; }
+  }
+  @media (max-width: 420px) {
+    .brand-name { font-size: 20px; }
+    .btn { width: 100%; }
+    .hero-cta { flex-direction: column; }
+    .product-cta { flex-wrap: wrap; }
+    .product-cta .btn-buy { width: 100%; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; }
+  }
   @media print {
-    .site-head, .hero-tools, .add-form, .presets-wrap, .list-actions, .btn-primary, .copy-note, .next, .icon-btn, .verdict, .site-foot .noprint { display: none !important; }
-    body { background: #fff; color: #000; }
-    .panel { box-shadow: none; border-color: #bbb; }
-    .results-panel { position: static; }
+    .launch, .site-header, .hero-cta, .store-band { display: none; }
+    body { background: #fff; }
   }
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<header class="site-head wrap">
-  <a class="brand" href="https://aniag8043-debug.github.io/" aria-label="Naengsu Studio home">
-    <span class="brand-mark" aria-hidden="true">≈</span>
-    <span>Naengsu Studio</span>
-  </a>
-  <div class="head-right">
-    <button type="button" class="icon-toggle" id="themeBtn" aria-label="Switch color theme">🌙 Dark</button>
-    <a class="head-link" href="https://aniag8043-debug.github.io/">All free tools →</a>
+<a class="launch" href="#products" aria-label="Launch special: 50% off Gumroad digital products with code LAUNCH50">
+  <span class="launch-inner wrap">
+    <span><span class="spark" aria-hidden="true">🎉</span> Launch Special — 50% Off Gumroad Digital Products</span>
+    <span class="launch-code">Code: <code>LAUNCH50</code> auto-applied</span>
+    <span class="launch-arrow" aria-hidden="true">→</span>
+  </span>
+</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Naengsu Studio — home">
+      <svg class="brand-mark" viewBox="0 0 64 64" role="img" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="#1c1a17"/>
+        <path d="M16 38c5.5-6 11-6 16 0s10.5 6 16 0" fill="none" stroke="#e9e2d3" stroke-width="4" stroke-linecap="round"/>
+        <path d="M16 27c5.5-6 11-6 16 0s10.5 6 16 0" fill="none" stroke="#8fa585" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name">Naengsu Studio</span>
+      <span class="brand-ko" lang="ko">냉수 스튜디오</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#free"><span class="lg">Free starters</span><span class="sm">Free</span></a>
+      <a href="#products"><span class="lg">Digital products</span><span class="sm">Products</span></a>
+      <a href="#books"><span class="lg">Books &amp; stores</span><span class="sm">Books</span></a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-
-  <section class="hero" aria-labelledby="page-title">
-    <span class="eyebrow">Free tool · No sign-up · Runs in your browser</span>
-    <h1 id="page-title">2027 Subscription Leak &amp; Cancel Calculator</h1>
-    <p class="lede">Tick the subscriptions you pay for, mark each one <strong>KEEP</strong>, <strong>DOWNGRADE</strong> or <strong>CUT</strong>, and watch your monthly spend, annual spend and three-year leak update as you type. Nothing leaves this browser — your list is saved locally so you can come back anytime.</p>
-    <div class="hero-tools">
-      <div class="cur-toggle" id="curToggle" role="group" aria-label="Display currency">
-        <button type="button" data-cur="USD" aria-pressed="true">USD $</button>
-        <button type="button" data-cur="KRW" aria-pressed="false">KRW ₩</button>
+<main id="main">
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap" style="padding: 0;">
+      <p class="eyebrow">Naengsu Studio · <span lang="ko">냉수 스튜디오</span></p>
+      <h1 id="hero-title">Calm 2027 systems &amp; <em>practical AI workflows.</em></h1>
+      <p class="lede">
+        Notion templates, copy-paste prompt libraries and quiet planners that help you think, plan and get the
+        busywork done — without rebuilding your whole life every January. Start with the free resources, or take
+        <strong>50% off every paid digital pack</strong> with code <code>LAUNCH50</code> (applied automatically through the links below — the $2.99 Quickstart and the new B2B workshop kit are regular price).
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-dark" href="#free">Explore free starters</a>
+        <a class="btn btn-outline" href="#products">See the 50% launch sale <span aria-hidden="true">→</span></a>
       </div>
-      <p class="rate-note">Display currency — listed amounts convert at a fixed reference rate of ₩1,400 = $1. Edit any amount to your real price.</p>
+      <dl class="hero-stats">
+        <div><dt>24</dt><dd>free templates, tools &amp; channels</dd></div>
+        <div><dt>16</dt><dd>paid guides, packs, the $2.99 Quickstart, the B2B workshop kit, the Japanese edition &amp; the all-in-one bundle — <code>LAUNCH50</code> 50% off on digital packs</dd></div>
+        <div><dt>$3.50</dt><dd>lowest launch price</dd></div>
+        <div><dt>Instant</dt><dd>download · PDF, Notion &amp; CSV</dd></div>
+      </dl>
     </div>
   </section>
 
-  <section class="calc" aria-label="Subscription leak calculator">
-
-    <div class="panel list-panel">
-      <div class="panel-head">
-        <h2>Your subscriptions <span class="count" id="countEl"></span></h2>
-        <div class="list-actions">
-          <button type="button" class="text-btn" id="exampleBtn">Example</button>
-          <button type="button" class="text-btn" id="clearBtn">Clear all</button>
-        </div>
+  <!-- ================= FREE STARTERS ================= -->
+  <section class="block" id="free" aria-labelledby="free-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">01 — Free starters</p>
+        <h2 id="free-title">Free Starters &amp; Open Resources</h2>
+        <p class="section-sub">Templates, prompts and channels you can use today — no purchase required. Every free link also carries a tiny <code>utm_source=hub</code> tag so we know the hub works.</p>
       </div>
 
-      <div class="presets-wrap">
-        <p class="presets-label" id="presetsLabel">Quick add — one tap</p>
-        <div class="chips" id="chipsEl" role="group" aria-labelledby="presetsLabel"></div>
+      <div class="grid grid-free">
+        <article class="card featured">
+          <div class="card-top">
+            <span class="tag gold">Free PDF · $0+</span>
+            <span class="card-icon" aria-hidden="true">📄</span>
+          </div>
+          <h3>Free Starter Kit — 5 AI prompts + 2027 mini planner</h3>
+          <p>A 10-page A4 sample with five essential copy-paste prompts and a 2027 mini weekly planner. Free download on Gumroad (pay what you want, $0 is fine).</p>
+          <a class="card-cta" href="https://aniag7.gumroad.com/l/free-starter-kit?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Download free <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <img class="card-cover" src="assets/cover-free-monday-reset-pack.jpg" alt="2027 Monday Reset &amp; 3-Line Meeting Summary Pack — free A4 printable cover" width="800" height="450" loading="lazy">
+          <div class="card-top">
+            <span class="tag gold">Free PDF · $0+</span>
+            <span class="card-icon" aria-hidden="true">🗓️</span>
+          </div>
+          <h3>2027 Monday Reset &amp; 3-Line Meeting Summary Pack</h3>
+          <p>A 12-page A4 printable for calmer work weeks: a 20-minute Monday reset worksheet, Mon–Fri &amp; Mon–Sun 08:00–20:00 weekly timeblocks, a 3-line meeting summary with cut-out slips, and five copy-paste AI prompts. Free download on Gumroad (pay what you want, $0 is fine).</p>
+          <a class="card-cta" href="https://aniag7.gumroad.com/l/monday-reset-meeting-pack?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Download free <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <img class="card-cover" src="assets/cover-free-okr-review-pack.jpg" alt="2027 90-Day OKR &amp; Quarterly Review Pack — free A4 printable cover" width="800" height="450" loading="lazy">
+          <div class="card-top">
+            <span class="tag gold">Free PDF · $0+</span>
+            <span class="card-icon" aria-hidden="true">🏁</span>
+          </div>
+          <h3>2027 90-Day OKR &amp; Quarterly Review Pack (Free A4 Printable PDF)</h3>
+          <p>A 10-page A4 printable for running one quarter with intent: set three objectives with nine measurable key results, map the 12-week Gantt and checkpoint matrix, log each Friday check-in, then close with a Day 45 pulse and a Day 90 retrospective — plus five AI quarterly-review prompts. Free download on Gumroad (pay what you want, $0 is fine).</p>
+          <a class="card-cta" href="https://aniag7.gumroad.com/l/2027-90-day-okr-quarterly-review-pack?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Download free <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <img class="card-cover" src="assets/cover-free-deep-work-pack.jpg" alt="2027 Deep Work &amp; Daily Time-Blocking Pack — free A4 printable cover" width="800" height="450" loading="lazy">
+          <div class="card-top">
+            <span class="tag gold">Free PDF · $0+</span>
+            <span class="card-icon" aria-hidden="true">🧠</span>
+          </div>
+          <h3>2027 Deep Work &amp; Daily Time-Blocking Pack (Free A4 PDF)</h3>
+          <p>A 10-page A4 printable for protecting a real day of deep work: a 7-day 06:00–22:00 deep work timetable, a daily 3-block planner, a 10-session pomodoro log, a 12-row distraction audit, an evening 5-minute reset, a weekly focus review and a My Rules sheet. Free download on Gumroad (pay what you want, $0 is fine).</p>
+          <a class="card-cta" href="https://aniag7.gumroad.com/l/2027-deep-work-time-blocking-pack?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Download free <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <img class="card-cover" src="assets/cover-free-pricing-bundle-pack.jpg" alt="2027 Pricing &amp; Bundle Strategy Starter Pack — free A4 printable cover" width="800" height="450" loading="lazy">
+          <div class="card-top">
+            <span class="tag gold">Free PDF · $0+</span>
+            <span class="card-icon" aria-hidden="true">🏷️</span>
+          </div>
+          <h3>2027 Pricing &amp; Bundle Strategy Starter Pack (Free A4 PDF)</h3>
+          <p>A 10-page A4 printable for pricing a digital product from a number, not a feeling: a goal reverse sheet for ₩200,000 / $150 a month, a four-platform fee comparison (Etsy, Gumroad, Kmong, Amazon KDP), a Good / Better / Best price ladder, a bundle discount calculator, a first paid sale checklist, a 7-day launch plan and a guide to the free ROI calculator. Free download on Gumroad (pay what you want, $0 is fine).</p>
+          <a class="card-cta" href="https://aniag7.gumroad.com/l/2027-pricing-bundle-strategy-pack?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Download free <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag gold">Free web tool · EN / <span lang="ko">한</span></span>
+            <span class="card-icon" aria-hidden="true">🛠️</span>
+          </div>
+          <h3>2027 AI Prompt Builder &amp; Weekly Checklist</h3>
+          <p>Pick a work type and tone, add a few details and copy a ready-to-use prompt for reports, meetings, emails, proposals, decline emails or Excel formulas — plus a one-page A4 weekly focus sheet that prints cleanly. Runs in your browser: no account, no cost, nothing sent to a server.</p>
+          <a class="card-cta" href="https://aniag8043-debug.github.io/prompt-builder/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Open the free tool <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag gold">EN / <span lang="ko">한</span> · Free web tool</span>
+            <span class="card-icon" aria-hidden="true">🎯</span>
+          </div>
+          <h3>2027 Habit &amp; Goal Tracker — A4 PDF (Tool 02)</h3>
+          <p>Set three goals and five to eight habits, pick a theme colour and switch between weekly, monthly and 12-week sheets. A live A4 preview prints to one page as a PDF, and your ticks export to JSON or CSV. Runs in your browser: no account, no cost, nothing sent to a server.</p>
+          <a class="card-cta" href="https://aniag8043-debug.github.io/habit-tracker/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Open the free tool <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag gold">EN / <span lang="ko">한</span> · Free web tool</span>
+            <span class="card-icon" aria-hidden="true">⏱️</span>
+          </div>
+          <h3>2027 Weekly Timeblock &amp; Meeting 3-Line Summary — A4 PDF (Tool 03)</h3>
+          <p>Block your week from 08:00 to 20:00 with focus, meeting and admin blocks, or switch to the meeting mode and write a three-line summary with an owner and due-date action table. A live A4 preview prints to one page as a PDF, and both sheets export to JSON or CSV. Runs in your browser: no account, no cost, nothing sent to a server.</p>
+          <a class="card-cta" href="https://aniag8043-debug.github.io/weekly-timeblock/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Open the free tool <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag gold">EN / <span lang="ko">한</span> · Free web tool</span>
+            <span class="card-icon" aria-hidden="true">📧</span>
+          </div>
+          <h3>Work Email &amp; Polite Decline Generator (Tool 04)</h3>
+          <p>Pick a situation — decline a meeting, reschedule, decline a proposal, request or remind, internal notice, thank-you — and a tone, type your key message and get a ready-to-send subject and body in real time. Copy the subject with the body or the body only, restore your last three drafts, export JSON and print a clean one-page A4 PDF. Runs in your browser: no account, no cost, nothing sent to a server.</p>
+          <a class="card-cta" href="https://aniag8043-debug.github.io/work-email-builder/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Open the free tool <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag gold">EN / <span lang="ko">한</span> · Free web tool</span>
+            <span class="card-icon" aria-hidden="true">🧭</span>
+          </div>
+          <h3>2027 90-Day Goal &amp; OKR Roadmap (Tool 05)</h3>
+          <p>Pick a quarter or any start date, then set one to three objectives with three key results each — owner, milestone, week range and weekly checkpoints. Your roadmap builds a 12-week Gantt and checkpoint matrix live, and the sheet prints to one A4 page as a PDF. Export JSON or CSV. Runs in your browser: no account, no ads, no cost, nothing sent to a server.</p>
+          <a class="card-cta" href="https://aniag8043-debug.github.io/okr-roadmap/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Open the free tool <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag gold">EN · $ / ₩ · Free web tool</span>
+            <span class="card-icon" aria-hidden="true">💳</span>
+          </div>
+          <h3>2027 Subscription Leak &amp; Cancel Calculator (Tool 06)</h3>
+          <p>Tick the subscriptions you pay for and mark each one Keep · Downgrade · Cut — monthly spend, annual spend, your 3-year leak and the yearly amount you save update live. One-tap presets (Netflix, Claude Pro, Notion and more) or add your own, switch USD $ / KRW ₩, copy a plain-text summary in one click, and let your list autosave in this browser. No account, no ads, no cost, nothing sent to a server.</p>
+          <a class="card-cta" href="https://aniag8043-debug.github.io/subscription-audit/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Open the free tool <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag gold">EN / <span lang="ko">한</span> · Free web tool</span>
+            <span class="card-icon" aria-hidden="true">⏱️</span>
+          </div>
+          <h3>2027 Meeting Cost &amp; Agenda Timer (Tool 07)</h3>
+          <p>Price a meeting by headcount or by up to ten roles and hourly rates, then run a live timer that counts the cost as it goes — per second, per minute and per hour, with weekly, biweekly, monthly or one-time recurrence. Timebox up to eight agenda items, follow the current topic and budget overrun, and print the sheet to one A4 page as a PDF. Switch between English and <span lang="ko">한국어</span> to show $ or ₩, then export JSON or CSV. Runs in your browser: no account, no ads, no cost, nothing sent to a server.</p>
+          <a class="card-cta" href="https://aniag8043-debug.github.io/meeting-cost/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Open the free tool <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag gold">EN / <span lang="ko">한</span> · Free web tool</span>
+            <span class="card-icon" aria-hidden="true">🍅</span>
+          </div>
+          <h3>2027 Deep Work &amp; Pomodoro Session Log (Tool 08)</h3>
+          <p>Run 25/5, 50/10 or 90/20 focus blocks — or set a custom length — across up to eight tags, and every finished block is logged as a session automatically. Today's focus, this week's total, session streaks, a Mon–Sun weekly chart, focus by tag and your Top 3 distractions update live, and the sheet prints to one A4 page as a PDF. Switch between English and <span lang="ko">한국어</span>, then export JSON or CSV. Runs in your browser: no account, no ads, no cost, nothing sent to a server.</p>
+          <a class="card-cta" href="https://aniag8043-debug.github.io/deep-work-timer/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Open the free tool <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag gold">EN / <span lang="ko">한</span> · Free web tool</span>
+            <span class="card-icon" aria-hidden="true">🧮</span>
+          </div>
+          <h3>Freelance &amp; Product ROI Calculator (Tool 09)</h3>
+          <p>Set a monthly net profit goal and pick a platform fee preset — Etsy, Gumroad, Kmong, Amazon KDP or Direct — then watch net per sale, margin, sales to goal, break-even and daily/weekly targets update as you type. Compare up to three price scenarios on a stacked chart and print the sheet to one A4 page as a PDF. Switch between English and <span lang="ko">한국어</span> for $ or ₩, then export JSON or CSV. Runs in your browser: no account, no ads, no cost, nothing sent to a server.</p>
+          <a class="card-cta" href="https://aniag8043-debug.github.io/freelance-roi/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Open the free tool <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag gold">EN / <span lang="ko">한</span> · Free web tool</span>
+            <span class="card-icon" aria-hidden="true">🏷️</span>
+          </div>
+          <h3>2027 Bundle Pricing Lab — 3-Tier Pricing &amp; Bundle Discount Calculator (Tool 10)</h3>
+          <p>Set a monthly revenue goal, pick a platform fee preset — Etsy, Gumroad, Kmong, Amazon KDP or Direct — and add up to eight products, then drag the bundle discount slider (0–70%) to see the bundle price, savings, net per bundle sale, margin and sales to goal update live. Compare Good, Better and Best tiers on a chart and print the sheet to one A4 page as a PDF. Switch between English and <span lang="ko">한국어</span> for $ or ₩, then export JSON or CSV. Runs in your browser: no account, no ads, no cost, nothing sent to a server.</p>
+          <a class="card-cta" href="https://aniag8043-debug.github.io/bundle-pricing-lab/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Open the free tool <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Notion · English</span>
+            <span class="card-icon" aria-hidden="true">🗓️</span>
+          </div>
+          <h3>2027 Minimalist Weekly OS &amp; AI Prompt Starter</h3>
+          <p>One calm page for your week: focus, top three tasks, habit tracker, Friday review and five AI prompts — duplicate it to your Notion in one click.</p>
+          <a class="card-cta" href="https://instinctive-cosmonaut-d07.notion.site/2027-Minimalist-Weekly-OS-and-AI-Prompt-Starter-Free-aed4392b4ec8832f95158187fd357faf?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Duplicate on Notion <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Notion · English</span>
+            <span class="card-icon" aria-hidden="true">📋</span>
+          </div>
+          <h3>2027 Meeting, Report &amp; AI Prompt OS</h3>
+          <p>A calm meeting and reporting system: a meeting and action tracker, the three-line executive report, a decision log and ten copy-paste AI prompts for meetings, reports and updates.</p>
+          <a class="card-cta" href="https://instinctive-cosmonaut-d07.notion.site/2027-Meeting-Report-AI-Prompt-OS-Free-70b4392b4ec88231aa4d01ca29e6370b?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Duplicate on Notion <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Notion · <span lang="ko">한국어 Lite</span></span>
+            <span class="card-icon" aria-hidden="true">🎁</span>
+          </div>
+          <h3>Korean Lite Edition — 1-page weekly OS + 3 starter prompts</h3>
+          <p>A free Korean taste of the 2027 system: this-week Top 3, a one-line weekly planner and three starter AI prompts. The full 15-prompt OS, PARA library, habit tracker and 40-page Korean PDF guide are on Kmong (service #961628, in review).</p>
+          <a class="card-cta" href="https://instinctive-cosmonaut-d07.notion.site/2027-1-OS-AI-3-Lite-d404392b4ec883e991dd81c84e8ee46b?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Duplicate Korean Lite <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag neutral">GitHub · MIT</span>
+            <span class="card-icon" aria-hidden="true">⌨️</span>
+          </div>
+          <h3>2027 AI Prompt OS Starter</h3>
+          <p>An open-source repo with five prompt files, a one-page Markdown weekly OS template and an MIT licence. Free forever — star it if it helps.</p>
+          <a class="card-cta" href="https://github.com/aniag8043-debug/2027-ai-prompt-os-starter?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">View on GitHub <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Substack · Newsletter</span>
+            <span class="card-icon" aria-hidden="true">✉️</span>
+          </div>
+          <h3>The Calm Start</h3>
+          <p>Short essays on minimalist planning and practical AI workflows — new templates, launch notes and behind-the-scenes experiments. Free to subscribe.</p>
+          <a class="card-cta" href="https://naengsustudio.substack.com/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Subscribe free <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Velog · <span lang="ko">한국어 블로그</span></span>
+            <span class="card-icon" aria-hidden="true">✍️</span>
+          </div>
+          <h3>Naengsu Studio on Velog</h3>
+          <p>Korean walkthroughs of the free 2027 Notion templates and copy-paste office AI prompts — practical guides, prompt examples and launch notes, published in Korean.</p>
+          <a class="card-cta" href="https://velog.io/@naengsustudio?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Read on Velog <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">itch.io · Store</span>
+            <span class="card-icon" aria-hidden="true">🕹️</span>
+          </div>
+          <h3>Naengsu Studio on itch.io</h3>
+          <p>Free previews of all eleven projects: the full Starter Kit is free to download, the nine paid guides come as 6-page samples, and the new $2.99 Quickstart has a free 3-page sample — including the newest: <a href="https://naengsustudio.itch.io/ai-team-quickstart-299?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">The 15-Minute AI Team Quickstart ($2.99 · 3-page sample)</a>, <a href="https://naengsustudio.itch.io/my-ai-employee-mac-mini?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">My AI Employee Lives in a Mac Mini</a>, <a href="https://naengsustudio.itch.io/ai-team-playbook-2027?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">The Solo Operator's AI Team Playbook (2027)</a> and the <a href="https://naengsustudio.itch.io/ai-delkko-guide-ja?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">AI Delkko（AIデルコ）実践ガイド Japanese Edition</a>.</p>
+          <a class="card-cta" href="https://naengsustudio.itch.io/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Visit the itch.io store <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag blush">YouTube · @naengsu-ai</span>
+            <span class="card-icon" aria-hidden="true">🎬</span>
+          </div>
+          <h3><span lang="ko">냉수의 AI실험실</span></h3>
+          <p>Daily Shorts with copy-paste AI workflows and prompts for office life — in Korean. 5,500+ views and counting. Newest: <a href="https://youtube.com/shorts/NsB-T_nt0gQ?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">5 Chat Tabs → 1 Mac Mini Employee</a> (15-second demo) and <a href="https://youtube.com/shorts/bQFp-SLAtgU?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">AI 비서한테 심부름 시켰다가 대기업 공문 받은 썰</a>. Practical, fast, and tested on real work.</p>
+          <a class="card-cta" href="https://www.youtube.com/@naengsu-ai" target="_blank" rel="noopener">Watch on YouTube <span class="arr" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag neutral">Pinterest</span>
+            <span class="card-icon" aria-hidden="true">📌</span>
+          </div>
+          <h3>Naengsu Studio boards</h3>
+          <p>247 pins across six boards — planner aesthetics, Notion layouts and AI prompt cards, pinned daily for your 2027 setup.</p>
+          <a class="card-cta" href="https://www.pinterest.com/aniag8043/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Follow on Pinterest <span class="arr" aria-hidden="true">→</span></a>
+        </article>
       </div>
 
-      <div class="sub-list" id="listEl" aria-live="polite"></div>
-      <p class="empty" id="emptyEl" hidden>No subscriptions yet. Tap a quick-add chip above, or add your own below.</p>
-
-      <form class="add-form" id="addForm" autocomplete="off">
-        <input type="text" id="addName" name="addName" maxlength="48" placeholder="Add your own — e.g. NYT All Access" aria-label="Subscription name" required>
-        <div class="add-money">
-          <span class="cur-sym" id="addSym" aria-hidden="true">$</span>
-          <input type="number" id="addPrice" name="addPrice" inputmode="decimal" min="0" step="0.01" placeholder="0.00" aria-label="Price" required>
-        </div>
-        <select id="addCycle" aria-label="Billing cycle">
-          <option value="monthly">per month</option>
-          <option value="yearly">per year</option>
-        </select>
-        <button type="submit" class="btn-add">Add</button>
-      </form>
+      <div class="writing-strip">
+        <strong>Also publishing on</strong>
+        <a href="https://medium.com/@naengsustudio?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Medium</a>
+        <a href="https://dev.to/naengsustudio?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">DEV Community</a>
+        <a href="https://naengsustudio.hashnode.dev/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Hashnode</a>
+        <a href="https://velog.io/@naengsustudio?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Velog</a>
+        <span class="writing-new"><strong>Latest guides:</strong> <a href="https://dev.to/naengsustudio/how-to-run-a-60-minute-ai-workshop-for-your-small-team-no-trainer-no-slide-deck-eof?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">How to Run a 60-Minute AI Workshop for Your Small Team — DEV</a> · <a href="https://medium.com/@naengsustudio/the-spreadsheet-that-didnt-add-up-a-60-minute-ai-workshop-for-small-teams-c61cd721e63a?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">The Spreadsheet That Didn't Add Up — Medium</a> · <a href="https://naengsustudio.hashnode.dev/ai-data-guardrails-10-step-masking-rule?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Your Team Is Pasting Customer Data Into a Chat Box — Hashnode</a> · <a href="https://velog.io/@naengsustudio/%EB%94%94%EC%A7%80%ED%84%B8-%EC%83%81%ED%92%88-3%EB%8B%A8-%EA%B0%80%EA%B2%A9%ED%91%9C-%EB%B2%88%EB%93%A4-6%EA%B1%B4-%EC%9B%94-20%EB%A7%8C%EC%9B%90?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">디지털 상품 3단 가격표와 20% 번들 할인 — Velog</a> · <a href="https://naengsustudio.substack.com/p/the-hour-that-teaches-your-team-to?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">The Hour That Teaches Your Team to Use AI Without Leaking Data — Substack</a></span>
+      </div>
     </div>
-
-    <aside class="panel results-panel" aria-labelledby="report-title">
-      <h2 id="report-title">Your leak report</h2>
-      <p class="results-sub">Live — updates as you type</p>
-
-      <div class="stat-grid">
-        <div class="stat">
-          <span class="stat-label">Monthly spend</span>
-          <strong id="kMonthly">$0.00</strong>
-          <small>included subscriptions</small>
-        </div>
-        <div class="stat">
-          <span class="stat-label">Annual spend</span>
-          <strong id="kAnnual">$0.00</strong>
-          <small>monthly × 12</small>
-        </div>
-        <div class="stat wide leak">
-          <span class="stat-label">3-year leak if nothing changes</span>
-          <strong id="kLeak">$0.00</strong>
-          <small>monthly × 36 — what leaks away if you never cancel</small>
-        </div>
-        <div class="stat wide save">
-          <span class="stat-label">You save</span>
-          <strong id="kSave">$0.00<span class="unit">/yr</span></strong>
-          <small id="kSaveSub">= $0.00 over 3 years</small>
-        </div>
-      </div>
-
-      <div class="after-row"><span>After this plan</span><strong id="kAfter">$0.00</strong><span>/ month</span></div>
-      <div class="meter" aria-hidden="true"><span id="meterFill"></span></div>
-      <p class="meter-note" id="meterNote">Add a subscription to see your leak.</p>
-      <p class="breakdown" id="breakdownEl">0 CUT · 0 DOWNGRADE · 0 KEEP</p>
-
-      <button type="button" class="btn-primary" id="copyBtn">Copy my summary</button>
-      <p class="copy-note" id="copyNote" aria-live="polite"></p>
-      <p class="autosave">Autosaved in this browser · no account · no data sent to a server</p>
-    </aside>
-
   </section>
 
-  <section class="next" aria-labelledby="next-title">
-    <span class="next-eyebrow">Next step — optional</span>
-    <h2 id="next-title">Want the full 2027 budget &amp; subscription audit on paper?</h2>
-    <p class="next-lede">This calculator is free and stays free. If you want the complete printable system — every page and spreadsheet ready for your year — here are three calm options, from $0 to $8.90.</p>
+  <!-- ================= DIGITAL PRODUCTS ================= -->
+  <section class="block" id="products" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">02 — Digital products · start here</p>
+        <div class="h2-row">
+          <h2 id="products-title">Digital Products</h2>
+          <span class="pill">🏷️ 50% Off with <code>LAUNCH50</code></span>
+        </div>
+        <p class="section-sub" style="margin-top: 12px;">
+          Fifteen calm, practical products — six core guides plus the <strong>2027 New Year &amp; Spring Sticker + Planner Pack</strong>, the <strong>2027 4K Wallpaper + Presentation Backdrop Pack</strong>, the <strong>2027 Monthly Budget &amp; Subscription Audit System</strong>, the <strong>2027 Meeting &amp; Decision Operating System</strong>, the <strong>AI Training Kit for Small Teams</strong> (B2B workshop kit, regular price from $49), two new field guides, <strong>The Solo Operator's AI Team Playbook (2027)</strong> and <strong>My AI Employee Lives in a Mac Mini</strong>, the Japanese Edition, <strong>AI Delkko（AIデルコ）実践ガイド（2027 · Japanese Edition）</strong>, and the new $2.99 Starter Edition, <strong>The 15-Minute AI Team Quickstart</strong> — or
+          all six core guides together in the <strong>All-in-One 2027 Master Bundle</strong> for
+          <strong>$19.50</strong> with <code>LAUNCH50</code>. Instant download, yours to keep. Every button below except the regular-price $2.99 Quickstart and B2B kit opens
+          Gumroad with <code>?code=LAUNCH50</code> already attached, so the 50% launch discount is applied at checkout automatically.
+        </p>
+      </div>
 
-    <div class="cta-grid">
+      <div class="grid grid-products">
+        <!-- 15 · START HERE — THE 15-MINUTE AI TEAM QUICKSTART (featured, full width) -->
+        <article class="product product-feature">
+          <div class="product-media">
+            <img src="assets/cover-16-ai-team-quickstart-299.jpg" alt="The 15-Minute AI Team Quickstart — 2027 Starter Edition: four seats (Lead, Maker, QA Gate), seven room rules, one QA gate, an 8-page A4 PDF plus TXT for $2.99" width="800" height="450">
+            <span class="sale-flag">START HERE · $2.99</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta"><span class="chip">Start here</span><span class="chip">PDF + TXT</span><span class="chip">8 pages A4</span></div>
+            <h3>The 15-Minute AI Team Quickstart</h3>
+            <p class="sub">2027 Starter Edition · four seats, seven lines, one QA gate — in 15 minutes</p>
+            <p class="ladder"><strong>Start here:</strong> Free Starter Kit ($0) → $2.99 Quickstart → $7.50 Playbook / $9.50 Mac Mini</p>
+            <p class="desc">Finished the Free Starter Kit? Here is the next step: an 8-page A4 starter PDF + copy-paste TXT — four AI seats (Lead, Researcher, Maker, QA Gate), the 7-line room rules, the QA gate's four checks and a 15-minute build. The day-one core of The Solo Operator's AI Team Playbook — test the method before the $15 Playbook. Human-reviewed, AI-assisted.</p>
+            <ul>
+              <li>8-page A4 PDF + room-rules TXT — the four seats and their contracts, the 15-minute build (0–3 · 3–8 · 8–12 · 12–15), the 7-line room rules and your first ask</li>
+              <li>QA gate's four checks · 10-point pre-flight checklist · 7-day starter loop (D+0 to D+6) · room memo — works with any chat AI you already use: no code, no API key, no paid add-on</li>
+              <li>Independent field guide · 7-day money-back guarantee · regular price $2.99 (LAUNCH50 does not apply)</li>
+            </ul>
+            <div class="product-cta">
+              <div class="price"><span class="now">$2.99</span><span class="off">Regular price</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/ai-team-quickstart-299?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Get the Quickstart <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note">Regular price — <code>LAUNCH50</code> does not apply · instant download: 1 PDF (8 pages, A4) + 1 TXT (room rules + checklist)</p>
+          </div>
+        </article>
 
-      <article class="cta-card featured">
-        <div class="cta-top">
-          <span class="cta-tag">Paid printable · Etsy</span>
-          <span class="price">$8.90</span>
-        </div>
-        <h3>2027 Monthly Budget &amp; Subscription Audit</h3>
-        <p>The paper system behind this calculator: monthly budget, subscription audit, side-hustle log and CSV templates ready for Sheets or Excel.</p>
-        <div class="facts">
-          <span class="fact">14 A4 pages + 3 CSV templates</span>
-          <span class="fact warn">No free sample</span>
-        </div>
-        <p class="small">Sold as a paid digital download on Etsy. No free sample is offered for this listing.</p>
-        <a class="cta-btn" href="https://naengsustudio.etsy.com/listing/4646254691?etsrc=sdt&amp;utm_source=webtool&amp;utm_medium=organic&amp;utm_campaign=sub_audit" target="_blank" rel="noopener">View on Etsy <span aria-hidden="true">→</span></a>
-      </article>
+        <!-- 00 · FLAGSHIP B2B WORKSHOP KIT (featured, full width) -->
+        <article class="product product-feature">
+          <div class="product-media">
+            <img src="assets/cover-12-team-ai-training-kit.jpg" alt="AI Training Kit for Small Teams — 60-Minute Manager-Run Workshop (2027 Edition): 16-page Facilitator Guide, the 60-minute run of show, a green/yellow/red Team AI Policy Checklist and a 12-question post-session survey" width="800" height="450">
+            <span class="sale-flag">NEW · B2B WORKSHOP KIT</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta"><span class="chip">B2B Workshop</span><span class="chip">3 PDFs + 2 CSVs + survey</span><span class="chip">ZIP · 9 files</span></div>
+            <h3>AI Training Kit for Small Teams — 60-Minute Manager-Run Workshop (2027 Edition)</h3>
+            <p class="sub">From $49 · Starter $49 · Team $79 · Team+ $129</p>
+            <p class="desc">A 60-minute AI workshop any manager can run for a small team — no trainer, no slide deck. 16p Facilitator Guide · 10p Participant Workbook · 1p Policy Checklist · 2 CSVs · 12-question survey. Human-reviewed, AI-assisted.</p>
+            <ul>
+              <li>16-page Facilitator Guide, 10-page Participant Workbook and 1-page Team AI Policy Checklist (A4 PDF)</li>
+              <li>2 sample-data CSVs (customer feedback log, weekly team ops snapshot) + 12-question post-session survey (MD + 2 CSV) + README_LICENSE</li>
+              <li>Starter $49 (up to 5 people, one 60-min session) · Team $79 (up to 10, unlimited sessions within one team) · Team+ $129 (up to 30, unlimited team-to-team sessions + 12-month updates)</li>
+            </ul>
+            <div class="product-cta">
+              <div class="price"><span class="now">From $49</span><span class="off">Regular price</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/ai-training-kit-small-teams?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Get the kit <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note">Regular price — <code>LAUNCH50</code> does not apply · three licence tiers at checkout: <code>Starter $49</code> · <code>Team $79</code> · <code>Team+ $129</code></p>
+          </div>
+        </article>
 
-      <article class="cta-card">
-        <div class="cta-top">
-          <span class="cta-tag">Free · $0</span>
-          <span class="price">$0</span>
-        </div>
-        <h3>Free Starter Kit</h3>
-        <p>A calm first step before you buy anything — start here and try the free 2027 starter pack.</p>
-        <div class="facts">
-          <span class="fact">$0</span>
-          <span class="fact">No purchase needed</span>
-        </div>
-        <p class="small">Free download. Keep it even if you never buy a paid pack.</p>
-        <a class="cta-btn ghost" href="https://aniag7.gumroad.com/l/free-starter-kit?utm_source=webtool&amp;utm_medium=organic&amp;utm_campaign=sub_audit" target="_blank" rel="noopener">Get the Free Starter Kit <span aria-hidden="true">→</span></a>
-      </article>
+        <!-- 13 · FLAGSHIP — MY AI EMPLOYEE LIVES IN A MAC MINI (featured, full width) -->
+        <article class="product product-feature">
+          <div class="product-media">
+            <img src="assets/cover-14-mac-mini-ai-employee.jpg" alt="My AI Employee Lives in a Mac Mini — Run Claude 24/7 on a Mac Mini, Without Keeping an App Open: field guide cover with a Mac mini house under a crescent moon and a phone chat that says Please. Done." width="800" height="450">
+            <span class="sale-flag">NEW · FLAGSHIP GUIDE · 50% OFF</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta"><span class="chip">Mac mini + Claude Code</span><span class="chip">PDF · 68 pages A4</span><span class="chip">3 tiers · from $9.50</span></div>
+            <h3>My AI Employee Lives in a Mac Mini</h3>
+            <p class="sub">Run Claude 24/7 on a Mac Mini — Without Keeping an App Open</p>
+            <p class="desc">A 68-page A4 field guide: put Claude Code on a Mac that never sleeps, talk to it from your phone, lock down dangerous commands, run your own jobs on a schedule and tear it all down again. Human-reviewed, AI-assisted.</p>
+            <ul>
+              <li>68-page A4 PDF · Deluxe adds server scripts · Premium adds AgenticLite bundle</li>
+              <li>Standard $9.50 (list $19) · Deluxe $14.50 (list $29) — adds the 36-item ai-server-files bundle with an English README · Premium $24.50 (list $49) — adds the 69-item AgenticLite kit: 3 agents, 6 skills and book/news/scan tools</li>
+              <li>Needs a paid Claude plan and macOS 13 or later · 7-day money-back guarantee</li>
+            </ul>
+            <div class="product-cta">
+              <div class="price"><s>$19</s><span class="now">From $9.50</span><span class="off">−50%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/my-ai-employee-mac-mini?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Get the guide <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> applied automatically through this link — no code box needed · Deluxe <code>$29→$14.50</code> · Premium <code>$49→$24.50</code></p>
+          </div>
+        </article>
 
-      <article class="cta-card">
-        <div class="cta-top">
-          <span class="cta-tag">Paid guide · Gumroad</span>
-          <span class="price">$2.99</span>
-        </div>
-        <h3>The 15-Minute AI Team Quickstart</h3>
-        <p>2027 Starter Edition — four AI seats, seven room rules and one QA gate you can set up in 15 minutes.</p>
-        <div class="facts">
-          <span class="fact">8-page A4 PDF + room-rules TXT</span>
-          <span class="fact">Regular price $2.99</span>
-        </div>
-        <p class="small">A small paid guide, sold at $2.99 on Gumroad.</p>
-        <a class="cta-btn ghost" href="https://aniag7.gumroad.com/l/ai-team-quickstart-299?utm_source=webtool&amp;utm_medium=organic&amp;utm_campaign=sub_audit" target="_blank" rel="noopener">Get the Quickstart <span aria-hidden="true">→</span></a>
-      </article>
+        <!-- 12 · THE SOLO OPERATOR'S AI TEAM PLAYBOOK (featured, full width) -->
+        <article class="product product-feature">
+          <div class="product-media">
+            <img src="assets/cover-13-ai-team-playbook.jpg" alt="Stop Running Isolated AI Chats — The Solo Operator's AI Team Playbook (2027): 32-page A4 field guide with a four-seat AI team, a 7-line room rule set, a QA gate and 10 copy-paste team prompts" width="800" height="450">
+            <span class="sale-flag">NEW · 50% OFF · LAUNCH50</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta"><span class="chip">AI Team</span><span class="chip">PDF + TXT + MD</span><span class="chip">2 tiers · from $7.50</span></div>
+            <h3>The Solo Operator's AI Team Playbook (2027)</h3>
+            <p class="sub">Stop Running Isolated AI Chats · 32-page A4 PDF + 10 copy-paste prompts</p>
+            <p class="desc">Give a one-person business a four-seat AI team — Lead, Researcher, Maker and QA Gate — with short role charters, a 7-line rule set, a QA gate that can say “fix first”, and a human approval step before anything costs money. Works with ChatGPT, Claude, Gemini or a shared workspace. Human-reviewed, AI-assisted.</p>
+            <ul>
+              <li>32-page A4 PDF + TXT/MD prompts · Team tier adds Worksheets PDF</li>
+              <li>Playbook $7.50 (list $15) — 32-page PDF plus 10 prompts in TXT and Markdown · Playbook + Team Worksheets $12.50 (list $25) — adds a 3-page printable worksheet pack</li>
+              <li>Independent field guide (not affiliated with or endorsed by AI Delkko) · 7-day money-back guarantee</li>
+            </ul>
+            <div class="product-cta">
+              <div class="price"><s>$15</s><span class="now">From $7.50</span><span class="off">−50%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/ai-team-playbook-2027?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Get the playbook <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> applied automatically through this link — no code box needed · Team Worksheets <code>$25→$12.50</code></p>
+          </div>
+        </article>
 
+        <!-- 0 · ALL-IN-ONE BUNDLE (featured, full width) -->
+        <article class="product product-bundle">
+          <div class="product-media">
+            <img src="assets/cover-7-all-in-one-bundle.jpg" alt="The All-in-One 2027 Master Bundle — six Naengsu Studio products: planner, AI prompts, Second Brain Life OS, Executive AI Prompt Bible and two kawaii planner and sticker packs" width="800" height="450">
+            <span class="sale-flag">BEST VALUE · ALL 6 PRODUCTS</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta"><span class="chip">Bundle</span><span class="chip">6 PDFs + templates + 20 stickers</span><span class="chip">ZIP · 19 MB</span></div>
+            <h3>2027 All-in-One Productivity &amp; AI Master Bundle</h3>
+            <p class="sub">All six products · $63 value · $39 bundle — $19.50 with LAUNCH50</p>
+            <p class="desc">Everything Naengsu Studio made for 2027 in one download: the Minimalist Planner, 30 High-Impact AI Prompts, Second Brain &amp; Life OS, the Executive AI Prompt Bible, and both kawaii planner &amp; sticker packs.</p>
+            <ul>
+              <li>6 PDFs + 12 CSV databases + 12 Markdown templates + 20 die-cut PNG stickers</li>
+              <li>Organised in six numbered folders with a 00-START-HERE guide</li>
+              <li>Buy separately for $63 — $19.50 at the LAUNCH50 launch price (−69%)</li>
+            </ul>
+            <div class="product-cta">
+              <div class="price"><s>$63 value</s><s>$39</s><span class="now">$19.50</span><span class="off">−69% vs $63</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/all-in-one-2027-bundle?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Get the bundle <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> applied automatically at checkout · 50% off the $39 bundle price</p>
+          </div>
+        </article>
+
+        <!-- 1 -->
+        <article class="product">
+          <div class="product-media">
+            <img src="assets/cover-1-minimalist-planner.jpg" alt="2027 Minimalist Daily and Weekly Planner cover and sample pages on linen" width="800" height="450" loading="lazy">
+            <span class="sale-flag">50% OFF · LAUNCH50</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta"><span class="chip">Planner</span><span class="chip">PDF · A4 + iPad</span></div>
+            <h3>2027 Minimalist Daily &amp; Weekly Planner</h3>
+            <p class="sub">Printable A4 &amp; iPad PDF · 30 pages</p>
+            <p class="desc">A gentle structure for a well-considered year: the whole of 2027 on a few quiet pages, monthly spreads, weekly and daily time-blocks, and a habit tracker.</p>
+            <ul>
+              <li>2027 year-at-a-glance, 12 monthly spreads, weekly &amp; daily pages</li>
+              <li>Time-blocks from 06:00 to 21:00, habit trackers, monthly review</li>
+              <li>Print at home or write on it in GoodNotes and Notability</li>
+            </ul>
+            <div class="product-cta">
+              <div class="price"><s>$9</s><span class="now">$4.50</span><span class="off">−50%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/2027-minimalist-planner?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Get it <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> applied automatically at checkout</p>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="product">
+          <div class="product-media">
+            <img src="assets/cover-2-ai-prompts-30.jpg" alt="30 High-Impact AI Prompts for Busy Professionals booklet and prompt pages" width="800" height="450" loading="lazy">
+            <span class="sale-flag">50% OFF · LAUNCH50</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta"><span class="chip">AI Prompts</span><span class="chip">PDF + Markdown</span></div>
+            <h3>30 High-Impact AI Prompts for Busy Professionals</h3>
+            <p class="sub">38-page PDF + copy-paste Markdown</p>
+            <p class="desc">Thirty copy-paste prompts for the work that fills a day — email, meetings, reports, analysis, planning and content — built on a simple six-part prompt structure.</p>
+            <ul>
+              <li>6 categories × 5 prompts, one per page with use case and pro tip</li>
+              <li>Prompt chains, 10 modifiers and a pre-send 6-point check</li>
+              <li>Works with ChatGPT, Claude, Gemini and Copilot</li>
+            </ul>
+            <div class="product-cta">
+              <div class="price"><s>$7</s><span class="now">$3.50</span><span class="off">−50%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/30-ai-prompts-busy-professionals?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Get it <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> applied automatically at checkout</p>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="product">
+          <div class="product-media">
+            <img src="assets/cover-3-second-brain-life-os.jpg" alt="2027 Second Brain and Life OS linked PDF system and database templates" width="800" height="450" loading="lazy">
+            <span class="sale-flag">50% OFF · LAUNCH50</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta"><span class="chip">System</span><span class="chip">PDF + CSV + MD</span></div>
+            <h3>2027 Second Brain &amp; Life OS</h3>
+            <p class="sub">46-page linked PDF + 12 databases + 12 templates</p>
+            <p class="desc">A calm, Notion-style operating system for goals, projects and reviews — all in one linked PDF, with matching CSV databases and Markdown templates to import into your own workspace.</p>
+            <ul>
+              <li>Home dashboard, PARA library, monthly / weekly / daily pages</li>
+              <li>12 CSV databases and 12 Markdown templates in a ZIP</li>
+              <li>9 trackers, decision log and a 21-day launch plan</li>
+            </ul>
+            <div class="product-cta">
+              <div class="price"><s>$12</s><span class="now">$6.00</span><span class="off">−50%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/2027-second-brain-life-os?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Get it <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> applied automatically at checkout</p>
+          </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="product">
+          <div class="product-media">
+            <img src="assets/cover-4-executive-ai-prompt-bible.jpg" alt="Executive AI Prompt Bible booklet and prompt pages on a walnut desk" width="800" height="450" loading="lazy">
+            <span class="sale-flag">50% OFF · LAUNCH50</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta"><span class="chip">AI Prompts</span><span class="chip">PDF + MD + CSV</span></div>
+            <h3>Executive AI Prompt Bible</h3>
+            <p class="sub">50 proven prompts for reports, proposals, strategy &amp; meetings</p>
+            <p class="desc">Fifty executive-grade prompts, one per page, for the documents that decide things: board updates, business cases, strategy on a page and the meeting that cannot go wrong.</p>
+            <ul>
+              <li>60-page PDF plus the full Markdown prompt library</li>
+              <li>8 categories, 6 prompt chains, 12 modifiers, 8-point check</li>
+              <li>CSV prompt databases, run log and AI governance notes</li>
+            </ul>
+            <div class="product-cta">
+              <div class="price"><s>$15</s><span class="now">$7.50</span><span class="off">−50%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/executive-ai-prompt-bible?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Get it <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> applied automatically at checkout</p>
+          </div>
+        </article>
+
+        <!-- 5 -->
+        <article class="product">
+          <div class="product-media">
+            <img src="assets/cover-5-simple-kawaii.jpg" alt="Simple Kawaii 2027 planner pages and pastel digital stickers" width="800" height="450" loading="lazy">
+            <span class="sale-flag">50% OFF · LAUNCH50</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta"><span class="chip">Kawaii</span><span class="chip">PDF + PNG</span></div>
+            <h3>Simple Kawaii 2027 Planner &amp; Digital Sticker Pack</h3>
+            <p class="sub">30-page A4 planner + 10 die-cut stickers</p>
+            <p class="desc">The same calm 2027 structure in a soft pastel theme — monthly, weekly and daily pages with a gentle kawaii cast, bundled with ten die-cut transparent stickers.</p>
+            <ul>
+              <li>30-page A4 PDF with linked contents and bookmarks</li>
+              <li>10 transparent PNG stickers (white edge, ready to drop in)</li>
+              <li>2027 dates, habit tracker, mood &amp; self-care pages</li>
+            </ul>
+            <div class="product-cta">
+              <div class="price"><s>$9</s><span class="now">$4.50</span><span class="off">−50%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/simple-kawaii-2027-planner?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Get it <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> applied automatically at checkout</p>
+          </div>
+        </article>
+
+        <!-- 6 -->
+        <article class="product">
+          <div class="product-media">
+            <img src="assets/cover-6-pink-coquette-glam.jpg" alt="Pink Coquette and Glam Kawaii 2027 planner pages and blush digital stickers" width="800" height="450" loading="lazy">
+            <span class="sale-flag">50% OFF · LAUNCH50</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta"><span class="chip">Kawaii</span><span class="chip">PDF + PNG</span></div>
+            <h3>Pink Coquette &amp; Glam Kawaii 2027 Planner &amp; Sticker Bundle</h3>
+            <p class="sub">30-page A4 planner + 10 matching stickers</p>
+            <p class="desc">The kawaii planner in a blush pink coquette palette: ribbons, pearls and soft glam detailing, bundled with ten matching transparent stickers.</p>
+            <ul>
+              <li>30-page A4 PDF in the Pink Coquette &amp; Glam theme</li>
+              <li>10 matching transparent PNG stickers</li>
+              <li>2027 monthly, weekly, daily, habit &amp; self-care spreads</li>
+            </ul>
+            <div class="product-cta">
+              <div class="price"><s>$11</s><span class="now">$5.50</span><span class="off">−50%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/pink-coquette-glam-2027-planner?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Get it <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> applied automatically at checkout</p>
+          </div>
+        </article>
+
+        <!-- 7 -->
+        <article class="product">
+          <div class="product-media">
+            <img src="assets/cover-8-new-year-spring-planner.jpg" alt="2027 New Year & Spring GoodNotes Sticker + Planner Pack cover with a 30-page seasonal planner and 18 watercolour stickers" width="800" height="450" loading="lazy">
+            <span class="sale-flag">50% OFF · LAUNCH50</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta"><span class="chip">Seasonal</span><span class="chip">PDF + PNG</span></div>
+            <h3>2027 New Year &amp; Spring GoodNotes Sticker + Planner Pack</h3>
+            <p class="sub">30-page A4 colour planner + 18 transparent PNG stickers</p>
+            <p class="desc">A seasonal 2027 planner for GoodNotes, Notability or print — January to June monthly and weekly pages, Seollal, Valentine and sakura spreads, plus 18 watercolour stickers in a ready-to-import ZIP.</p>
+            <ul>
+              <li>30 full-colour A4 pages with bookmarks and clickable contents</li>
+              <li>18 transparent PNG stickers (1024 px) + printable preview sheet</li>
+              <li>Year at a glance, spring habit tracker, daily, weekly, dot grid &amp; notes</li>
+            </ul>
+            <div class="product-cta">
+              <div class="price"><s>$9</s><span class="now">$4.50</span><span class="off">−50%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/new-year-spring-2027-planner?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Get it <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> applied automatically at checkout</p>
+          </div>
+        </article>
+
+        <!-- 8 -->
+        <article class="product">
+          <div class="product-media">
+            <img src="assets/cover-9-wallpaper-backdrop-pack.jpg" alt="2027 4K Minimalist &amp; Tech Wallpaper + Presentation Backdrop Pack cover with 50 backgrounds across Tech, Office, Business, Textures and Eco themes" width="800" height="450" loading="lazy">
+            <span class="sale-flag">50% OFF · LAUNCH50</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta"><span class="chip">Backgrounds</span><span class="chip">JPG · 50 images</span></div>
+            <h3>2027 4K Minimalist &amp; Tech Wallpaper + Presentation Backdrop Pack (50 Images)</h3>
+            <p class="sub">50 JPG backgrounds · 30 ultrawide 16:9 + 20 square · 5 theme ZIPs</p>
+            <p class="desc">Fifty clean backgrounds for slides, Notion covers and screens — Tech, Office, Business, Textures and Eco, ten images each, with no text, watermark or people so your titles stay readable.</p>
+            <ul>
+              <li>30 ultrawide 3360×1890 (16:9) + 20 square 3072×3072 (1:1) JPG · sRGB · 300 dpi</li>
+              <li>PowerPoint, Keynote, Google Slides, Notion covers, wallpapers &amp; video-call backdrops</li>
+              <li>5 theme ZIPs + README_LICENSE with commercial-use licence · 51.9 MB</li>
+            </ul>
+            <div class="product-cta">
+              <div class="price"><s>$7</s><span class="now">$3.50</span><span class="off">−50%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/4k-wallpaper-backdrop-pack?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Get it <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> applied automatically at checkout</p>
+          </div>
+        </article>
+
+        <!-- 9 -->
+        <article class="product">
+          <div class="product-media">
+            <img src="assets/cover-10-budget-subscription-audit.jpg" alt="2027 Monthly Budget &amp; Subscription Audit System cover showing a 16-page A4 PDF and three CSV templates for budgets, subscriptions and side-hustle income" width="800" height="450" loading="lazy">
+            <span class="sale-flag">50% OFF · LAUNCH50</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta"><span class="chip">Money</span><span class="chip">PDF + CSV</span></div>
+            <h3>2027 Monthly Budget &amp; Subscription Audit System</h3>
+            <p class="sub">16-page A4 PDF + 3 CSV templates · printable &amp; spreadsheet-ready</p>
+            <p class="desc">A calm, practical 16-page A4 money system for 2027: an annual income &amp; spending dashboard, a monthly budget for fixed, variable and savings, a 22-row subscription audit that ends in Cancel · Keep · Downgrade verdicts, a side-hustle ledger and five copy-paste AI checkup prompts.</p>
+            <ul>
+              <li>16-page A4 printable PDF — annual dashboard, monthly budget, subscription audit, emergency fund &amp; savings goals</li>
+              <li>3 CSV templates: monthly budget (349 rows), subscription audit (17 columns), side-hustle income &amp; expense log</li>
+              <li>Quarterly settlement checklist, year-end review + 5 AI finance checkup prompts · Excel, Google Sheets &amp; Notion ready</li>
+            </ul>
+            <div class="product-cta">
+              <div class="price"><s>$7</s><span class="now">$3.50</span><span class="off">−50%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/2027-budget-subscription-audit?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Get it <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> applied automatically at checkout</p>
+          </div>
+        </article>
+
+        <!-- 10 -->
+        <article class="product">
+          <div class="product-media">
+            <img src="assets/cover-11-meeting-decision-os.jpg" alt="2027 Meeting &amp; Decision Operating System cover showing the 16-page A4 system, a 30-day meeting audit sheet and a timeboxed agenda template" width="800" height="450" loading="lazy">
+            <span class="sale-flag">50% OFF · LAUNCH50</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta"><span class="chip">Meetings</span><span class="chip">PDF + CSV</span></div>
+            <h3>2027 Meeting &amp; Decision Operating System</h3>
+            <p class="sub">16-page A4 PDF + 3 CSV templates + 5 AI prompts · printable &amp; spreadsheet-ready</p>
+            <p class="desc">A calm, practical 16-page A4 system for meetings that decide: a 30-day meeting audit, a meeting cost calculator, 60 / 30 / 15-minute timeboxed agendas, a decision log, a 3-line summary, async memos, a weekly sync reset, follow-up &amp; polite decline scripts, a facilitator checklist and five AI meeting &amp; decision prompts — plus three CSV templates.</p>
+            <ul>
+              <li>16-page A4 printable PDF — meeting audit (20 rows), meeting cost calculator, timeboxed agendas, decision log &amp; 3-line summary</li>
+              <li>3 CSV templates: meeting audit (19 columns), decision log, action items (5 example + 18 blank rows) — Excel, Google Sheets &amp; Notion ready</li>
+              <li>Async-first decision memo, weekly team sync reset, 6 follow-up &amp; polite decline scripts, quarterly meeting debt review + 5 AI prompts</li>
+            </ul>
+            <div class="product-cta">
+              <div class="price"><s>$7</s><span class="now">$3.50</span><span class="off">−50%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/2027-meeting-decision-os?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Get it <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> applied automatically at checkout</p>
+          </div>
+        </article>
+
+        <!-- 14 · AI DELKKO GUIDE — JAPANESE EDITION -->
+        <article class="product">
+          <div class="product-media">
+            <img src="assets/cover-15-ai-delkko-guide-ja.jpg" alt="AI Delkko（AIデルコ）実践ガイド（2027 · Japanese Edition）cover — ひとりでAIを使い分けるのは終わり: a 28-page A4 Japanese PDF and 10 copy-paste prompts for building a personal AI team in AI Delkko" width="800" height="450" loading="lazy">
+            <span class="sale-flag">50% OFF · LAUNCH50</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta"><span class="chip">Japanese Edition</span><span class="chip">PDF + TXT + MD</span></div>
+            <h3>AI Delkko（AIデルコ）実践ガイド（2027 · Japanese Edition）</h3>
+            <p class="sub">ひとりでAIを使い分けるのは終わり · 28-page A4 Japanese PDF + 10 copy-paste prompts</p>
+            <p class="desc">A Japanese-language field guide for solo operators tired of juggling five chat tabs: open one AI Delkko room, split the work between a leader, a maker and a QA seat, and run the day as a small AI team — no code required.</p>
+            <ul>
+              <li>28-page A4 Japanese PDF — AI Delkko in one minute, 4-step connection, room presets &amp; role design, room rules, a seven-day case study and a 9-question FAQ</li>
+              <li>10 copy-paste prompts + 7-line room rule set in TXT and Markdown, plus a 7-day execution worksheet and a 14-point pre-launch checklist</li>
+              <li>Independent field guide (not affiliated with or endorsed by AI Delkko) · 7-day money-back guarantee</li>
+            </ul>
+            <div class="product-cta">
+              <div class="price"><s>$9.99</s><span class="now">$4.99</span><span class="off">−50%</span></div>
+              <a class="btn btn-buy" href="https://aniag7.gumroad.com/l/ai-delkko-guide-ja?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Get the guide <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="auto-note"><code>LAUNCH50</code> applied automatically through this link — no code box needed</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="store-band">
+        <div>
+          <p class="store-title">Want to see everything in one place?</p>
+          <p class="store-sub">Browse all twenty-one listings — the fourteen guides and packs (including the $2.99 Quickstart), the B2B AI training kit, the All-in-One bundle and the five free starters — in the Naengsu Studio Gumroad store.</p>
+        </div>
+        <a class="btn btn-outline" href="https://aniag7.gumroad.com/?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Visit the Gumroad store <span aria-hidden="true">→</span></a>
+      </div>
     </div>
-
-    <p class="hub-back"><a href="https://aniag8043-debug.github.io/">← Back to the Naengsu Studio hub</a> — every free tool and guide in one place.</p>
   </section>
 
+  <!-- ================= BOOKS & DOMESTIC STORES ================= -->
+  <section class="block" id="books" aria-labelledby="books-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">03 — Books, stores &amp; marketplaces</p>
+        <h2 id="books-title">Books, Stores &amp; Marketplaces</h2>
+        <p class="section-sub">Amazon KDP, Kmong (<span lang="ko">크몽</span>), Jakkawa (<span lang="ko">작가와</span>) and Etsy — four books are live on Amazon: <strong>Executive AI Prompt Bible</strong> (Kindle, $7.99), <strong>30 High-Impact AI Prompts for Busy Professionals</strong> (Kindle, $6.99), <strong>2027 Second Brain &amp; Life OS</strong> (Kindle, $8.99) and <strong>2027 Minimalist Daily &amp; Weekly Planner</strong> (Paperback, $14.99); six Kmong services are live from 5,000원 — including two new digital goods, a 2027 character planner with 20 stickers (12,000원) and a 50-prompt manager AI report, email and proposal template pack (15,000원); and the <strong>NaengsuStudio</strong> Etsy shop now has seven items live — four 2027 digital planners ($8.90–$10.90), a 50-image 4K wallpaper &amp; presentation backdrop pack ($9.90), an 18-sticker PNG pack ($4.90) and a 14-page monthly budget &amp; subscription audit system with 3 CSV templates ($8.90) — each linked below. The Korean ebook <strong lang="ko">실무 AI 프롬프트 35선</strong> on Jakkawa is now <strong>distributed to 11 Korean bookstores</strong> (<span lang="ko">서점 유통 완료</span> — each store lists it in turn over the next 1–3 days). The rest are in review, and each will get a direct link here as soon as its store approves it.</p>
+      </div>
+
+      <div class="grid grid-books">
+        <!-- Amazon KDP -->
+        <div class="book-col">
+          <div class="book-col-head">
+            <h3>Amazon KDP</h3>
+            <span class="status live">Live · 4</span>
+          </div>
+          <p class="book-sub">Kindle eBooks (3) &amp; Paperback (1) · English — 4 live</p>
+          <ul class="book-list">
+            <li>
+              <div class="book-row">
+                <p class="book-title"><a class="book-link" href="https://www.amazon.com/dp/B0HX4DQXVJ?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Executive AI Prompt Bible</a></p>
+                <span class="book-price">$7.99</span>
+              </div>
+              <div class="book-meta"><span class="fmt kindle">Kindle eBook</span><span class="fmt live">Live on Amazon</span><span>50 prompts for reports, proposals, strategy &amp; meetings</span></div>
+              <a class="book-buy" href="https://www.amazon.com/dp/B0HX4DQXVJ?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">View on Amazon <span aria-hidden="true">→</span></a>
+            </li>
+            <li>
+              <div class="book-row">
+                <p class="book-title"><a class="book-link" href="https://www.amazon.com/dp/B0HXCJRJ4Q?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">30 High-Impact AI Prompts for Busy Professionals</a></p>
+                <span class="book-price">$6.99</span>
+              </div>
+              <div class="book-meta"><span class="fmt kindle">Kindle eBook</span><span class="fmt live">Live on Amazon</span><span>Copy-paste prompts for email, meetings, reports &amp; more · ASIN B0HXCJRJ4Q</span></div>
+              <a class="book-buy" href="https://www.amazon.com/dp/B0HXCJRJ4Q?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">View on Amazon <span aria-hidden="true">→</span></a>
+            </li>
+            <li>
+              <div class="book-row">
+                <p class="book-title"><a class="book-link" href="https://www.amazon.com/dp/B0HXCL8HYC?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">2027 Second Brain &amp; Life OS</a></p>
+                <span class="book-price">$8.99</span>
+              </div>
+              <div class="book-meta"><span class="fmt kindle">Kindle eBook</span><span class="fmt live">Live on Amazon</span><span>Goals, projects, reviews, habits &amp; trackers · ASIN B0HXCL8HYC</span></div>
+              <a class="book-buy" href="https://www.amazon.com/dp/B0HXCL8HYC?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">View on Amazon <span aria-hidden="true">→</span></a>
+            </li>
+            <li>
+              <div class="book-row">
+                <p class="book-title"><a class="book-link" href="https://www.amazon.com/dp/B0HX4LBDPH?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">2027 Minimalist Daily &amp; Weekly Planner</a></p>
+                <span class="book-price">$14.99</span>
+              </div>
+              <div class="book-meta"><span class="fmt paper">Paperback</span><span class="fmt live">Live on Amazon</span><span>134 pages · US Letter 8.5 × 11 · ASIN B0HX4LBDPH</span></div>
+              <a class="book-buy" href="https://www.amazon.com/dp/B0HX4LBDPH?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">View on Amazon <span aria-hidden="true">→</span></a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Kmong -->
+        <div class="book-col">
+          <div class="book-col-head">
+            <h3>Kmong <span lang="ko" style="font-family: var(--sans); font-size: 15px; color: var(--muted); font-weight: 500;">크몽</span></h3>
+            <span class="status live">Live · 6</span>
+          </div>
+          <p class="book-sub">Korean services &amp; digital goods · 6 live, 6 in review</p>
+          <ul class="book-list">
+            <li>
+              <div class="book-row">
+                <p class="book-title ko" lang="ko"><a class="book-link" href="https://kmong.com/gig/952702?utm_source=hub&amp;utm_medium=organic&amp;utm_campaign=kmong_approved4" target="_blank" rel="noopener">엑셀 반복 작업 매크로(VBA)로 자동화해 드립니다</a></p>
+                <span class="book-price">30,000원~</span>
+              </div>
+              <div class="book-meta"><span class="fmt live">Live on Kmong</span><span lang="ko">시트 합치기·서식 통일·조건 행 추출 · .xlsm + 사용법</span><span>#952702</span></div>
+              <a class="book-buy" href="https://kmong.com/gig/952702?utm_source=hub&amp;utm_medium=organic&amp;utm_campaign=kmong_approved4" target="_blank" rel="noopener">View on Kmong <span aria-hidden="true">→</span></a>
+            </li>
+            <li>
+              <div class="book-row">
+                <p class="book-title ko" lang="ko"><a class="book-link" href="https://kmong.com/gig/952711?utm_source=hub&amp;utm_medium=organic&amp;utm_campaign=kmong_approved4" target="_blank" rel="noopener">재고 매출 고객 관리용 구글 시트 만들어 드립니다</a></p>
+                <span class="book-price">30,000원~</span>
+              </div>
+              <div class="book-meta"><span class="fmt live">Live on Kmong</span><span lang="ko">입력 시트·요약 표·차트 · 폰에서도 입력</span><span>#952711</span></div>
+              <a class="book-buy" href="https://kmong.com/gig/952711?utm_source=hub&amp;utm_medium=organic&amp;utm_campaign=kmong_approved4" target="_blank" rel="noopener">View on Kmong <span aria-hidden="true">→</span></a>
+            </li>
+            <li>
+              <div class="book-row">
+                <p class="book-title ko" lang="ko"><a class="book-link" href="https://kmong.com/gig/952692?utm_source=hub&amp;utm_medium=organic&amp;utm_campaign=kmong_approved4" target="_blank" rel="noopener">엑셀 구글시트 수식 오류 해결과 함수 작성해 드립니다</a></p>
+                <span class="book-price">10,000원~</span>
+              </div>
+              <div class="book-meta"><span class="fmt live">Live on Kmong</span><span lang="ko">#N/A·#VALUE! 원인 찾기 · VLOOKUP/XLOOKUP/SUMIFS</span><span>#952692</span></div>
+              <a class="book-buy" href="https://kmong.com/gig/952692?utm_source=hub&amp;utm_medium=organic&amp;utm_campaign=kmong_approved4" target="_blank" rel="noopener">View on Kmong <span aria-hidden="true">→</span></a>
+            </li>
+            <li>
+              <div class="book-row">
+                <p class="book-title ko" lang="ko"><a class="book-link" href="https://kmong.com/gig/952715?utm_source=hub&amp;utm_medium=organic&amp;utm_campaign=kmong_approved4" target="_blank" rel="noopener">사진 한 장을 깔끔한 라인아트 그림으로 바꿔 드립니다</a></p>
+                <span class="book-price">5,000원~</span>
+              </div>
+              <div class="book-meta"><span class="fmt live">Live on Kmong</span><span lang="ko">커플·가족·반려동물 사진 → 선 그림 · PNG 2장</span><span>#952715</span></div>
+              <a class="book-buy" href="https://kmong.com/gig/952715?utm_source=hub&amp;utm_medium=organic&amp;utm_campaign=kmong_approved4" target="_blank" rel="noopener">View on Kmong <span aria-hidden="true">→</span></a>
+            </li>
+            <li>
+              <div class="book-row">
+                <p class="book-title ko" lang="ko"><a class="book-link" href="https://kmong.com/gig/953759?utm_source=hub&amp;utm_medium=organic&amp;utm_campaign=kmong_approved6" target="_blank" rel="noopener">(굿노트) 2027 귀여운 캐릭터 플래너+스티커 20종</a></p>
+                <span class="book-price">12,000원~</span>
+              </div>
+              <div class="book-meta"><span class="fmt live">Live on Kmong</span><span lang="ko">A4 PDF 62쪽 · 누끼 스티커 20종</span><span>#953759</span></div>
+              <a class="book-buy" href="https://kmong.com/gig/953759?utm_source=hub&amp;utm_medium=organic&amp;utm_campaign=kmong_approved6" target="_blank" rel="noopener">View on Kmong <span aria-hidden="true">→</span></a>
+            </li>
+            <li>
+              <div class="book-row">
+                <p class="book-title ko" lang="ko"><a class="book-link" href="https://kmong.com/gig/955996?utm_source=hub&amp;utm_medium=organic&amp;utm_campaign=kmong_approved6" target="_blank" rel="noopener">(팀장) 복붙 AI 보고서+이메일+기획안 템플릿 50선</a></p>
+                <span class="book-price">15,000원~</span>
+              </div>
+              <div class="book-meta"><span class="fmt live">Live on Kmong</span><span lang="ko">PDF 61쪽 · CSV·MD 부록</span><span>#955996</span></div>
+              <a class="book-buy" href="https://kmong.com/gig/955996?utm_source=hub&amp;utm_medium=organic&amp;utm_campaign=kmong_approved6" target="_blank" rel="noopener">View on Kmong <span aria-hidden="true">→</span></a>
+            </li>
+          </ul>
+          <p class="book-group">In review · 6</p>
+          <ul class="book-list">
+            <li>
+              <div class="book-row">
+                <p class="book-title ko" lang="ko">2027 세컨드 브레인+AI 주간 운영 OS (노션)</p>
+                <span class="book-price">15,000원</span>
+              </div>
+              <div class="book-meta"><span class="fmt ko">Notion OS</span><span lang="ko">노션 복제 템플릿 · 가이드북 40쪽</span><span>#961628</span></div>
+            </li>
+            <li>
+              <div class="book-row">
+                <p class="book-title ko" lang="ko">(굿노트) 2027 신년 봄 스티커 18종+캘린더플래너</p>
+                <span class="book-price">9,000원</span>
+              </div>
+              <div class="book-meta"><span class="fmt ko">Sticker + planner</span><span lang="ko">PDF 30쪽 · PNG 스티커 18종</span><span>#964711</span></div>
+            </li>
+            <li>
+              <div class="book-row">
+                <p class="book-title ko" lang="ko">2027 AI 업무 자동화 세팅 - 엑셀 구글시트 노션</p>
+                <span class="book-price">99,000원~</span>
+              </div>
+              <div class="book-meta"><span class="fmt ko">AI automation</span><span lang="ko">업무 1개 자동화 · 3일 · 수정 1회</span><span>#979968</span></div>
+            </li>
+            <li>
+              <div class="book-row">
+                <p class="book-title ko" lang="ko">2027 기업 AI 실무교육 1일 워크숍 키트</p>
+                <span class="book-price">39,000원~</span>
+              </div>
+              <div class="book-meta"><span class="fmt ko">Workshop kit</span><span lang="ko">강사 가이드 20쪽 · CSV 2종 · 설문</span><span>#980048</span></div>
+            </li>
+            <li>
+              <div class="book-row">
+                <p class="book-title ko" lang="ko">혼자 일하지 마세요 - AI델꼬 AI 팀 실전 가이드</p>
+                <span class="book-price">10,000원~</span>
+              </div>
+              <div class="book-meta"><span class="fmt ko">AI team book</span><span lang="ko">PDF 32쪽 · 프롬프트 10종</span><span>#982989</span></div>
+            </li>
+            <li>
+              <div class="book-row">
+                <p class="book-title ko" lang="ko">내 AI 직원은 맥미니에 산다 - 클로드 자동 비서</p>
+                <span class="book-price">19,000원~</span>
+              </div>
+              <div class="book-meta"><span class="fmt ko">AI server book</span><span lang="ko">PDF 94쪽 · 3단 패키지</span><span>#989499</span></div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Etsy -->
+        <div class="book-col">
+          <div class="book-col-head">
+            <h3>Etsy <span lang="ko" style="font-family: var(--sans); font-size: 15px; color: var(--muted); font-weight: 500;">NaengsuStudio</span></h3>
+            <span class="status live">Live · 7</span>
+          </div>
+          <p class="book-sub">English digital printables · 7 live — <a class="book-link" href="https://naengsustudio.etsy.com/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">naengsustudio.etsy.com</a></p>
+          <ul class="etsy-grid">
+            <li class="etsy-item">
+              <a class="etsy-thumb" href="https://naengsustudio.etsy.com/listing/4645923815/2027-minimalist-daily-and-weekly-planner?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">
+                <img src="assets/etsy-cover-minimalist.jpg" alt="2027 Minimalist Daily and Weekly Planner — cover, January 2027 calendar and year-at-a-glance pages" width="600" height="600" loading="lazy">
+              </a>
+              <div class="etsy-info">
+                <p class="book-title"><a class="book-link" href="https://naengsustudio.etsy.com/listing/4645923815/2027-minimalist-daily-and-weekly-planner?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">2027 Minimalist Daily and Weekly Planner</a></p>
+                <div class="etsy-meta"><span class="book-price">$8.90</span><span class="fmt live">Live on Etsy</span></div>
+                <p class="etsy-desc">Printable PDF · 30 pages · A4 · month, week &amp; day layouts, habit tracker</p>
+                <a class="book-buy" href="https://naengsustudio.etsy.com/listing/4645923815/2027-minimalist-daily-and-weekly-planner?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">View on Etsy <span aria-hidden="true">→</span></a>
+              </div>
+            </li>
+            <li class="etsy-item">
+              <a class="etsy-thumb" href="https://naengsustudio.etsy.com/listing/4645931278/2027-simple-kawaii-digital-planner-10?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">
+                <img src="assets/etsy-cover-kawaii.jpg" alt="2027 Simple Kawaii Digital Planner &amp; 10 PNG Stickers — pastel cover with a bear, bunny and chick, plus a January 2027 calendar" width="600" height="600" loading="lazy">
+              </a>
+              <div class="etsy-info">
+                <p class="book-title"><a class="book-link" href="https://naengsustudio.etsy.com/listing/4645931278/2027-simple-kawaii-digital-planner-10?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">2027 Simple Kawaii Digital Planner &amp; 10 PNG Stickers</a></p>
+                <div class="etsy-meta"><span class="book-price">$8.90</span><span class="fmt live">Live on Etsy</span></div>
+                <p class="etsy-desc">Printable PDF + 10 PNG stickers · 30 pages · A4 · GoodNotes or print</p>
+                <a class="book-buy" href="https://naengsustudio.etsy.com/listing/4645931278/2027-simple-kawaii-digital-planner-10?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">View on Etsy <span aria-hidden="true">→</span></a>
+              </div>
+            </li>
+            <li class="etsy-item">
+              <a class="etsy-thumb" href="https://naengsustudio.etsy.com/listing/4645942689/pink-coquette-glam-kawaii-2027-digital?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">
+                <img src="assets/etsy-cover-glam.jpg" alt="Pink Coquette Glam Kawaii 2027 Digital Planner &amp; 10 PNG Stickers — blush pink cover with a bow, kitty and bunny, plus a January 2027 calendar" width="600" height="600" loading="lazy">
+              </a>
+              <div class="etsy-info">
+                <p class="book-title"><a class="book-link" href="https://naengsustudio.etsy.com/listing/4645942689/pink-coquette-glam-kawaii-2027-digital?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Pink Coquette Glam Kawaii 2027 Digital Planner &amp; 10 PNG Stickers</a></p>
+                <div class="etsy-meta"><span class="book-price">$10.90</span><span class="fmt live">Live on Etsy</span></div>
+                <p class="etsy-desc">Printable PDF + 10 PNG stickers · 30 pages · A4 · bow, kitty, weekly &amp; daily</p>
+                <a class="book-buy" href="https://naengsustudio.etsy.com/listing/4645942689/pink-coquette-glam-kawaii-2027-digital?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">View on Etsy <span aria-hidden="true">→</span></a>
+              </div>
+            </li>
+            <li class="etsy-item">
+              <a class="etsy-thumb" href="https://naengsustudio.etsy.com/listing/4645945361/2027-new-year-and-spring-goodnotes?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">
+                <img src="assets/etsy-cover-season.jpg" alt="2027 New Year and Spring GoodNotes Planner + 18 PNG Stickers — deep green and gold cover with sakura blossoms and a January 2027 calendar" width="600" height="600" loading="lazy">
+              </a>
+              <div class="etsy-info">
+                <p class="book-title"><a class="book-link" href="https://naengsustudio.etsy.com/listing/4645945361/2027-new-year-and-spring-goodnotes?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">2027 New Year and Spring GoodNotes Planner + 18 PNG Stickers</a></p>
+                <div class="etsy-meta"><span class="book-price">$8.90</span><span class="fmt live">Live on Etsy</span></div>
+                <p class="etsy-desc">Printable PDF + 18 PNG stickers · 30 pages · A4 · Sakura, Seollal, Valentine</p>
+                <a class="book-buy" href="https://naengsustudio.etsy.com/listing/4645945361/2027-new-year-and-spring-goodnotes?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">View on Etsy <span aria-hidden="true">→</span></a>
+              </div>
+            </li>
+            <li class="etsy-item">
+              <a class="etsy-thumb" href="https://naengsustudio.etsy.com/listing/4646134358/4k-wallpaper-presentation-backdrop-pack?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">
+                <img src="assets/etsy-cover-wallpaper.jpg" alt="4K Wallpaper &amp; Presentation Backdrop Pack — six abstract 4K backgrounds (Tech, Office, Eco, Textures, Business) on a dark navy cover" width="600" height="600" loading="lazy">
+              </a>
+              <div class="etsy-info">
+                <p class="book-title"><a class="book-link" href="https://naengsustudio.etsy.com/listing/4646134358/4k-wallpaper-presentation-backdrop-pack?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">4K Wallpaper &amp; Presentation Backdrop Pack</a></p>
+                <div class="etsy-meta"><span class="book-price">$9.90</span><span class="fmt live">Live on Etsy</span></div>
+                <p class="etsy-desc">50 digital backgrounds · 4K · 5 themes · slides, Notion covers, desktop, Zoom</p>
+                <a class="book-buy" href="https://naengsustudio.etsy.com/listing/4646134358/4k-wallpaper-presentation-backdrop-pack?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">View on Etsy <span aria-hidden="true">→</span></a>
+              </div>
+            </li>
+            <li class="etsy-item">
+              <a class="etsy-thumb" href="https://naengsustudio.etsy.com/listing/4646145510/2027-new-year-spring-digital-stickers-18?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">
+                <img src="assets/etsy-cover-stickers.jpg" alt="2027 New Year &amp; Spring Digital Stickers — 18 transparent PNG stickers including a 2027 desk calendar, lucky pouch, sakura branch, tulips, love letter and ribbon bow" width="600" height="600" loading="lazy">
+              </a>
+              <div class="etsy-info">
+                <p class="book-title"><a class="book-link" href="https://naengsustudio.etsy.com/listing/4646145510/2027-new-year-spring-digital-stickers-18?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">2027 New Year &amp; Spring Digital Stickers (18 PNG)</a></p>
+                <div class="etsy-meta"><span class="book-price">$4.90</span><span class="fmt live">Live on Etsy</span></div>
+                <p class="etsy-desc">18 transparent PNG stickers · New Year, Sakura, Valentine · GoodNotes or print</p>
+                <a class="book-buy" href="https://naengsustudio.etsy.com/listing/4646145510/2027-new-year-spring-digital-stickers-18?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">View on Etsy <span aria-hidden="true">→</span></a>
+              </div>
+            </li>
+            <li class="etsy-item">
+              <a class="etsy-thumb" href="https://naengsustudio.etsy.com/listing/4646254691?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">
+                <img src="assets/etsy-cover-budget-audit.jpg" alt="2027 Monthly Budget &amp; Subscription Audit System — linen cover with a 14-page A4 printable PDF cover, the annual dashboard and the subscription audit page" width="600" height="600" loading="lazy">
+              </a>
+              <div class="etsy-info">
+                <p class="book-title"><a class="book-link" href="https://naengsustudio.etsy.com/listing/4646254691?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">2027 Monthly Budget &amp; Subscription Audit System</a></p>
+                <div class="etsy-meta"><span class="book-price">$8.90</span><span class="fmt live">Live on Etsy</span></div>
+                <p class="etsy-desc">Printable PDF + 3 CSV templates · 14 pages · A4 · monthly budget, subscription audit &amp; side-hustle log</p>
+                <a class="book-buy" href="https://naengsustudio.etsy.com/listing/4646254691?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">View on Etsy <span aria-hidden="true">→</span></a>
+              </div>
+            </li>
+          </ul>
+          <p class="books-note">Instant digital downloads — 2027 planners for print or an iPad, transparent PNG sticker packs, a 50-image 4K wallpaper &amp; backdrop pack, and a 14-page budget &amp; subscription audit system with 3 CSV templates. Browse the whole shop for the full range.</p>
+          <a class="book-buy" href="https://naengsustudio.etsy.com/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Visit the Etsy shop <span aria-hidden="true">→</span></a>
+        </div>
+
+        <!-- Jakkawa -->
+        <div class="book-col">
+          <div class="book-col-head">
+            <h3>Jakkawa <span lang="ko" style="font-family: var(--sans); font-size: 15px; color: var(--muted); font-weight: 500;">작가와</span></h3>
+            <span class="status live">DISTRIBUTED · 1</span>
+          </div>
+          <p class="book-sub">Korean ebook · <span lang="ko">서점 유통 완료 · 11곳 순차 반영 중</span></p>
+          <ul class="book-list">
+            <li>
+              <div class="book-row">
+                <p class="book-title ko" lang="ko">실무 AI 프롬프트 35선</p>
+                <span class="book-price">15,000원</span>
+              </div>
+              <div class="book-meta"><span class="fmt ko">eBook</span><span class="fmt live">Distributed · 11 bookstores</span><span lang="ko">46쪽 PDF · ISBN 9791143843487</span></div>
+            </li>
+          </ul>
+          <p class="books-note">Distribution is complete — the ebook was sent to 11 Korean bookstores (Kyobo, YES24, Aladin, Millie’s Library, RIDI and more) and each store lists it over the next 1–3 days. A direct store link will be added here as soon as it appears.</p>
+        </div>
+      </div>
+
+      <p class="books-note"><strong>Live on Amazon</strong>, <strong>Live on Kmong</strong> and <strong>Live on Etsy</strong> links go straight to the store page. <strong>Publishing</strong> means the title passed review and is being pushed to the store. <strong>Distributed</strong> means the title has been sent to the bookstores and its listing goes live store by store over the next few days. <strong>In review</strong> means the store is still checking the listing — anything approved will be linked here, and final prices may change from the submitted list price at that point. Kmong prices are starting prices; Kmong adds a 4.5% fee (VAT included) at checkout.</p>
+    </div>
+  </section>
 </main>
 
-<footer class="site-foot wrap">
-  <p><strong>Privacy:</strong> everything you type stays in this browser. Your subscription list is saved only to this device's localStorage and is never sent to a server.</p>
-  <p>Drafted and edited with the help of an AI assistant (Pickle), directed and reviewed by the publisher.</p>
-  <p class="noprint">© 2026 Naengsu Studio · Free browser tools — no sign-up, no ads. <a href="https://aniag8043-debug.github.io/">Hub</a></p>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="Naengsu Studio — back to top">
+          <svg class="brand-mark" viewBox="0 0 64 64" role="img" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#1c1a17"/>
+            <path d="M16 38c5.5-6 11-6 16 0s10.5 6 16 0" fill="none" stroke="#e9e2d3" stroke-width="4" stroke-linecap="round"/>
+            <path d="M16 27c5.5-6 11-6 16 0s10.5 6 16 0" fill="none" stroke="#8fa585" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-name">Naengsu Studio</span>
+          <span class="brand-ko" lang="ko">냉수 스튜디오</span>
+        </a>
+        <p>Calm 2027 systems &amp; practical AI workflows — made in South Korea. One hub for every free template, paid guide, book and channel.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#free">Free starters</a>
+        <a href="#products">Digital products</a>
+        <a href="#books">Books &amp; stores</a>
+        <a href="https://aniag7.gumroad.com/?code=LAUNCH50&amp;utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Gumroad store</a>
+        <a href="https://github.com/aniag8043-debug/2027-ai-prompt-os-starter?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://naengsustudio.substack.com/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Substack</a>
+        <a href="https://www.youtube.com/@naengsu-ai" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.pinterest.com/aniag8043/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Pinterest</a>
+        <a href="https://velog.io/@naengsustudio?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Velog</a>
+        <a href="https://naengsustudio.etsy.com/?utm_source=hub&amp;utm_medium=organic" target="_blank" rel="noopener">Etsy Shop</a>
+      </nav>
+    </div>
+
+    <div class="ai-note">
+      <strong>AI disclosure.</strong> Naengsu Studio products, templates, articles and this page were drafted and edited with the help of an AI assistant (Pickle AI assistant), and directed and reviewed by the publisher. AI-generated text, design and images are disclosed on each product page and in each store listing.
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Naengsu Studio · <span lang="ko">냉수 스튜디오</span> · <code>aniag8043-debug.github.io</code></span>
+      <span>Made with care — and a little AI.</span>
+    </div>
+  </div>
 </footer>
-
-<script>
-(function () {
-  'use strict';
-
-  var RATE = 1400;
-  var KEY = 'naengsu-sub-leak-2027-v1';
-  var THEME_KEY = 'naengsu-sub-leak-2027-theme';
-  var VERDICTS = ['KEEP', 'DOWNGRADE', 'CUT'];
-
-  var PRESETS = [
-    { id: 'netflix', name: 'Netflix', usd: 17.99, cycle: 'monthly' },
-    { id: 'spotify', name: 'Spotify', usd: 11.99, cycle: 'monthly' },
-    { id: 'youtube', name: 'YouTube Premium', usd: 13.99, cycle: 'monthly' },
-    { id: 'disney', name: 'Disney+', usd: 13.99, cycle: 'monthly' },
-    { id: 'chatgpt', name: 'ChatGPT Plus', usd: 20, cycle: 'monthly' },
-    { id: 'claude', name: 'Claude Pro', usd: 20, cycle: 'monthly' },
-    { id: 'notion', name: 'Notion Plus', usd: 10, cycle: 'monthly' },
-    { id: 'canva', name: 'Canva Pro', usd: 15, cycle: 'monthly' },
-    { id: 'adobe', name: 'Adobe Creative Cloud', usd: 22.99, cycle: 'monthly' },
-    { id: 'm365', name: 'Microsoft 365', usd: 9.99, cycle: 'monthly' },
-    { id: 'icloud', name: 'iCloud+ 200GB', usd: 2.99, cycle: 'monthly' },
-    { id: 'prime', name: 'Amazon Prime', usd: 14.99, cycle: 'monthly' },
-    { id: 'figma', name: 'Figma Professional', usd: 15, cycle: 'monthly' },
-    { id: 'gym', name: 'Gym membership', usd: 49, cycle: 'monthly' }
-  ];
-
-  var state = { currency: 'USD', items: [] };
-  var seq = 0;
-
-  var $ = function (id) { return document.getElementById(id); };
-  var listEl = $('listEl');
-  var emptyEl = $('emptyEl');
-  var countEl = $('countEl');
-  var chipsEl = $('chipsEl');
-  var curToggle = $('curToggle');
-  var addForm = $('addForm');
-  var addName = $('addName');
-  var addPrice = $('addPrice');
-  var addCycle = $('addCycle');
-  var addSym = $('addSym');
-  var clearBtn = $('clearBtn');
-  var exampleBtn = $('exampleBtn');
-  var themeBtn = $('themeBtn');
-  var copyBtn = $('copyBtn');
-  var copyNote = $('copyNote');
-  var kMonthly = $('kMonthly');
-  var kAnnual = $('kAnnual');
-  var kLeak = $('kLeak');
-  var kSave = $('kSave');
-  var kSaveSub = $('kSaveSub');
-  var kAfter = $('kAfter');
-  var meterFill = $('meterFill');
-  var meterNote = $('meterNote');
-  var breakdownEl = $('breakdownEl');
-
-  function newId() {
-    seq += 1;
-    return 's' + Date.now().toString(36) + seq.toString(36);
-  }
-
-  function esc(s) {
-    return String(s).replace(/[&<>"']/g, function (c) {
-      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
-    });
-  }
-
-  function demoItems() {
-    return [
-      { id: newId(), name: 'Netflix', amount: 17.99, cycle: 'monthly', verdict: 'KEEP', on: true, down: null, downAuto: true, preset: 'netflix' },
-      { id: newId(), name: 'Spotify', amount: 11.99, cycle: 'monthly', verdict: 'KEEP', on: true, down: null, downAuto: true, preset: 'spotify' },
-      { id: newId(), name: 'ChatGPT Plus', amount: 20, cycle: 'monthly', verdict: 'DOWNGRADE', on: true, down: 10, downAuto: false, preset: 'chatgpt' },
-      { id: newId(), name: 'Adobe Creative Cloud', amount: 22.99, cycle: 'monthly', verdict: 'CUT', on: true, down: null, downAuto: true, preset: 'adobe' },
-      { id: newId(), name: 'iCloud+ 200GB', amount: 2.99, cycle: 'monthly', verdict: 'KEEP', on: true, down: null, downAuto: true, preset: 'icloud' },
-      { id: newId(), name: 'Gym membership', amount: 49, cycle: 'monthly', verdict: 'CUT', on: true, down: null, downAuto: true, preset: 'gym' }
-    ];
-  }
-
-  function matchPresetByName(name) {
-    var q = String(name || '').trim().toLowerCase();
-    if (!q) return null;
-    for (var i = 0; i < PRESETS.length; i += 1) {
-      if (PRESETS[i].name.toLowerCase() === q) return PRESETS[i];
-    }
-    return null;
-  }
-
-  function itemById(id) {
-    for (var i = 0; i < state.items.length; i += 1) {
-      if (state.items[i].id === id) return state.items[i];
-    }
-    return null;
-  }
-
-  /* ---------- formatting ---------- */
-  function sym() { return state.currency === 'KRW' ? '₩' : '$'; }
-
-  function money(usd) {
-    var v = Number(usd);
-    if (!isFinite(v)) v = 0;
-    if (state.currency === 'KRW') {
-      return '₩' + Math.round(v * RATE).toLocaleString('en-US');
-    }
-    var u = Math.round(v * 100) / 100;
-    return '$' + u.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  }
-
-  function inputVal(usd) {
-    var v = Number(usd);
-    if (!isFinite(v)) v = 0;
-    if (state.currency === 'KRW') return String(Math.round(v * RATE));
-    return String(Math.round(v * 100) / 100);
-  }
-
-  function toUsd(raw) {
-    return state.currency === 'KRW' ? raw / RATE : raw;
-  }
-
-  /* ---------- math ---------- */
-  function monthlyOf(it) {
-    if (!it.on) return 0;
-    var m = it.cycle === 'yearly' ? it.amount / 12 : it.amount;
-    return (isFinite(m) && m > 0) ? m : 0;
-  }
-
-  function annualOf(it) { return monthlyOf(it) * 12; }
-
-  function downMonthly(it) {
-    var d = it.downAuto ? it.amount * 0.5 : it.down;
-    if (!isFinite(d) || d < 0) d = 0;
-    return it.cycle === 'yearly' ? d / 12 : d;
-  }
-
-  function savingsOf(it) {
-    if (!it.on) return 0;
-    if (it.verdict === 'CUT') return annualOf(it);
-    if (it.verdict === 'DOWNGRADE') return Math.max(0, (monthlyOf(it) - downMonthly(it)) * 12);
-    return 0;
-  }
-
-  function computeTotals() {
-    var monthly = 0;
-    var saveAnnual = 0;
-    var counts = { KEEP: 0, DOWNGRADE: 0, CUT: 0 };
-    var off = 0;
-    state.items.forEach(function (it) {
-      if (!it.on) { off += 1; return; }
-      monthly += monthlyOf(it);
-      counts[it.verdict] += 1;
-      saveAnnual += savingsOf(it);
-    });
-    var annual = monthly * 12;
-    return {
-      monthly: monthly,
-      annual: annual,
-      leak: annual * 3,
-      saveAnnual: saveAnnual,
-      save3: saveAnnual * 3,
-      afterMonthly: Math.max(0, monthly - saveAnnual / 12),
-      counts: counts,
-      off: off
-    };
-  }
-
-  /* ---------- storage ---------- */
-  function save() {
-    try {
-      var out = {
-        v: 1,
-        currency: state.currency,
-        items: state.items.map(function (it) {
-          return {
-            name: it.name,
-            amount: it.amount,
-            cycle: it.cycle,
-            verdict: it.verdict,
-            on: it.on,
-            down: it.downAuto ? null : it.down,
-            preset: it.preset || null
-          };
-        })
-      };
-      localStorage.setItem(KEY, JSON.stringify(out));
-    } catch (e) {}
-  }
-
-  function load() {
-    try {
-      var raw = localStorage.getItem(KEY);
-      if (!raw) return false;
-      var d = JSON.parse(raw);
-      if (!d || !Array.isArray(d.items)) return false;
-      state.currency = d.currency === 'KRW' ? 'KRW' : 'USD';
-      state.items = d.items.map(function (it) {
-        var amount = Number(it.amount);
-        if (!isFinite(amount) || amount < 0) amount = 0;
-        var verdict = VERDICTS.indexOf(it.verdict) >= 0 ? it.verdict : 'KEEP';
-        var isAuto = (it.down === null || typeof it.down === 'undefined');
-        var down = isAuto ? amount * 0.5 : Number(it.down);
-        if (!isFinite(down) || down < 0) { down = amount * 0.5; isAuto = true; }
-        var preset = null;
-        for (var i = 0; i < PRESETS.length; i += 1) {
-          if (PRESETS[i].id === it.preset && PRESETS[i].name === it.name) preset = it.preset;
-        }
-        return {
-          id: newId(),
-          name: String(it.name || 'Subscription').slice(0, 48),
-          amount: amount,
-          cycle: it.cycle === 'yearly' ? 'yearly' : 'monthly',
-          verdict: verdict,
-          on: it.on !== false,
-          down: down,
-          downAuto: isAuto,
-          preset: preset
-        };
-      });
-      return true;
-    } catch (e) {
-      return false;
-    }
-  }
-
-  /* ---------- render ---------- */
-  function buildChips() {
-    chipsEl.innerHTML = PRESETS.map(function (p) {
-      return '<button type="button" class="chip" data-preset="' + p.id + '">' + esc(p.name) + '</button>';
-    }).join('');
-  }
-
-  function rowHTML(it) {
-    var downVal = it.downAuto ? it.amount * 0.5 : it.down;
-    var step = state.currency === 'KRW' ? '100' : '0.01';
-    var v = it.verdict;
-    var verdictBtns = VERDICTS.map(function (d) {
-      return '<button type="button" data-act="verdict" data-verdict="' + d + '" aria-pressed="' + (v === d ? 'true' : 'false') + '">' + d + '</button>';
-    }).join('');
-    return '<article class="sub-row' + (it.on ? '' : ' is-off') + '" data-id="' + it.id + '">' +
-      '<div class="sub-main">' +
-        '<label class="tick"><input type="checkbox" data-field="on"' + (it.on ? ' checked' : '') + ' aria-label="Include ' + esc(it.name) + ' in my totals"><span class="tick-box" aria-hidden="true"></span></label>' +
-        '<input class="sub-name" type="text" data-field="name" maxlength="48" value="' + esc(it.name) + '" aria-label="Subscription name">' +
-        '<div class="sub-money">' +
-          '<span class="amt"><span class="cur-sym">' + sym() + '</span><input type="number" inputmode="decimal" min="0" step="' + step + '" data-field="amount" value="' + inputVal(it.amount) + '" aria-label="Price for ' + esc(it.name) + '"></span>' +
-          '<select data-field="cycle" aria-label="Billing cycle for ' + esc(it.name) + '">' +
-            '<option value="monthly"' + (it.cycle === 'monthly' ? ' selected' : '') + '>/mo</option>' +
-            '<option value="yearly"' + (it.cycle === 'yearly' ? ' selected' : '') + '>/yr</option>' +
-          '</select>' +
-        '</div>' +
-        '<button type="button" class="icon-btn" data-act="remove" aria-label="Remove ' + esc(it.name) + '" title="Remove">×</button>' +
-      '</div>' +
-      '<div class="sub-foot">' +
-        '<div class="verdict" role="group" aria-label="Verdict for ' + esc(it.name) + '">' + verdictBtns + '</div>' +
-        '<span class="row-save" data-role="row-save"></span>' +
-        '<div class="down-row"' + (v === 'DOWNGRADE' ? '' : ' hidden') + '>' +
-          '<label>Downgraded price</label>' +
-          '<span class="amt"><span class="cur-sym">' + sym() + '</span><input type="number" inputmode="decimal" min="0" step="' + step + '" data-field="down" value="' + inputVal(downVal) + '" aria-label="Downgraded price for ' + esc(it.name) + '"></span>' +
-          '<span class="per" data-role="down-per">' + (it.cycle === 'yearly' ? '/yr' : '/mo') + '</span>' +
-          '<span class="hint">defaults to 50% — edit to match the cheaper plan</span>' +
-        '</div>' +
-      '</div>' +
-    '</article>';
-  }
-
-  function recompute() {
-    var t = computeTotals();
-
-    kMonthly.textContent = money(t.monthly);
-    kAnnual.textContent = money(t.annual);
-    kLeak.textContent = money(t.leak);
-    kSave.innerHTML = money(t.saveAnnual) + '<span class="unit">/yr</span>';
-    kSaveSub.textContent = '= ' + money(t.save3) + ' over 3 years';
-    kAfter.textContent = money(t.afterMonthly);
-    breakdownEl.textContent = t.counts.CUT + ' CUT · ' + t.counts.DOWNGRADE + ' DOWNGRADE · ' + t.counts.KEEP + ' KEEP' +
-      (t.off ? ' · ' + t.off + ' excluded' : '');
-
-    var pct = t.annual > 0 ? Math.min(100, Math.round((t.saveAnnual / t.annual) * 100)) : 0;
-    meterFill.style.width = pct + '%';
-    meterNote.textContent = t.annual > 0
-      ? 'Your plan saves ' + pct + '% of this year\'s subscription spend.'
-      : 'Add a subscription to see your leak.';
-
-    countEl.textContent = state.items.length ? state.items.length + (state.items.length === 1 ? ' item' : ' items') : '';
-
-    Array.prototype.forEach.call(listEl.querySelectorAll('.sub-row'), function (row) {
-      var it = itemById(row.getAttribute('data-id'));
-      if (!it) return;
-      var label = row.querySelector('[data-role="row-save"]');
-      if (label) {
-        if (!it.on) {
-          label.textContent = 'Excluded from totals';
-          label.className = 'row-save zero';
-        } else if (it.verdict === 'KEEP') {
-          label.textContent = 'Keeping';
-          label.className = 'row-save zero';
-        } else {
-          label.textContent = 'Saves ' + money(savingsOf(it)) + '/yr';
-          label.className = 'row-save';
-        }
-      }
-      var per = row.querySelector('[data-role="down-per"]');
-      if (per) per.textContent = it.cycle === 'yearly' ? '/yr' : '/mo';
-    });
-
-    Array.prototype.forEach.call(chipsEl.querySelectorAll('.chip'), function (chip) {
-      var pid = chip.getAttribute('data-preset');
-      var exists = state.items.some(function (it) { return it.preset === pid; });
-      chip.classList.toggle('in-list', exists);
-    });
-
-    save();
-  }
-
-  function renderList() {
-    listEl.innerHTML = state.items.map(rowHTML).join('');
-    emptyEl.hidden = state.items.length > 0;
-    recompute();
-  }
-
-  function applyCurrencyUI() {
-    Array.prototype.forEach.call(curToggle.querySelectorAll('button'), function (b) {
-      b.setAttribute('aria-pressed', b.getAttribute('data-cur') === state.currency ? 'true' : 'false');
-    });
-    addSym.textContent = sym();
-    addPrice.setAttribute('step', state.currency === 'KRW' ? '100' : '0.01');
-    addPrice.setAttribute('placeholder', state.currency === 'KRW' ? '0' : '0.00');
-  }
-
-  /* ---------- summary text ---------- */
-  function buildSummary() {
-    var t = computeTotals();
-    var lines = [];
-    lines.push('My 2027 Subscription Leak Report');
-    lines.push('Monthly spend: ' + money(t.monthly));
-    lines.push('Annual spend: ' + money(t.annual) + ' (×12)');
-    lines.push('3-year leak if nothing changes: ' + money(t.leak));
-    lines.push('You save: ' + money(t.saveAnnual) + '/yr · ' + money(t.save3) + ' over 3 years');
-    lines.push('After this plan: ' + money(t.afterMonthly) + '/month');
-    lines.push('');
-
-    var order = { CUT: 0, DOWNGRADE: 1, KEEP: 2 };
-    var sorted = state.items.filter(function (it) { return it.on; }).slice().sort(function (a, b) {
-      return order[a.verdict] - order[b.verdict];
-    });
-    sorted.forEach(function (it) {
-      var per = it.cycle === 'yearly' ? '/yr' : '/mo';
-      var price = money(it.amount) + per;
-      if (it.verdict === 'CUT') {
-        lines.push('CUT — ' + it.name + ' · ' + price + ' → saves ' + money(annualOf(it)) + '/yr');
-      } else if (it.verdict === 'DOWNGRADE') {
-        var d = it.downAuto ? it.amount * 0.5 : it.down;
-        lines.push('DOWNGRADE — ' + it.name + ' · ' + price + ' → ' + money(d) + per + ' · saves ' + money(savingsOf(it)) + '/yr');
-      } else {
-        lines.push('KEEP — ' + it.name + ' · ' + price);
-      }
-    });
-    if (sorted.length === 0) lines.push('(no subscriptions included yet)');
-    lines.push('');
-    lines.push('Calculated with the free 2027 Subscription Leak & Cancel Calculator:');
-    lines.push('https://aniag8043-debug.github.io/subscription-audit/');
-    return lines.join('\n');
-  }
-
-  function showCopied(ok) {
-    copyNote.textContent = ok ? 'Copied to clipboard ✓' : 'Could not copy automatically — please select and copy manually.';
-    if (ok) {
-      copyBtn.classList.add('copied');
-      copyBtn.textContent = 'Copied ✓';
-    }
-    window.setTimeout(function () {
-      copyBtn.classList.remove('copied');
-      copyBtn.textContent = 'Copy my summary';
-      copyNote.textContent = '';
-    }, 1900);
-  }
-
-  function copySummary() {
-    var text = buildSummary();
-    function fallback() {
-      try {
-        var ta = document.createElement('textarea');
-        ta.value = text;
-        ta.setAttribute('readonly', '');
-        ta.style.position = 'fixed';
-        ta.style.top = '-1000px';
-        ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.select();
-        var ok = document.execCommand('copy');
-        document.body.removeChild(ta);
-        showCopied(!!ok);
-      } catch (e) {
-        showCopied(false);
-      }
-    }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function () { showCopied(true); }, fallback);
-    } else {
-      fallback();
-    }
-  }
-
-  /* ---------- events ---------- */
-  listEl.addEventListener('input', function (e) {
-    var t = e.target;
-    var field = t.getAttribute && t.getAttribute('data-field');
-    if (!field) return;
-    var row = t.closest('.sub-row');
-    if (!row) return;
-    var it = itemById(row.getAttribute('data-id'));
-    if (!it) return;
-
-    if (field === 'on') {
-      it.on = !!t.checked;
-      row.classList.toggle('is-off', !it.on);
-    } else if (field === 'name') {
-      it.name = String(t.value || '').slice(0, 48);
-      var m = matchPresetByName(it.name);
-      it.preset = m ? m.id : null;
-    } else if (field === 'amount') {
-      var raw = parseFloat(t.value);
-      if (!isFinite(raw) || raw < 0) raw = 0;
-      it.amount = toUsd(raw);
-      if (it.downAuto) {
-        var di = row.querySelector('[data-field="down"]');
-        if (di) di.value = inputVal(it.amount * 0.5);
-      }
-    } else if (field === 'down') {
-      var raw2 = parseFloat(t.value);
-      if (!isFinite(raw2) || raw2 < 0) raw2 = 0;
-      it.down = toUsd(raw2);
-      it.downAuto = false;
-    } else {
-      return;
-    }
-    recompute();
-  });
-
-  listEl.addEventListener('change', function (e) {
-    var t = e.target;
-    var field = t.getAttribute && t.getAttribute('data-field');
-    if (!field) return;
-    var row = t.closest('.sub-row');
-    if (!row) return;
-    var it = itemById(row.getAttribute('data-id'));
-    if (!it) return;
-
-    if (field === 'cycle') {
-      it.cycle = t.value === 'yearly' ? 'yearly' : 'monthly';
-      recompute();
-    } else if (field === 'on') {
-      it.on = !!t.checked;
-      row.classList.toggle('is-off', !it.on);
-      recompute();
-    } else if (field === 'amount') {
-      t.value = inputVal(it.amount);
-    } else if (field === 'down') {
-      t.value = inputVal(it.downAuto ? it.amount * 0.5 : it.down);
-    }
-  });
-
-  listEl.addEventListener('click', function (e) {
-    var btn = e.target.closest('[data-act]');
-    if (!btn) return;
-    var row = btn.closest('.sub-row');
-    if (!row) return;
-    var it = itemById(row.getAttribute('data-id'));
-    if (!it) return;
-    var act = btn.getAttribute('data-act');
-
-    if (act === 'remove') {
-      state.items = state.items.filter(function (x) { return x.id !== it.id; });
-      renderList();
-    } else if (act === 'verdict') {
-      var v = btn.getAttribute('data-verdict');
-      if (VERDICTS.indexOf(v) >= 0) {
-        it.verdict = v;
-        if (v === 'DOWNGRADE' && it.downAuto) it.down = it.amount * 0.5;
-        renderList();
-      }
-    }
-  });
-
-  chipsEl.addEventListener('click', function (e) {
-    var chip = e.target.closest('.chip');
-    if (!chip) return;
-    var pid = chip.getAttribute('data-preset');
-    var p = null;
-    for (var i = 0; i < PRESETS.length; i += 1) {
-      if (PRESETS[i].id === pid) p = PRESETS[i];
-    }
-    if (!p) return;
-
-    var existing = null;
-    for (var j = 0; j < state.items.length; j += 1) {
-      if (state.items[j].preset === pid) existing = state.items[j];
-    }
-    if (existing) {
-      if (!existing.on) {
-        existing.on = true;
-        renderList();
-      }
-      var rowEl = listEl.querySelector('.sub-row[data-id="' + existing.id + '"]');
-      if (rowEl) {
-        rowEl.classList.add('flash');
-        if (rowEl.scrollIntoView) rowEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        window.setTimeout(function () { rowEl.classList.remove('flash'); }, 1200);
-      }
-      return;
-    }
-
-    var usd = p.usd;
-    if (state.currency === 'KRW') usd = Math.round(p.usd * RATE / 100) * 100 / RATE;
-    state.items.push({
-      id: newId(),
-      name: p.name,
-      amount: usd,
-      cycle: p.cycle,
-      verdict: 'KEEP',
-      on: true,
-      down: null,
-      downAuto: true,
-      preset: p.id
-    });
-    renderList();
-    var added = state.items[state.items.length - 1];
-    var newRow = listEl.querySelector('.sub-row[data-id="' + added.id + '"]');
-    if (newRow) {
-      newRow.classList.add('flash');
-      if (newRow.scrollIntoView) newRow.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      window.setTimeout(function () { newRow.classList.remove('flash'); }, 1200);
-    }
-  });
-
-  addForm.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var name = String(addName.value || '').trim();
-    if (!name) name = 'New subscription';
-    var raw = parseFloat(addPrice.value);
-    if (!isFinite(raw) || raw <= 0) {
-      addPrice.classList.add('warn');
-      addPrice.focus();
-      window.setTimeout(function () { addPrice.classList.remove('warn'); }, 1000);
-      return;
-    }
-    var match = matchPresetByName(name);
-    state.items.push({
-      id: newId(),
-      name: name.slice(0, 48),
-      amount: toUsd(raw),
-      cycle: addCycle.value === 'yearly' ? 'yearly' : 'monthly',
-      verdict: 'KEEP',
-      on: true,
-      down: null,
-      downAuto: true,
-      preset: match ? match.id : null
-    });
-    addName.value = '';
-    addPrice.value = '';
-    renderList();
-    var newRow = listEl.lastElementChild;
-    if (newRow) {
-      newRow.classList.add('flash');
-      if (newRow.scrollIntoView) newRow.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      window.setTimeout(function () { newRow.classList.remove('flash'); }, 1200);
-    }
-  });
-
-  clearBtn.addEventListener('click', function () {
-    state.items = [];
-    renderList();
-  });
-
-  exampleBtn.addEventListener('click', function () {
-    state.items = demoItems();
-    renderList();
-  });
-
-  curToggle.addEventListener('click', function (e) {
-    var b = e.target.closest('button[data-cur]');
-    if (!b) return;
-    var cur = b.getAttribute('data-cur');
-    if (cur !== 'USD' && cur !== 'KRW') return;
-    if (cur === state.currency) return;
-    state.currency = cur;
-    applyCurrencyUI();
-    renderList();
-  });
-
-  themeBtn.addEventListener('click', function () {
-    var cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
-    var next = cur === 'dark' ? 'light' : 'dark';
-    document.documentElement.setAttribute('data-theme', next);
-    try { localStorage.setItem(THEME_KEY, next); } catch (err) {}
-    syncThemeButton();
-  });
-
-  function syncThemeButton() {
-    var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-    themeBtn.textContent = isDark ? '☀️ Light' : '🌙 Dark';
-    themeBtn.setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme');
-  }
-
-  copyBtn.addEventListener('click', copySummary);
-
-  /* ---------- init ---------- */
-  buildChips();
-  if (!load()) {
-    state.currency = 'USD';
-    state.items = demoItems();
-  }
-  syncThemeButton();
-  applyCurrencyUI();
-  renderList();
-})();
-</script>
 </body>
 </html>
