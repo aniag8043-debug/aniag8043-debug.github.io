@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>60분 AI 업무 실습 · 1:1 AI 업무방 세팅 문의 — 냉수 스튜디오</title>
+<meta name="description" content="AI를 배우는 데서 끝내지 마세요. 60분 AI 업무 실습에서 반복 업무 1개를 직접 자동화해 가져갑니다. 1:1 AI 업무방·노션 OS 세팅 상담 — 문의 브리프를 복사해 편한 채널로 보내주세요.">
+<meta name="theme-color" content="#f8f5ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15140f" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://aniag8043-debug.github.io/ai-work-kit/">
+<meta name="robots" content="index,follow">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="냉수 스튜디오 — Naengsu Studio">
+<meta property="og:title" content="60분 AI 업무 실습 · 1:1 AI 업무방 세팅 문의 — 냉수 스튜디오">
+<meta property="og:description" content="1:1 AI 업무 실습·업무방 세팅 — 지금 하는 일을 가져오세요. 함께 정리하고, 바로 써먹게 만들어 드립니다.">
+<meta property="og:url" content="https://aniag8043-debug.github.io/ai-work-kit/">
+<meta property="og:image" content="https://aniag8043-debug.github.io/assets/og-image-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="60분 AI 업무 실습 · 1:1 AI 업무방 세팅 문의 — 냉수 스튜디오">
+<meta name="twitter:description" content="AI를 배우는 데서 끝내지 마세요. 60분 뒤, 내 업무에 바로 쓰는 방식이 손에 남습니다.">
+<meta name="twitter:image" content="https://aniag8043-debug.github.io/assets/og-image-1200x630.jpg">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('aiWorkKit.theme.v1');
+    if (t !== 'light' && t !== 'dark') {
+      t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+    }
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { /* localStorage unavailable — CSS media query is the fallback */ }
+})();
+</script>
+<style>
+  @font-face { font-family: "Pretendard"; src: url("fonts/Pretendard-Regular.subset.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Pretendard"; src: url("fonts/Pretendard-Medium.subset.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Pretendard"; src: url("fonts/Pretendard-SemiBold.subset.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Pretendard"; src: url("fonts/Pretendard-Bold.subset.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Nanum Myeongjo"; src: url("fonts/NanumMyeongjo-Bold.subset.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
+
+  :root {
+    color-scheme: light;
+    --bg: #f8f5ee;
+    --bg-deep: #f0ebe0;
+    --card: #fffdf8;
+    --ink: #1d1b18;
+    --ink-soft: #3b372f;
+    --muted: #6d665a;
+    --line: #e4dccd;
+    --line-strong: #d3c8b3;
+    --sage: #4f6248;
+    --sage-deep: #3c4c37;
+    --sage-soft: #e8ede3;
+    --gold: #9a7434;
+    --gold-soft: #f5ecd9;
+    --gold-line: #e6d3ad;
+    --btn-bg: #1c1a17;
+    --btn-ink: #f3ecdd;
+    --btn-bg-hover: #2b3327;
+    --chip-bg: #fffdf8;
+    --field-bg: #fffdf8;
+    --field-border: #cdc2ad;
+    --err: #9b3b32;
+    --err-soft: #fbeae7;
+    --ok: #2f5a36;
+    --ok-soft: #e3f0e2;
+    --shadow: 0 1px 2px rgba(29, 27, 24, .04), 0 14px 34px -22px rgba(29, 27, 24, .35);
+    --radius: 18px;
+    --radius-sm: 12px;
+    --sans: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+    --serif: "Nanum Myeongjo", Georgia, "Apple SD Gothic Neo", serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --wrap: 1080px;
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #15140f;
+    --bg-deep: #1c1a14;
+    --card: #1e1c16;
+    --ink: #f0e9da;
+    --ink-soft: #d6cfc0;
+    --muted: #a69e8d;
+    --line: #2e2a22;
+    --line-strong: #463f33;
+    --sage: #9db592;
+    --sage-deep: #c2d6b6;
+    --sage-soft: #232b1f;
+    --gold: #d8c496;
+    --gold-soft: #2a251c;
+    --gold-line: #5a4a2b;
+    --btn-bg: #e9e2d3;
+    --btn-ink: #17150f;
+    --btn-bg-hover: #f3ecdd;
+    --chip-bg: #201e18;
+    --field-bg: #191712;
+    --field-border: #4a4437;
+    --err: #f0a79b;
+    --err-soft: #33201c;
+    --ok: #a6d3a4;
+    --ok-soft: #1e2b1d;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 18px 40px -24px rgba(0, 0, 0, .9);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --bg: #15140f;
+      --bg-deep: #1c1a14;
+      --card: #1e1c16;
+      --ink: #f0e9da;
+      --ink-soft: #d6cfc0;
+      --muted: #a69e8d;
+      --line: #2e2a22;
+      --line-strong: #463f33;
+      --sage: #9db592;
+      --sage-deep: #c2d6b6;
+      --sage-soft: #232b1f;
+      --gold: #d8c496;
+      --gold-soft: #2a251c;
+      --gold-line: #5a4a2b;
+      --btn-bg: #e9e2d3;
+      --btn-ink: #17150f;
+      --btn-bg-hover: #f3ecdd;
+      --chip-bg: #201e18;
+      --field-bg: #191712;
+      --field-border: #4a4437;
+      --err: #f0a79b;
+      --err-soft: #33201c;
+      --ok: #a6d3a4;
+      --ok-soft: #1e2b1d;
+      --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 18px 40px -24px rgba(0, 0, 0, .9);
+    }
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scroll-padding-top: 84px; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16.5px;
+    line-height: 1.68;
+    letter-spacing: -.01em;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-wrap: break-word;
+  }
+  img, svg { max-width: 100%; display: block; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--sage); outline-offset: 3px; border-radius: 6px; }
+
+  .skip-link {
+    position: absolute; left: -9999px; top: 0; z-index: 100;
+    background: var(--btn-bg); color: var(--btn-ink); padding: 10px 16px; border-radius: 0 0 10px 0;
+  }
+  .skip-link:focus { left: 0; }
+
+  .wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
+
+  /* ---------- Header ---------- */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: var(--bg);
+    background: color-mix(in srgb, var(--bg) 86%, transparent);
+    -webkit-backdrop-filter: saturate(140%) blur(12px);
+    backdrop-filter: saturate(140%) blur(12px);
+    border-bottom: 1px solid var(--line);
+  }
+  .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 62px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); flex: none; }
+  .brand-mark { width: 28px; height: 28px; border-radius: 8px; flex: none; }
+  .brand-name { font-family: var(--serif); font-weight: 700; font-size: 19px; letter-spacing: -.01em; line-height: 1; white-space: nowrap; }
+  .brand-en { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+  .nav { display: flex; align-items: center; gap: 20px; font-size: 14px; font-weight: 500; }
+  .nav a { text-decoration: none; color: var(--ink-soft); padding: 6px 0; border-bottom: 1.5px solid transparent; transition: color .18s ease, border-color .18s ease; white-space: nowrap; }
+  .nav a:hover { color: var(--sage-deep); border-color: var(--sage); }
+  .header-tools { display: flex; align-items: center; gap: 10px; flex: none; }
+  .hub-link {
+    font-size: 13px; font-weight: 600; color: var(--ink-soft); text-decoration: none;
+    border: 1px solid var(--line-strong); border-radius: 999px; padding: 6px 12px; white-space: nowrap;
+    transition: border-color .18s ease, color .18s ease;
+  }
+  .hub-link:hover { border-color: var(--sage); color: var(--sage-deep); }
+  .theme-toggle {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 36px; height: 36px; border-radius: 999px; cursor: pointer;
+    background: var(--chip-bg); border: 1px solid var(--line-strong); color: var(--ink-soft);
+    font-size: 15px; line-height: 1; padding: 0;
+    transition: border-color .18s ease, color .18s ease;
+  }
+  .theme-toggle:hover { border-color: var(--sage); color: var(--sage-deep); }
+  .theme-toggle .icon-sun { display: none; }
+  :root[data-theme="dark"] .theme-toggle .icon-sun { display: inline; }
+  :root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+
+  /* ---------- Hero ---------- */
+  .hero { padding: 68px 0 48px; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 10px; margin: 0 0 18px;
+    font-size: 13.5px; font-weight: 600; letter-spacing: .01em; color: var(--sage-deep);
+  }
+  .eyebrow::before { content: ""; width: 26px; height: 1.5px; background: var(--gold); display: inline-block; flex: none; }
+  h1 {
+    font-family: var(--serif); font-weight: 700;
+    font-size: clamp(2.05rem, 5.1vw, 3.5rem);
+    line-height: 1.28; letter-spacing: -.025em;
+    margin: 0 0 22px; max-width: 21ch;
+    text-wrap: balance;
+  }
+  h1 em { font-style: normal; color: var(--sage-deep); box-shadow: inset 0 -0.18em 0 var(--sage-soft); }
+  .lede { font-size: clamp(1.02rem, 1.6vw, 1.2rem); color: var(--ink-soft); max-width: 46ch; margin: 0 0 30px; line-height: 1.65; }
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 44px; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 14px 24px; border-radius: 999px;
+    font-family: var(--sans); font-size: 15.5px; font-weight: 600; letter-spacing: -.005em;
+    text-decoration: none; border: 1.5px solid transparent; cursor: pointer;
+    transition: transform .16s ease, box-shadow .16s ease, background-color .16s ease, color .16s ease, border-color .16s ease;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn:active { transform: translateY(0); }
+  .btn-primary { background: var(--btn-bg); color: var(--btn-ink); }
+  .btn-primary:hover { background: var(--btn-bg-hover); }
+  .btn-outline { background: transparent; color: var(--ink); border-color: var(--line-strong); }
+  .btn-outline:hover { border-color: var(--sage); color: var(--sage-deep); }
+  .btn-ghost { background: transparent; color: var(--ink-soft); border-color: transparent; padding-left: 14px; padding-right: 14px; }
+  .btn-ghost:hover { color: var(--sage-deep); }
+
+  .hero-stats {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin: 0; padding: 0; border: 1px solid var(--line); border-radius: var(--radius);
+    background: var(--card); box-shadow: var(--shadow); overflow: hidden;
+  }
+  .hero-stats > div { padding: 18px 20px 16px; border-left: 1px solid var(--line); }
+  .hero-stats > div:first-child { border-left: 0; }
+  .hero-stats dt { font-family: var(--serif); font-weight: 700; font-size: clamp(1.15rem, 2vw, 1.45rem); line-height: 1.2; letter-spacing: -.02em; color: var(--ink); }
+  .hero-stats dd { margin: 5px 0 0; font-size: 12.5px; line-height: 1.45; color: var(--muted); }
+
+  /* ---------- Flow strip ---------- */
+  .flow-strip { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--bg-deep); }
+  .flow-strip ol {
+    list-style: none; margin: 0; padding: 16px 0;
+    display: flex; flex-wrap: wrap; align-items: center; gap: 8px 0;
+    font-size: 13.5px; font-weight: 500; color: var(--ink-soft);
+  }
+  .flow-strip li { display: inline-flex; align-items: center; gap: 9px; padding: 3px 0; }
+  .flow-strip li + li::before { content: "→"; color: var(--muted); margin: 0 16px; font-weight: 400; }
+  .flow-strip .num {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 22px; height: 22px; border-radius: 999px; flex: none;
+    background: var(--sage-soft); color: var(--sage-deep);
+    font-size: 11.5px; font-weight: 700; letter-spacing: 0;
+  }
+
+  /* ---------- Sections ---------- */
+  .block { padding: 64px 0 8px; }
+  .section-head { max-width: 62ch; margin-bottom: 28px; }
+  .kicker {
+    margin: 0 0 10px; font-size: 12.5px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase;
+    color: var(--sage-deep); display: inline-flex; align-items: center; gap: 10px;
+  }
+  .kicker::before { content: ""; width: 22px; height: 1.5px; background: var(--gold); display: inline-block; flex: none; }
+  h2 {
+    font-family: var(--serif); font-weight: 700;
+    font-size: clamp(1.6rem, 3.4vw, 2.3rem); line-height: 1.3; letter-spacing: -.025em;
+    margin: 0 0 12px; text-wrap: balance;
+  }
+  .section-sub { margin: 0; color: var(--muted); font-size: 15.5px; line-height: 1.65; }
+
+  /* ---------- Offer cards ---------- */
+  .offer-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
+  .offer {
+    display: flex; flex-direction: column;
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 28px 28px 26px; box-shadow: var(--shadow);
+  }
+  .offer.main { border-color: var(--gold-line); box-shadow: var(--shadow), inset 0 4px 0 var(--gold); }
+  .offer-badge {
+    align-self: flex-start; display: inline-flex; align-items: center; gap: 6px;
+    font-size: 11.5px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase;
+    padding: 4px 11px; border-radius: 999px; margin-bottom: 14px;
+    background: var(--sage-soft); color: var(--sage-deep);
+  }
+  .offer.main .offer-badge { background: var(--gold-soft); color: var(--gold); }
+  .offer h3 { font-family: var(--serif); font-weight: 700; font-size: clamp(1.45rem, 2.4vw, 1.8rem); line-height: 1.25; letter-spacing: -.02em; margin: 0 0 10px; }
+  .offer .offer-lede { margin: 0 0 18px; color: var(--ink-soft); font-size: 15.5px; }
+  .offer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .offer li { position: relative; padding-left: 24px; font-size: 14.5px; color: var(--ink-soft); line-height: 1.6; }
+  .offer li::before {
+    content: "✓"; position: absolute; left: 0; top: 0;
+    font-size: 13px; font-weight: 700; color: var(--sage);
+  }
+  .offer li strong { color: var(--ink); font-weight: 600; }
+  .offer-foot { margin: auto 0 0; padding-top: 18px; font-size: 13px; color: var(--muted); }
+  .offer-foot a { color: var(--ink); text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
+
+  .price-note {
+    margin-top: 20px; display: flex; gap: 16px; align-items: flex-start;
+    background: var(--bg-deep); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 20px 24px;
+  }
+  .price-note .tag {
+    flex: none; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+    background: var(--sage-soft); color: var(--sage-deep); padding: 4px 10px; border-radius: 999px; margin-top: 2px;
+  }
+  .price-note p { margin: 0; font-size: 14.5px; color: var(--ink-soft); line-height: 1.65; }
+  .price-note p + p { margin-top: 4px; color: var(--muted); font-size: 13.5px; }
+  .price-note strong { color: var(--ink); font-weight: 600; }
+
+  /* ---------- 60-minute steps ---------- */
+  .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; counter-reset: step; }
+  .step {
+    display: grid; grid-template-columns: 92px 1fr; gap: 18px; align-items: start;
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm);
+    padding: 18px 22px;
+  }
+  .step-time { font-family: var(--serif); font-weight: 700; font-size: 19px; letter-spacing: -.01em; color: var(--sage-deep); line-height: 1.35; white-space: nowrap; }
+  .step h3 { margin: 0 0 2px; font-size: 15.5px; font-weight: 700; letter-spacing: -.01em; }
+  .step p { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.6; }
+  .steps-note { margin: 14px 0 0; font-size: 13px; color: var(--muted); }
+
+  /* ---------- Brief form ---------- */
+  .brief-card {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    box-shadow: var(--shadow); padding: 28px 28px 26px;
+  }
+  .brief-card fieldset { border: 0; margin: 0; padding: 0 0 22px; }
+  .brief-card fieldset + fieldset { border-top: 1px solid var(--line); padding-top: 22px; }
+  .brief-card legend { padding: 0; margin: 0 0 4px; font-size: 16px; font-weight: 700; letter-spacing: -.01em; display: flex; align-items: baseline; gap: 10px; }
+  .brief-card legend .qnum {
+    display: inline-flex; align-items: center; justify-content: center; flex: none;
+    width: 24px; height: 24px; border-radius: 999px; background: var(--sage-soft); color: var(--sage-deep);
+    font-size: 12px; font-weight: 700; transform: translateY(2px);
+  }
+  .brief-card legend .req { font-size: 11.5px; font-weight: 600; color: var(--gold); letter-spacing: .02em; }
+  .fs-hint { margin: 0 0 14px; font-size: 13px; color: var(--muted); }
+  .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 16px; }
+  .field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .field.wide { grid-column: 1 / -1; }
+  .field label { font-size: 13.5px; font-weight: 600; color: var(--ink-soft); }
+  .field label .opt { font-weight: 500; color: var(--muted); font-size: 12.5px; margin-left: 4px; }
+  .field input, .field select, .field textarea {
+    width: 100%; font-family: var(--sans); font-size: 15px; line-height: 1.5; color: var(--ink);
+    background: var(--field-bg); border: 1px solid var(--field-border); border-radius: 10px;
+    padding: 11px 13px; -webkit-appearance: none; appearance: none;
+    transition: border-color .15s ease, box-shadow .15s ease;
+  }
+  .field select {
+    background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+    background-position: calc(100% - 18px) 50%, calc(100% - 13px) 50%;
+    background-size: 5px 5px, 5px 5px; background-repeat: no-repeat;
+    padding-right: 34px;
+  }
+  .field textarea { resize: vertical; min-height: 76px; }
+  .field input::placeholder, .field textarea::placeholder { color: var(--muted); opacity: .78; font-size: 14px; }
+  .field input:focus, .field select:focus, .field textarea:focus {
+    outline: none; border-color: var(--sage); box-shadow: 0 0 0 3px var(--sage-soft);
+  }
+  .field [aria-invalid="true"] { border-color: var(--err); box-shadow: 0 0 0 3px var(--err-soft); }
+
+  .form-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding-top: 4px; }
+  .form-actions .spacer { flex: 1 1 auto; }
+  .copy-btn { min-width: 210px; }
+  .status-line { margin: 12px 0 0; min-height: 1.5em; font-size: 13.5px; color: var(--muted); }
+  .status-line.ok { color: var(--ok); font-weight: 600; }
+  .status-line.err { color: var(--err); font-weight: 600; }
+
+  .preview-block { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 18px; }
+  .preview-block label { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; font-size: 13.5px; font-weight: 600; color: var(--ink-soft); margin-bottom: 8px; }
+  .preview-block label span { font-weight: 500; color: var(--muted); font-size: 12.5px; }
+  #briefPreview {
+    width: 100%; min-height: 260px; resize: vertical;
+    font-family: var(--sans); font-size: 14px; line-height: 1.6; color: var(--ink);
+    background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 14px 15px;
+  }
+  .form-note { margin: 14px 0 0; font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+
+  /* ---------- Send channels ---------- */
+  .send-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .send-card {
+    display: flex; flex-direction: column; gap: 6px;
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm);
+    padding: 20px 20px 18px; text-decoration: none; color: var(--ink);
+    transition: border-color .18s ease, transform .18s ease;
+  }
+  .send-card:hover { border-color: var(--sage); transform: translateY(-2px); }
+  .send-card .send-kicker { font-size: 11.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .send-card h3 { margin: 0; font-size: 17px; font-weight: 700; letter-spacing: -.01em; }
+  .send-card p { margin: 0; font-size: 13.5px; color: var(--muted); line-height: 1.6; }
+  .send-card .send-url { margin-top: 6px; font-size: 13px; font-weight: 600; color: var(--sage-deep); }
+  .send-note { margin: 14px 0 0; font-size: 13px; color: var(--muted); }
+
+  /* ---------- FAQ ---------- */
+  .faq { display: grid; gap: 10px; }
+  .faq details {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm);
+    padding: 0 20px;
+  }
+  .faq summary {
+    list-style: none; cursor: pointer; padding: 16px 28px 16px 0; position: relative;
+    font-size: 15.5px; font-weight: 600; letter-spacing: -.01em; line-height: 1.5;
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after {
+    content: "+"; position: absolute; right: 2px; top: 50%; transform: translateY(-50%);
+    font-size: 20px; font-weight: 400; color: var(--muted); line-height: 1;
+  }
+  .faq details[open] summary::after { content: "−"; }
+  .faq details p { margin: 0 0 18px; font-size: 14.5px; color: var(--ink-soft); line-height: 1.68; }
+
+  /* ---------- Footer ---------- */
+  .site-footer { margin-top: 72px; background: var(--bg-deep); border-top: 1px solid var(--line); padding: 44px 0 30px; }
+  .footer-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+  .footer-brand p { margin: 12px 0 0; max-width: 42ch; font-size: 13.5px; color: var(--muted); line-height: 1.65; }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 8px 20px; align-content: start; font-size: 13.5px; font-weight: 500; max-width: 44ch; }
+  .footer-links a { text-decoration: none; color: var(--ink-soft); border-bottom: 1.5px solid transparent; padding-bottom: 2px; }
+  .footer-links a:hover { color: var(--sage-deep); border-color: var(--sage); }
+  .footer-meta { display: grid; gap: 4px; margin: 20px 0 0; font-size: 12.5px; color: var(--muted); line-height: 1.65; }
+  .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 18px; margin-top: 18px; font-size: 12px; color: var(--muted); }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 900px) {
+    .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .hero-stats > div:nth-child(odd) { border-left: 0; }
+    .hero-stats > div:nth-child(n+3) { border-top: 1px solid var(--line); }
+    .offer-grid { grid-template-columns: 1fr; }
+    .send-grid { grid-template-columns: 1fr; }
+    .nav { display: none; }
+  }
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    .wrap { padding: 0 18px; }
+    .hero { padding: 44px 0 36px; }
+    .block { padding: 48px 0 4px; }
+    .brand-en { display: none; }
+    .hub-link { padding: 6px 10px; font-size: 12.5px; }
+    .hero-cta { flex-direction: column; }
+    .hero-cta .btn { width: 100%; }
+    .flow-strip ol { flex-direction: column; align-items: flex-start; gap: 8px; padding: 14px 0; }
+    .flow-strip li + li::before { content: "↓"; margin: 0 8px 0 5px; }
+    .offer { padding: 22px 20px 20px; }
+    .price-note { flex-direction: column; gap: 10px; padding: 18px 18px; }
+    .step { grid-template-columns: 1fr; gap: 4px; padding: 15px 18px; }
+    .brief-card { padding: 20px 18px 20px; }
+    .fields { grid-template-columns: 1fr; }
+    .form-actions .btn { width: 100%; }
+    .form-actions .spacer { display: none; }
+    .copy-btn { min-width: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; }
+  }
+  @media print {
+    .site-header, .theme-toggle, .hero-cta, .flow-strip, .form-actions { display: none; }
+    body { background: #fff; }
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="냉수 스튜디오 — 맨 위로">
+      <svg class="brand-mark" viewBox="0 0 64 64" role="img" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="#1c1a17"/>
+        <path d="M16 38c5.5-6 11-6 16 0s10.5 6 16 0" fill="none" stroke="#e9e2d3" stroke-width="4" stroke-linecap="round"/>
+        <path d="M16 27c5.5-6 11-6 16 0s10.5 6 16 0" fill="none" stroke="#8fa585" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name">냉수 스튜디오</span>
+      <span class="brand-en">Naengsu Studio</span>
+    </a>
+    <nav class="nav" aria-label="페이지 목차">
+      <a href="#offer">오퍼</a>
+      <a href="#flow">60분 흐름</a>
+      <a href="#brief">문의 브리프</a>
+      <a href="#faq">안내</a>
+    </nav>
+    <div class="header-tools">
+      <a class="hub-link" href="https://aniag8043-debug.github.io/">통합 허브 ↗</a>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="다크 모드 전환" title="다크 모드 전환">
+        <span class="icon-moon" aria-hidden="true">🌙</span>
+        <span class="icon-sun" aria-hidden="true">☀️</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <p class="eyebrow">AI 도구만 늘고 일은 그대로인가요?</p>
+      <h1 id="hero-title">AI를 배우는 데서 끝내지 마세요. <em>60분 뒤, 내 업무에 바로 쓰는 방식이</em> 손에 남습니다.</h1>
+      <p class="lede">1:1 AI 업무 실습·업무방 세팅 — 지금 하는 일을 가져오세요. 함께 정리하고, 바로 써먹게 만들어 드립니다.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#brief">문의 브리프 작성하기 <span aria-hidden="true">→</span></a>
+        <a class="btn btn-outline" href="#offer">오퍼 구성 보기</a>
+      </div>
+      <dl class="hero-stats">
+        <div><dt>60분</dt><dd>실습형 세션</dd></div>
+        <div><dt>반복 업무 1개</dt><dd>직접 자동화해 가져가기</dd></div>
+        <div><dt>1:1 세팅</dt><dd>AI 업무방 · 노션 OS</dd></div>
+        <div><dt>견적은 범위 확인 후</dt><dd>정가·할인 표기 없음</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="flow-strip" aria-label="문의 3단계">
+    <div class="wrap">
+      <ol>
+        <li><span class="num" aria-hidden="true">1</span>반복 업무 3가지만 적기</li>
+        <li><span class="num" aria-hidden="true">2</span>요청 문안 복사하기</li>
+        <li><span class="num" aria-hidden="true">3</span>편한 채널에 붙여넣기</li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- ================= OFFER ================= -->
+  <section class="block" id="offer" aria-labelledby="offer-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">01 — 오퍼</p>
+        <h2 id="offer-title">두 가지 방식으로 함께합니다</h2>
+        <p class="section-sub">지금 하는 일을 가져오시면, 실습으로 한 가지를 끝까지 자동화하거나 업무 흐름 전체를 세팅합니다.</p>
+      </div>
+
+      <div class="offer-grid">
+        <article class="offer main">
+          <span class="offer-badge">메인 · 실습형 세션</span>
+          <h3>60분 AI 업무 실습</h3>
+          <p class="offer-lede">반복 업무 1개를 골라 실전 자동화·프롬프트 루틴으로 완성하는 실습형 세션입니다.</p>
+          <ul>
+            <li><strong>반복 업무 1개 선정</strong> — 무슨 일인지, 누가 하는지, 얼마나 자주·오래 걸리는지부터 확인합니다.</li>
+            <li><strong>자료 정리 기준</strong> — AI에 넣을 자료를 고르고, 개인정보를 빼는 기준을 함께 세웁니다.</li>
+            <li><strong>직접 만들기</strong> — 프롬프트 루틴과 실행 순서를 함께 만들며 바로 돌려봅니다.</li>
+            <li><strong>가져가는 결과물</strong> — 60분이 끝나면 내 업무에 바로 반복해서 쓸 수 있는 결과물 1개가 남습니다.</li>
+          </ul>
+          <p class="offer-foot">60분의 진행 순서는 <a href="#flow">아래 흐름</a>에서 확인하실 수 있습니다.</p>
+        </article>
+
+        <article class="offer">
+          <span class="offer-badge">서브 · 세팅형</span>
+          <h3>1:1 AI 업무방 · 노션 OS 세팅</h3>
+          <p class="offer-lede">개인·소팀 업무 흐름에 맞춰 AI 업무방·일정·문서 파이프라인을 설계합니다.</p>
+          <ul>
+            <li><strong>AI 업무방</strong> — 역할·규칙·프롬프트를 내 업무에 맞게 설계합니다.</li>
+            <li><strong>일정·할 일 흐름</strong> — 주간·월간 반복 업무를 한곳에서 돌아가게 정리합니다.</li>
+            <li><strong>문서 파이프라인</strong> — 회의록 → 보고서 → 공지처럼 이어지는 반복 문서 흐름을 설계합니다.</li>
+            <li><strong>노션 OS</strong> — 데이터베이스·템플릿·체크리스트를 쓰는 방식대로 구성합니다.</li>
+          </ul>
+          <p class="offer-foot">쓰고 계신 도구와 보안 제한을 먼저 확인한 뒤 범위를 정합니다.</p>
+        </article>
+      </div>
+
+      <div class="price-note">
+        <span class="tag">가격 안내</span>
+        <div>
+          <p><strong>범위·도구·기한을 먼저 듣고 견적을 안내해 드립니다.</strong> 세션과 세팅 모두 정가·할인가를 미리 붙여 두지 않습니다.</p>
+          <p>문의하고 견적을 안내받는 단계에서는 비용이 들지 않습니다. 예상 예산 범위를 함께 적어 주시면 그 안에서 가능한 범위를 먼저 솔직하게 안내해 드립니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 60 MIN FLOW ================= -->
+  <section class="block" id="flow" aria-labelledby="flow-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">02 — 60분의 흐름</p>
+        <h2 id="flow-title">60분 동안 이렇게 진행합니다</h2>
+        <p class="section-sub">가져오신 반복 업무 1개를 기준으로, 확인 → 정리 → 만들기 → 확인 → 마무리 순서로 진행합니다.</p>
+      </div>
+
+      <ol class="steps">
+        <li class="step">
+          <span class="step-time">0–10분</span>
+          <div>
+            <h3>업무 확인</h3>
+            <p>가져오신 반복 업무 1개와 지금 쓰는 AI 도구·계정·장비 상태를 확인합니다.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-time">10–25분</span>
+          <div>
+            <h3>자료 정리</h3>
+            <p>AI에 넣을 자료를 고르고, 이름·연락처 같은 개인정보를 빼는 기준을 세웁니다.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-time">25–45분</span>
+          <div>
+            <h3>직접 만들기</h3>
+            <p>프롬프트 루틴과 자동화 흐름을 함께 만들며, 실제 업무 자료로 직접 돌려봅니다.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-time">45–55분</span>
+          <div>
+            <h3>사실 확인</h3>
+            <p>결과를 실제 업무에 맞춰 고치고, 틀린 곳·빠진 곳·위험한 곳을 잡아냅니다.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-time">55–60분</span>
+          <div>
+            <h3>마무리</h3>
+            <p>바로 반복해서 쓸 수 있는 실행 순서와 체크리스트로 정리해 가져가게 해 드립니다.</p>
+          </div>
+        </li>
+      </ol>
+      <p class="steps-note">가져오시는 업무에 따라 순서와 시간 배분은 달라질 수 있습니다.</p>
+    </div>
+  </section>
+
+  <!-- ================= BRIEF BUILDER ================= -->
+  <section class="block" id="brief" aria-labelledby="brief-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">03 — 문의 브리프</p>
+        <h2 id="brief-title">이름·연락처보다 먼저, 업무 3가지만 적어 주세요</h2>
+        <p class="section-sub">적은 내용은 이 브라우저에만 임시 저장되고 어디로도 전송되지 않습니다. 아래 <strong>[요청 문안 복사하기]</strong>를 누르면 깔끔한 문안으로 복사되고, <a href="#send">보내는 곳</a>의 채널에 붙여넣어 보내주시면 됩니다.</p>
+      </div>
+
+      <form class="brief-card" id="briefForm" novalidate autocomplete="off">
+        <fieldset>
+          <legend><span class="qnum" aria-hidden="true">1</span>가장 반복되는 업무 1개 <span class="req">필수</span></legend>
+          <p class="fs-hint">지금 가장 시간이 아까운 반복 업무 하나만 적어 주세요.</p>
+          <div class="fields">
+            <div class="field wide">
+              <label for="q1_task">무슨 일인가요?</label>
+              <input type="text" id="q1_task" name="q1_task" placeholder="예: 매주 월요일 팀 주간 보고서 초안 정리" maxlength="200">
+            </div>
+            <div class="field">
+              <label for="q1_who">누가 하는 일인가요?</label>
+              <input type="text" id="q1_who" name="q1_who" placeholder="예: 본인 1명 / 팀원 4명이 나눠서" maxlength="120">
+            </div>
+            <div class="field">
+              <label for="q1_freq">얼마나 자주 하나요?</label>
+              <input type="text" id="q1_freq" name="q1_freq" placeholder="예: 매주 월요일 1회 / 매일 아침" maxlength="120">
+            </div>
+            <div class="field wide">
+              <label for="q1_time">한 번에 얼마나 걸리나요?</label>
+              <input type="text" id="q1_time" name="q1_time" placeholder="예: 회당 40분 / 하루 1시간" maxlength="120">
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span class="qnum" aria-hidden="true">2</span>지금 쓰는 AI 도구·계정·장비 상태 <span class="req">필수</span></legend>
+          <p class="fs-hint">쓸 수 있는 도구와 제한을 알면, 실제로 굴러가는 방법만 제안할 수 있습니다.</p>
+          <div class="fields">
+            <div class="field wide">
+              <label for="q2_tools">쓰고 있는 AI 도구</label>
+              <input type="text" id="q2_tools" name="q2_tools" placeholder="예: ChatGPT 무료 버전, 노션, 회사에서 Copilot 계정" maxlength="200">
+            </div>
+            <div class="field">
+              <label for="q2_paid">유료 구독 여부</label>
+              <select id="q2_paid" name="q2_paid">
+                <option value="">선택 안 함</option>
+                <option value="없음 (무료만 사용)">없음 (무료만 사용)</option>
+                <option value="있음">있음</option>
+                <option value="예정 / 확인 필요">예정 / 확인 필요</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="q2_security">보안 제한</label>
+              <input type="text" id="q2_security" name="q2_security" placeholder="예: 회사에서 외부 AI 차단 / 제한 없음 / 모름" maxlength="120">
+            </div>
+            <div class="field wide">
+              <label for="q2_device">상시 켜두는 장비 <span class="opt">PC·맥미니 등</span></label>
+              <input type="text" id="q2_device" name="q2_device" placeholder="예: 없음 / 데스크톱 상시 켜둠 / 맥미니 있음" maxlength="120">
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span class="qnum" aria-hidden="true">3</span>원하는 결과물 · 희망 기한 · 예상 예산 범위 <span class="req">필수</span></legend>
+          <p class="fs-hint">"무엇이 손에 남으면 성공인지"를 적어 주세요. 견적은 이 내용을 보고 안내드립니다.</p>
+          <div class="fields">
+            <div class="field wide">
+              <label for="q3_result">원하는 결과물</label>
+              <textarea id="q3_result" name="q3_result" rows="2" placeholder="예: 메모만 넣으면 주간 보고서 초안이 나오는 프롬프트 루틴과 실행 순서" maxlength="500"></textarea>
+            </div>
+            <div class="field">
+              <label for="q3_due">희망 기한</label>
+              <input type="text" id="q3_due" name="q3_due" placeholder="예: 1월 둘째 주까지 / 미정" maxlength="120">
+            </div>
+            <div class="field">
+              <label for="q3_budget">예상 예산 범위</label>
+              <input type="text" id="q3_budget" name="q3_budget" placeholder="예: 미정 / 20~50만 원" maxlength="120">
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span class="qnum" aria-hidden="true">＋</span>이름·소속 · 회신 선호 채널 <span class="req" style="color:var(--muted)">선택</span></legend>
+          <p class="fs-hint">비워 두셔도 됩니다. 댓글은 공개되니 이름·연락처는 적지 않으셔도 괜찮습니다.</p>
+          <div class="fields">
+            <div class="field">
+              <label for="opt_name">이름 / 소속 <span class="opt">선택</span></label>
+              <input type="text" id="opt_name" name="opt_name" placeholder="예: 홍길동 / ○○기관 총무팀" maxlength="120">
+            </div>
+            <div class="field">
+              <label for="opt_channel">회신 선호 채널 <span class="opt">선택</span></label>
+              <input type="text" id="opt_channel" name="opt_channel" placeholder="예: 유튜브 댓글 / Velog 댓글 / DM" maxlength="120">
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="button" class="btn btn-primary copy-btn" id="copyBtn">요청 문안 복사하기</button>
+          <button type="button" class="btn btn-ghost" id="resetBtn">입력 지우기</button>
+          <span class="spacer"></span>
+        </div>
+        <p class="status-line" id="formStatus" role="status" aria-live="polite">입력하면 이 브라우저에만 자동 임시 저장됩니다.</p>
+
+        <div class="preview-block">
+          <label for="briefPreview">문안 미리보기 <span>복사 버튼을 누르면 이 내용이 클립보드에 담깁니다.</span></label>
+          <textarea id="briefPreview" readonly rows="14" aria-label="요청 문안 미리보기"></textarea>
+        </div>
+        <p class="form-note">이 페이지에는 서버가 없습니다. 문의 내용은 어디로도 자동 전송되지 않으며, [요청 문안 복사하기]는 적은 내용을 클립보드에 복사할 뿐입니다.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= WHERE TO SEND ================= -->
+  <section class="block" id="send" aria-labelledby="send-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">04 — 보내는 곳</p>
+        <h2 id="send-title">복사한 문안은 여기에 붙여넣어 주세요</h2>
+        <p class="section-sub">아래는 냉수 스튜디오가 실제로 운영하는 채널입니다. 편한 곳 한 군데에 복사한 문안을 붙여넣어 보내주시면 확인 후 답해 드립니다.</p>
+      </div>
+      <div class="send-grid">
+        <a class="send-card" href="https://www.youtube.com/@naengsu-ai" target="_blank" rel="noopener">
+          <span class="send-kicker">YouTube</span>
+          <h3>냉수의 AI실험실</h3>
+          <p>국문 쇼츠·영상의 댓글에 복사한 문안을 붙여넣어 주세요.</p>
+          <span class="send-url">youtube.com/@naengsu-ai ↗</span>
+        </a>
+        <a class="send-card" href="https://velog.io/@naengsustudio" target="_blank" rel="noopener">
+          <span class="send-kicker">Velog</span>
+          <h3>냉수 스튜디오 글</h3>
+          <p>글의 댓글에 복사한 문안을 붙여넣어 주세요.</p>
+          <span class="send-url">velog.io/@naengsustudio ↗</span>
+        </a>
+        <a class="send-card" href="https://aniag8043-debug.github.io/" target="_blank" rel="noopener">
+          <span class="send-kicker">Hub</span>
+          <h3>통합 허브</h3>
+          <p>무료 자료와 운영 채널을 한곳에 모아 둔 페이지입니다.</p>
+          <span class="send-url">aniag8043-debug.github.io ↗</span>
+        </a>
+      </div>
+      <p class="send-note">댓글은 공개됩니다. 회사 내부 정보나 개인정보는 적지 마세요. 회신을 원하시는 채널을 문안에 적어 주시면 그 채널로 답해 드립니다.</p>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="block" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">05 — 안내</p>
+        <h2 id="faq-title">자주 있는 질문</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>문의하면 비용이 얼마나 드나요?</summary>
+          <p>세션과 세팅 모두 <strong>범위·도구·기한을 먼저 듣고 견적을 안내해 드립니다.</strong> 정가나 할인가를 미리 붙여 두지 않으며, 문의하고 견적을 안내받는 단계에서는 비용이 들지 않습니다.</p>
+        </details>
+        <details>
+          <summary>어떤 정보를 적으면 안 되나요?</summary>
+          <p>주민등록번호·계좌번호·고객 이름과 연락처 같은 개인정보·민감정보는 적지 마세요. 업무 이름과 흐름만 적어 주시면 됩니다.</p>
+        </details>
+        <details>
+          <summary>입력한 내용은 어디로 가나요?</summary>
+          <p>어디로도 전송되지 않습니다. 이 페이지는 서버가 없고, [요청 문안 복사하기]는 적은 내용을 클립보드에 복사할 뿐입니다. 입력 내용은 지금 쓰는 브라우저에만 임시 저장되며 [입력 지우기]를 누르면 바로 삭제됩니다.</p>
+        </details>
+        <details>
+          <summary>회사에서 외부 AI를 막아 두었는데 가능한가요?</summary>
+          <p>보안 제한과 상시 장비 유무를 먼저 확인한 뒤, 쓸 수 있는 도구와 범위 안에서 방법을 안내해 드립니다.</p>
+        </details>
+        <details>
+          <summary>실습이 끝나면 무엇이 남나요?</summary>
+          <p>반복 업무 1개를 자동화하거나 프롬프트 루틴으로 정리한 결과물과, 다시 반복할 수 있는 실행 순서·체크리스트가 남습니다.</p>
+        </details>
+        <details>
+          <summary>상시 켜두는 장비가 없어도 되나요?</summary>
+          <p>장비 유무를 먼저 여쭙고, 쓰고 계신 장비에 맞춰 방법을 정합니다. 상시 장비가 없다면 그에 맞는 방법으로 안내해 드립니다.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="냉수 스튜디오 — 맨 위로">
+          <svg class="brand-mark" viewBox="0 0 64 64" role="img" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#1c1a17"/>
+            <path d="M16 38c5.5-6 11-6 16 0s10.5 6 16 0" fill="none" stroke="#e9e2d3" stroke-width="4" stroke-linecap="round"/>
+            <path d="M16 27c5.5-6 11-6 16 0s10.5 6 16 0" fill="none" stroke="#8fa585" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-name">냉수 스튜디오</span>
+        </a>
+        <p>2027 시스템과 실용적인 AI 업무 흐름을 만듭니다. 무료 자료와 운영 채널은 통합 허브에 모아 두었습니다.</p>
+      </div>
+      <nav class="footer-links" aria-label="운영 채널">
+        <a href="https://www.youtube.com/@naengsu-ai" target="_blank" rel="noopener">유튜브 · 냉수의 AI실험실 ↗</a>
+        <a href="https://velog.io/@naengsustudio" target="_blank" rel="noopener">Velog · @naengsustudio ↗</a>
+        <a href="https://aniag8043-debug.github.io/">통합 허브 · aniag8043-debug.github.io ↗</a>
+      </nav>
+    </div>
+
+    <div class="footer-meta">
+      <span>기준 시각: 2026-12-27 10:00 KST</span>
+      <span>운영 채널: 유튜브 냉수의 AI실험실 · 통합 허브 aniag8043-debug.github.io · Velog @naengsustudio</span>
+      <span>이 페이지는 AI 어시스턴트의 초안 작성을 거쳐 운영자가 확인했습니다.</span>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 냉수 스튜디오 · Naengsu Studio</span>
+      <span>문의 문안은 복사해서 편한 채널로 보내주세요.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var STORAGE_KEY = 'aiWorkKit.brief.v1';
+  var THEME_KEY = 'aiWorkKit.theme.v1';
+  var FIELDS = [
+    'q1_task', 'q1_who', 'q1_freq', 'q1_time',
+    'q2_tools', 'q2_paid', 'q2_security', 'q2_device',
+    'q3_result', 'q3_due', 'q3_budget',
+    'opt_name', 'opt_channel'
+  ];
+  var REQUIRED = [
+    { id: 'q1_task', label: '① 가장 반복되는 업무 — 무슨 일인지' },
+    { id: 'q2_tools', label: '② 쓰고 있는 AI 도구' },
+    { id: 'q3_result', label: '③ 원하는 결과물' }
+  ];
+
+  var form = document.getElementById('briefForm');
+  var preview = document.getElementById('briefPreview');
+  var statusEl = document.getElementById('formStatus');
+  var copyBtn = document.getElementById('copyBtn');
+  var resetBtn = document.getElementById('resetBtn');
+  var themeToggle = document.getElementById('themeToggle');
+
+  function el(id) { return document.getElementById(id); }
+  function val(id) {
+    var node = el(id);
+    if (!node) { return ''; }
+    return String(node.value || '').replace(/\s+/g, ' ').trim();
+  }
+  function orDash(v) { return v ? v : '—'; }
+
+  function todayStr() {
+    try {
+      var d = new Date();
+      var y = d.getFullYear();
+      var m = String(d.getMonth() + 1).padStart(2, '0');
+      var dd = String(d.getDate()).padStart(2, '0');
+      return y + '-' + m + '-' + dd;
+    } catch (e) { return ''; }
+  }
+
+  function buildBrief() {
+    var lines = [];
+    lines.push('[60분 AI 업무 실습 · 1:1 AI 업무방 세팅 문의]');
+    lines.push('');
+    lines.push('① 가장 반복되는 업무');
+    lines.push('- 무슨 일: ' + orDash(val('q1_task')));
+    lines.push('- 누가: ' + orDash(val('q1_who')));
+    lines.push('- 빈도: ' + orDash(val('q1_freq')));
+    lines.push('- 회당 소요시간: ' + orDash(val('q1_time')));
+    lines.push('');
+    lines.push('② 현재 AI 도구·계정·장비 상태');
+    lines.push('- 쓰는 도구: ' + orDash(val('q2_tools')));
+    lines.push('- 유료 구독: ' + orDash(val('q2_paid')));
+    lines.push('- 보안 제한: ' + orDash(val('q2_security')));
+    lines.push('- 상시 장비: ' + orDash(val('q2_device')));
+    lines.push('');
+    lines.push('③ 원하는 결과물·기한·예산');
+    lines.push('- 원하는 결과물: ' + orDash(val('q3_result')));
+    lines.push('- 희망 기한: ' + orDash(val('q3_due')));
+    lines.push('- 예상 예산 범위: ' + orDash(val('q3_budget')));
+    lines.push('');
+    var name = val('opt_name');
+    var channel = val('opt_channel');
+    if (name || channel) {
+      lines.push('(선택)');
+      if (name) { lines.push('- 이름/소속: ' + name); }
+      if (channel) { lines.push('- 회신 선호 채널: ' + channel); }
+      lines.push('');
+    }
+    lines.push('작성일: ' + todayStr());
+    return lines.join('\n');
+  }
+
+  function setStatus(text, tone) {
+    if (!statusEl) { return; }
+    statusEl.textContent = text;
+    statusEl.className = 'status-line' + (tone ? ' ' + tone : '');
+  }
+
+  function refreshPreview() {
+    if (!preview) { return; }
+    preview.value = buildBrief();
+  }
+
+  // ---- localStorage autosave ----
+  var saveTimer = null;
+  var storageOk = true;
+  function saveNow() {
+    if (!storageOk) { return; }
+    try {
+      var data = { savedAt: new Date().toISOString(), fields: {} };
+      FIELDS.forEach(function (id) { data.fields[id] = val(id); });
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+      if (statusEl && !statusEl.classList.contains('ok') && !statusEl.classList.contains('err')) {
+        var now = new Date();
+        var hh = String(now.getHours()).padStart(2, '0');
+        var mm = String(now.getMinutes()).padStart(2, '0');
+        setStatus('임시 저장됨 · ' + hh + ':' + mm + ' (이 브라우저에만)', '');
+      }
+    } catch (e) {
+      storageOk = false;
+      setStatus('이 브라우저에서는 자동 임시 저장이 막혀 있습니다. 문안 복사는 그대로 사용하실 수 있습니다.', 'err');
+    }
+  }
+  function scheduleSave() {
+    if (saveTimer) { clearTimeout(saveTimer); }
+    saveTimer = setTimeout(saveNow, 250);
+  }
+
+  function restore() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) { return false; }
+      var data = JSON.parse(raw);
+      if (!data || !data.fields) { return false; }
+      var restoredAny = false;
+      FIELDS.forEach(function (id) {
+        var node = el(id);
+        if (node && typeof data.fields[id] === 'string' && data.fields[id]) {
+          node.value = data.fields[id];
+          restoredAny = true;
+        }
+      });
+      if (restoredAny) {
+        setStatus('이전에 적어 둔 내용을 불러왔습니다. (이 브라우저에만 저장됨)', '');
+      }
+      return restoredAny;
+    } catch (e) {
+      storageOk = false;
+      setStatus('이 브라우저에서는 자동 임시 저장이 막혀 있습니다. 문안 복사는 그대로 사용하실 수 있습니다.', 'err');
+      return false;
+    }
+  }
+
+  // ---- events ----
+  form.addEventListener('input', function () {
+    scheduleSave();
+    refreshPreview();
+    if (statusEl && statusEl.classList.contains('err')) {
+      setStatus('입력하면 이 브라우저에만 자동 임시 저장됩니다.', '');
+    }
+  });
+  form.addEventListener('change', function () {
+    saveNow();
+    refreshPreview();
+  });
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+
+  function markInvalid(node, on) {
+    if (!node) { return; }
+    if (on) { node.setAttribute('aria-invalid', 'true'); }
+    else { node.removeAttribute('aria-invalid'); }
+  }
+
+  function validate() {
+    var missing = [];
+    REQUIRED.forEach(function (item) {
+      var node = el(item.id);
+      var empty = !val(item.id);
+      markInvalid(node, empty);
+      if (empty) { missing.push(item); }
+    });
+    return missing;
+  }
+
+  function fallbackCopy(text) {
+    try {
+      if (preview) {
+        preview.value = text;
+        preview.focus();
+        preview.select();
+        preview.setSelectionRange(0, text.length);
+        var ok = document.execCommand('copy');
+        return !!ok;
+      }
+    } catch (e) { /* ignore */ }
+    return false;
+  }
+
+  function copyBrief() {
+    var missing = validate();
+    if (missing.length) {
+      setStatus('아직 비어 있는 질문이 있습니다: ' + missing.map(function (m) { return m.label; }).join(' / ') + ' — 먼저 채워 주세요.', 'err');
+      var first = el(missing[0].id);
+      if (first) { first.focus(); }
+      return;
+    }
+    var text = buildBrief();
+    if (preview) { preview.value = text; }
+
+    function done(ok) {
+      if (ok) {
+        setStatus('✓ 요청 문안을 복사했어요. 아래 [보내는 곳]의 채널에 붙여넣어 보내주세요.', 'ok');
+      } else if (fallbackCopy(text)) {
+        setStatus('✓ 요청 문안을 복사했어요. 아래 [보내는 곳]의 채널에 붙여넣어 보내주세요.', 'ok');
+      } else {
+        setStatus('복사가 막혀 있어요. 아래 문안 미리보기 칸을 눌러 전체 선택(Ctrl+A / 길게 누르기) 후 복사해 주세요.', 'err');
+        if (preview) { preview.focus(); preview.select(); }
+      }
+    }
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+    } else {
+      done(false);
+    }
+  }
+
+  copyBtn.addEventListener('click', copyBrief);
+
+  resetBtn.addEventListener('click', function () {
+    var any = FIELDS.some(function (id) { return !!val(id); });
+    if (any && !window.confirm('입력한 내용을 모두 지울까요? (이 브라우저에 저장된 내용도 삭제됩니다)')) { return; }
+    FIELDS.forEach(function (id) {
+      var node = el(id);
+      if (node) { node.value = ''; markInvalid(node, false); }
+    });
+    try { localStorage.removeItem(STORAGE_KEY); } catch (e) { /* ignore */ }
+    refreshPreview();
+    setStatus('입력한 내용과 이 브라우저에 저장된 내용을 지웠습니다.', '');
+    var first = el('q1_task');
+    if (first) { first.focus(); }
+  });
+
+  // ---- theme toggle ----
+  function currentTheme() {
+    return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+  }
+  function setTheme(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    try { localStorage.setItem(THEME_KEY, t); } catch (e) { /* ignore */ }
+    syncThemeButton();
+  }
+  function syncThemeButton() {
+    if (!themeToggle) { return; }
+    var dark = currentTheme() === 'dark';
+    themeToggle.setAttribute('aria-label', dark ? '라이트 모드로 전환' : '다크 모드로 전환');
+    themeToggle.setAttribute('title', dark ? '라이트 모드로 전환' : '다크 모드로 전환');
+  }
+  if (themeToggle) {
+    syncThemeButton();
+    themeToggle.addEventListener('click', function () {
+      setTheme(currentTheme() === 'dark' ? 'light' : 'dark');
+    });
+  }
+
+  // ---- init ----
+  restore();
+  refreshPreview();
+})();
+</script>
+</body>
+</html>
